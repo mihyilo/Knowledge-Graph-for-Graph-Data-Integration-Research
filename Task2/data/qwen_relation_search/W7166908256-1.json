@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Leveraging Graph Databases for Multimodal Travel Data Integration and Analysis\", \"passages\": [{\"p\": 1, \"text\": \"Recent advances in communication, mobility, and sensing technologies have enabled the collection of detailed travel data through smartphones. These advances offer the potential to capture not only traditional trip characteristics such as mode, purpose, and timing, but also real-time contextual feedback from travellers.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"detailed travel data\"}, {\"type\": \"DataProblem\", \"surface\": \"real-time contextual feedback\"}]}, {\"p\": 2, \"text\": \"However, most existing systems focus on post-trip, text-only feedback, overlooking live events that can significantly influence travel time, distance, and user experience. This research develops and applies a real-time, multimodal feedback framework integrated into the BDMobility app, a bespoke smartphone application designed to link trip records with video, audio, images, text, and documents.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"real-time, multimodal feedback framework\"}, {\"type\": \"Technology\", \"surface\": \"BDMobility app\"}, {\"type\": \"DataProblem\", \"surface\": \"link trip records with video, audio, images, text, and documents\"}]}, {\"p\": 3, \"text\": \"The framework records detailed contextual metadata covering who, when, how, what, and where feedback originates and associates it directly with ongoing trips. The framework’s benchmark assessment demonstrated the significant computational advantage of the graph database (Neo4j) compared to the relational database (PostgreSQL and SQL) with increasing data sizes.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"graph database (Neo4j)\"}, {\"type\": \"Technology\", \"surface\": \"relational database (PostgreSQL and SQL)\"}, {\"type\": \"DataProblem\", \"surface\": \"relational database (PostgreSQL and SQL)\"}]}, {\"p\": 4, \"text\": \"Neo4j achieved up to a 90–95% reduction in query latency, maintaining response times below 150 ms at 50,000 records, whereas SQL exceeded 18,000 ms and PostgreSQL averaged around 9,500 ms under equivalent loads. In terms of indexing and scalability, Neo4j processed operations up to 85% faster, with latency stabilizing at under 10 ms, compared to PostgreSQL (60–120ms) and SQL (80–140 ms).\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"Neo4j\"}, {\"type\": \"Method\", \"surface\": \"PostgreSQL\"}, {\"type\": \"Method\", \"surface\": \"SQL\"}, {\"type\": \"DataProblem\", \"surface\": \"query latency\"}, {\"type\": \"DataProblem\", \"surface\": \"indexing and scalability\"}, {\"type\": \"Technology\", \"surface\": \"query latency\"}]}, {\"p\": 5, \"text\": \"CPU utilization further reinforced this trend. PostgreSQL performed adequately during insertions and retrievals, however, its efficiency decreased significantly at peak utilization with CPU usage exceeding 300% with increasing record sizes.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"PostgreSQL\"}, {\"type\": \"DataProblem\", \"surface\": \"insertions and retrievals\"}, {\"type\": \"DataProblem\", \"surface\": \"peak utilization\"}]}, {\"p\": 6, \"text\": \"Neo4j consistently used 60–70% less CPU and 40% less memory than SQL during complex graph traversals. Neo4j’s storage footprint decreased by 80% and demonstrated horizontal scalability, validating its suitability for real-time, multimodal, and feedback-enhanced urban transportation analytics.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"Neo4j\"}, {\"type\": \"Method\", \"surface\": \"SQL\"}, {\"type\": \"DataProblem\", \"surface\": \"complex graph traversals\"}, {\"type\": \"DataProblem\", \"surface\": \"storage footprint\"}, {\"type\": \"Technology\", \"surface\": \"complex graph traversals\"}, {\"type\": \"Technology\", \"surface\": \"storage footprint\"}]}, {\"p\": 7, \"text\": \"These findings reiterate that the graph-based system offers enhanced computational performance and establishes a structural and energy-efficient basis for future human-centered, data-intensive transportation system capable of integrating structured and unstructured data at scale through capturing comprehensive travel experiences in large-scale, real-world mobility studies.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"structured and unstructured data\"}, {\"type\": \"DataProblem\", \"surface\": \"large-scale, real-world mobility studies\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:23:46.9032456Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Recent advances in communication, mobility, and sensing technologies\",\n      \"t\": \"detailed travel data\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Recent advances in communication, mobility, and sensing technologies\",\n      \"t\": \"real-time contextual feedback\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"real-time, multimodal feedback framework\",\n      \"t\": \"link trip records with video, audio, images, text, and documents\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"graph database (Neo4j)\",\n      \"t\": \"relational database (PostgreSQL and SQL)\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"graph database (Neo4j)\",\n      \"t\": \"relational database (PostgreSQL and SQL)\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"Neo4j\",\n      \"t\": \"query latency\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"Neo4j\",\n      \"t\": \"indexing and scalability\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"PostgreSQL\",\n      \"t\": \"insertions and retrievals\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"PostgreSQL\",\n      \"t\": \"peak utilization\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"Neo4j\",\n      \"t\": \"complex graph traversals\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"Neo4j\",\n      \"t\": \"storage footprint\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8292312200,
+    "load_duration": 6319500,
+    "prompt_eval_count": 1414,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 260773000,
+    "eval_count": 452,
+    "eval_duration": 5829383000
+  },
+  "received_at_utc": "2026-12-01T10:23:46.903749+00:00"
+}

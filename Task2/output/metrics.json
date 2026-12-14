@@ -1,0 +1,186 @@
+{
+  "holdout_passages": 16,
+  "reference_mentions": 58,
+  "reference_domain_relationships": {
+    "USES": 1,
+    "ADDRESSES": 10
+  },
+  "detection_both_policies": {
+    "entities": {
+      "TP": 14,
+      "FP": 30,
+      "FN": 44,
+      "precision": 0.3181818181818182,
+      "recall": 0.2413793103448276,
+      "F1": 0.27450980392156865
+    },
+    "USES": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 1,
+      "precision": null,
+      "recall": 0.0,
+      "F1": 0.0
+    },
+    "ADDRESSES": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 10,
+      "precision": null,
+      "recall": 0.0,
+      "F1": 0.0
+    },
+    "domain_relationships": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 11,
+      "precision": null,
+      "recall": 0.0,
+      "F1": 0.0
+    },
+    "DISCUSSES": {
+      "TP": 14,
+      "FP": 30,
+      "FN": 44,
+      "precision": 0.3181818181818182,
+      "recall": 0.2413793103448276,
+      "F1": 0.27450980392156865
+    },
+    "all_relationships": {
+      "TP": 14,
+      "FP": 30,
+      "FN": 55,
+      "precision": 0.3181818181818182,
+      "recall": 0.2028985507246377,
+      "F1": 0.24778761061946902
+    }
+  },
+  "baseline": {
+    "matching": {
+      "checked": 14,
+      "correct": 4,
+      "wrong": 10,
+      "unresolved": 0,
+      "aligned_canonical": 13,
+      "correct_canonical": 3,
+      "wrong_canonical": 0,
+      "canonical_routed_local": 10,
+      "canonical_unresolved": 0,
+      "unresolved_all_predictions": 0
+    },
+    "identity_aware": {
+      "entities": {
+        "TP": 4,
+        "FP": 40,
+        "FN": 54,
+        "precision": 0.09090909090909091,
+        "recall": 0.06896551724137931,
+        "F1": 0.0784313725490196
+      },
+      "USES": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "ADDRESSES": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 10,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "domain_relationships": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 11,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "DISCUSSES": {
+        "TP": 4,
+        "FP": 40,
+        "FN": 54,
+        "precision": 0.09090909090909091,
+        "recall": 0.06896551724137931,
+        "F1": 0.0784313725490196
+      },
+      "all_relationships": {
+        "TP": 4,
+        "FP": 40,
+        "FN": 65,
+        "precision": 0.09090909090909091,
+        "recall": 0.057971014492753624,
+        "F1": 0.07079646017699115
+      }
+    }
+  },
+  "aliases": {
+    "matching": {
+      "checked": 14,
+      "correct": 14,
+      "wrong": 0,
+      "unresolved": 0,
+      "aligned_canonical": 13,
+      "correct_canonical": 13,
+      "wrong_canonical": 0,
+      "canonical_routed_local": 0,
+      "canonical_unresolved": 0,
+      "unresolved_all_predictions": 0
+    },
+    "identity_aware": {
+      "entities": {
+        "TP": 14,
+        "FP": 30,
+        "FN": 44,
+        "precision": 0.3181818181818182,
+        "recall": 0.2413793103448276,
+        "F1": 0.27450980392156865
+      },
+      "USES": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "ADDRESSES": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 10,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "domain_relationships": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 11,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "DISCUSSES": {
+        "TP": 14,
+        "FP": 30,
+        "FN": 44,
+        "precision": 0.3181818181818182,
+        "recall": 0.2413793103448276,
+        "F1": 0.27450980392156865
+      },
+      "all_relationships": {
+        "TP": 14,
+        "FP": 30,
+        "FN": 55,
+        "precision": 0.3181818181818182,
+        "recall": 0.2028985507246377,
+        "F1": 0.24778761061946902
+      }
+    }
+  }
+}

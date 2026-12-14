@@ -1,0 +1,1318 @@
+{
+  "missed_mentions": [
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 75,
+      "end": 99,
+      "surface": "complex network analysis",
+      "identity": "Complex network analysis"
+    },
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 109,
+      "end": 132,
+      "surface": "Graph Fourier Transform",
+      "identity": "Graph Fourier Transform"
+    },
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 134,
+      "end": 137,
+      "surface": "GFT",
+      "identity": "Graph Fourier Transform"
+    },
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 146,
+      "end": 149,
+      "surface": "GFT",
+      "identity": "Graph Fourier Transform"
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "DataProblem",
+      "start": 97,
+      "end": 176,
+      "surface": "querying and integrating differently structured graph and (semi)structured data",
+      "identity": "Heterogeneous-source integration"
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "DataProblem",
+      "start": 211,
+      "end": 271,
+      "surface": "lack of operators allowing combinations of (multiple) graphs",
+      "identity": "Combining multiple graphs in query languages"
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "DataProblem",
+      "start": 386,
+      "end": 425,
+      "surface": "nested multidimensional representations",
+      "identity": "Representing nested multidimensional data"
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "Method",
+      "start": 306,
+      "end": 317,
+      "surface": "graph joins",
+      "identity": "Graph join"
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "Method",
+      "start": 427,
+      "end": 440,
+      "surface": "graph nesting",
+      "identity": "Graph nesting"
+    },
+    {
+      "passage_id": "W2996825971-p3",
+      "type": "Technology",
+      "start": 200,
+      "end": 221,
+      "surface": "blockchain technology",
+      "identity": "Blockchain"
+    },
+    {
+      "passage_id": "W3009561616-p1",
+      "type": "DataProblem",
+      "start": 242,
+      "end": 336,
+      "surface": "sensor data consisting of semantic meta data as well as time series data have to be integrated",
+      "identity": "Sensor metadata and time-series integration"
+    },
+    {
+      "passage_id": "W3009561616-p1",
+      "type": "Technology",
+      "start": 17,
+      "end": 35,
+      "surface": "Smart Data Service",
+      "identity": "Smart Data Service"
+    },
+    {
+      "passage_id": "W3009561616-p1",
+      "type": "Technology",
+      "start": 354,
+      "end": 369,
+      "surface": "knowledge graph",
+      "identity": "Knowledge Graph"
+    },
+    {
+      "passage_id": "W3044124638-p2",
+      "type": "DataProblem",
+      "start": 341,
+      "end": 371,
+      "surface": "arbitrary heterogeneous inputs",
+      "identity": "Heterogeneous input data"
+    },
+    {
+      "passage_id": "W3044124638-p2",
+      "type": "Method",
+      "start": 267,
+      "end": 298,
+      "surface": "extract-transform-load work ows",
+      "identity": "ETL"
+    },
+    {
+      "passage_id": "W3170986249-p2",
+      "type": "DataProblem",
+      "start": 100,
+      "end": 131,
+      "surface": "multi-omics data classification",
+      "identity": "Multi-omics data classification"
+    },
+    {
+      "passage_id": "W3170986249-p2",
+      "type": "Method",
+      "start": 0,
+      "end": 7,
+      "surface": "MOGONET",
+      "identity": "MOGONET"
+    },
+    {
+      "passage_id": "W3170986249-p2",
+      "type": "Method",
+      "start": 25,
+      "end": 48,
+      "surface": "omics-specific learning",
+      "identity": "@local"
+    },
+    {
+      "passage_id": "W3170986249-p2",
+      "type": "Method",
+      "start": 53,
+      "end": 85,
+      "surface": "cross-omics correlation learning",
+      "identity": "@local"
+    },
+    {
+      "passage_id": "W3170986249-p2",
+      "type": "Method",
+      "start": 153,
+      "end": 160,
+      "surface": "MOGONET",
+      "identity": "MOGONET"
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "DataProblem",
+      "start": 366,
+      "end": 392,
+      "surface": "model scientific questions",
+      "identity": "Modeling scientific questions"
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Method",
+      "start": 341,
+      "end": 362,
+      "surface": "(middle-out) approach",
+      "identity": "Middle-out FAIR data integration"
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Technology",
+      "start": 44,
+      "end": 60,
+      "surface": "Knowledge Graphs",
+      "identity": "Knowledge Graph"
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Technology",
+      "start": 176,
+      "end": 192,
+      "surface": "small ontologies",
+      "identity": "Ontology"
+    },
+    {
+      "passage_id": "W4288421632-p4",
+      "type": "DataProblem",
+      "start": 178,
+      "end": 198,
+      "surface": "knowledge extraction",
+      "identity": "Knowledge extraction from multi-omics data"
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 212,
+      "end": 247,
+      "surface": "fast and on-demand data exploration",
+      "identity": "On-demand data exploration"
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "Method",
+      "start": 0,
+      "end": 18,
+      "surface": "Schema integration",
+      "identity": "Schema Integration"
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "Method",
+      "start": 172,
+      "end": 196,
+      "surface": "virtual data integration",
+      "identity": "Virtual data integration"
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "Method",
+      "start": 252,
+      "end": 267,
+      "surface": "query rewriting",
+      "identity": "Query Rewriting"
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "Technology",
+      "start": 89,
+      "end": 97,
+      "surface": "wrappers",
+      "identity": "Data source wrapper"
+    },
+    {
+      "passage_id": "W4389297535-p2",
+      "type": "Method",
+      "start": 335,
+      "end": 355,
+      "surface": "Graph Neural Network",
+      "identity": "Graph Neural Network"
+    },
+    {
+      "passage_id": "W4389297535-p2",
+      "type": "Method",
+      "start": 357,
+      "end": 360,
+      "surface": "GNN",
+      "identity": "Graph Neural Network"
+    },
+    {
+      "passage_id": "W4392903133-p1",
+      "type": "DataProblem",
+      "start": 196,
+      "end": 226,
+      "surface": "heterogeneous data integration",
+      "identity": "Heterogeneous-source integration"
+    },
+    {
+      "passage_id": "W4405385397-p1",
+      "type": "DataProblem",
+      "start": 155,
+      "end": 208,
+      "surface": "achieving both explainable and expressive integration",
+      "identity": "Explainable and expressive data integration"
+    },
+    {
+      "passage_id": "W4413348275-p1",
+      "type": "Method",
+      "start": 0,
+      "end": 35,
+      "surface": "The Data Distillery Knowledge Graph",
+      "identity": "Data Distillery Knowledge Graph framework"
+    },
+    {
+      "passage_id": "W4413348275-p1",
+      "type": "Method",
+      "start": 37,
+      "end": 41,
+      "surface": "DDKG",
+      "identity": "Data Distillery Knowledge Graph framework"
+    },
+    {
+      "passage_id": "W4413348275-p1",
+      "type": "Technology",
+      "start": 263,
+      "end": 282,
+      "surface": "unified graph model",
+      "identity": "Graph data model"
+    },
+    {
+      "passage_id": "W4415884556-p3",
+      "type": "DataProblem",
+      "start": 272,
+      "end": 296,
+      "surface": "integrate dispersed data",
+      "identity": "Heterogeneous-source integration"
+    },
+    {
+      "passage_id": "W4415884556-p3",
+      "type": "Method",
+      "start": 38,
+      "end": 82,
+      "surface": "data collection, cleaning, and consolidation",
+      "identity": "@local"
+    },
+    {
+      "passage_id": "W4415884556-p3",
+      "type": "Technology",
+      "start": 186,
+      "end": 202,
+      "surface": "knowledge graphs",
+      "identity": "Knowledge Graph"
+    },
+    {
+      "passage_id": "W4415884556-p3",
+      "type": "Technology",
+      "start": 328,
+      "end": 344,
+      "surface": "knowledge graphs",
+      "identity": "Knowledge Graph"
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 278,
+      "end": 316,
+      "surface": "handling dynamic and evolving datasets",
+      "identity": "Managing evolving datasets"
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "Technology",
+      "start": 17,
+      "end": 29,
+      "surface": "graph models",
+      "identity": "Graph data model"
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "Technology",
+      "start": 259,
+      "end": 274,
+      "surface": "graph databases",
+      "identity": "Graph Database"
+    }
+  ],
+  "incorrect_mentions": [
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 3,
+      "end": 23,
+      "surface": "proposed an approach",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:2442cdc285603284451814d2",
+        "name": "proposed an approach"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:2442cdc285603284451814d2",
+        "name": "proposed an approach"
+      }
+    },
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 27,
+      "end": 99,
+      "surface": "combine commonly used topological features from complex network analysis",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:ea530d38cab07d6586ccd4c7",
+        "name": "combine commonly used topological features from complex network analysis"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:ea530d38cab07d6586ccd4c7",
+        "name": "combine commonly used topological features from complex network analysis"
+      }
+    },
+    {
+      "passage_id": "W2806772946-p2",
+      "type": "Method",
+      "start": 109,
+      "end": 138,
+      "surface": "Graph Fourier Transform (GFT)",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:92ffe2346783a1db5bb503ac",
+        "name": "Graph Fourier Transform (GFT)"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:92ffe2346783a1db5bb503ac",
+        "name": "Graph Fourier Transform (GFT)"
+      }
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "DataProblem",
+      "start": 65,
+      "end": 176,
+      "surface": "no data model suitable for both querying and integrating differently structured graph and (semi)structured data",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:aebfa37bd4adf55ad683cd41",
+        "name": "no data model suitable for both querying and integrating differently structured graph and (semi)structured data"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:aebfa37bd4adf55ad683cd41",
+        "name": "no data model suitable for both querying and integrating differently structured graph and (semi)structured data"
+      }
+    },
+    {
+      "passage_id": "W2898162043-p1",
+      "type": "DataProblem",
+      "start": 211,
+      "end": 318,
+      "surface": "lack of operators allowing combinations of (multiple) graphs in current graph query languages (graph joins)",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:604f72eb77e7536ee9858c95",
+        "name": "lack of operators allowing combinations of (multiple) graphs in current graph query languages (graph joins)"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:604f72eb77e7536ee9858c95",
+        "name": "lack of operators allowing combinations of (multiple) graphs in current graph query languages (graph joins)"
+      }
+    },
+    {
+      "passage_id": "W3009561616-p1",
+      "type": "DataProblem",
+      "start": 242,
+      "end": 369,
+      "surface": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:6dcc3ef9912182c63ad99f62",
+        "name": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:6dcc3ef9912182c63ad99f62",
+        "name": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph"
+      }
+    },
+    {
+      "passage_id": "W3009561616-p1",
+      "type": "Method",
+      "start": 17,
+      "end": 35,
+      "surface": "Smart Data Service",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:6dbf22d70858cfaca24c739a",
+        "name": "Smart Data Service"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:6dbf22d70858cfaca24c739a",
+        "name": "Smart Data Service"
+      }
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "DataProblem",
+      "start": 67,
+      "end": 168,
+      "surface": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:357d1cff741d961eb48ef5a8",
+        "name": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:357d1cff741d961eb48ef5a8",
+        "name": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions"
+      }
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Method",
+      "start": 176,
+      "end": 230,
+      "surface": "small ontologies that embed large reference taxonomies",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:a4abfdf87c1b062b22c8b16d",
+        "name": "small ontologies that embed large reference taxonomies"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:a4abfdf87c1b062b22c8b16d",
+        "name": "small ontologies that embed large reference taxonomies"
+      }
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Method",
+      "start": 255,
+      "end": 296,
+      "surface": "tactical scientific questions (bottom-up)",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:36347942295e396104e1d8a3",
+        "name": "tactical scientific questions (bottom-up)"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:36347942295e396104e1d8a3",
+        "name": "tactical scientific questions (bottom-up)"
+      }
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Method",
+      "start": 300,
+      "end": 353,
+      "surface": "common taxonomies and reference datasets (middle-out)",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:e5ef0162fc23e693726a86b2",
+        "name": "common taxonomies and reference datasets (middle-out)"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:e5ef0162fc23e693726a86b2",
+        "name": "common taxonomies and reference datasets (middle-out)"
+      }
+    },
+    {
+      "passage_id": "W3210649451-p1",
+      "type": "Method",
+      "start": 408,
+      "end": 441,
+      "surface": "enterprise master data strategies",
+      "baseline": {
+        "scope": "local",
+        "id": "Method:local:d7459d89daaaf1ce4d4908a8",
+        "name": "enterprise master data strategies"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Method:local:d7459d89daaaf1ce4d4908a8",
+        "name": "enterprise master data strategies"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 64,
+      "end": 84,
+      "surface": "data source schemata",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:71176932212d959035323bbf",
+        "name": "data source schemata"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:71176932212d959035323bbf",
+        "name": "data source schemata"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 89,
+      "end": 97,
+      "surface": "wrappers",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:9d638d7c2de43deadfbca8b5",
+        "name": "wrappers"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:9d638d7c2de43deadfbca8b5",
+        "name": "wrappers"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 101,
+      "end": 125,
+      "surface": "global integrated schema",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:c280d8f6462dfa41c07793a0",
+        "name": "global integrated schema"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:c280d8f6462dfa41c07793a0",
+        "name": "global integrated schema"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 134,
+      "end": 155,
+      "surface": "mappings between them",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:263c42b1605369ab613d4d07",
+        "name": "mappings between them"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:263c42b1605369ab613d4d07",
+        "name": "mappings between them"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 205,
+      "end": 247,
+      "surface": "enable fast and on-demand data exploration",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:4f945c8649df9774f8a41e1b",
+        "name": "enable fast and on-demand data exploration"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:4f945c8649df9774f8a41e1b",
+        "name": "enable fast and on-demand data exploration"
+      }
+    },
+    {
+      "passage_id": "W4380088341-p2",
+      "type": "DataProblem",
+      "start": 252,
+      "end": 267,
+      "surface": "query rewriting",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:b94b1a026346457e00227d0d",
+        "name": "query rewriting"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:b94b1a026346457e00227d0d",
+        "name": "query rewriting"
+      }
+    },
+    {
+      "passage_id": "W4389297535-p2",
+      "type": "DataProblem",
+      "start": 92,
+      "end": 121,
+      "surface": "associations between entities",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:47b54dd42ae5b10d18e5b391",
+        "name": "associations between entities"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:47b54dd42ae5b10d18e5b391",
+        "name": "associations between entities"
+      }
+    },
+    {
+      "passage_id": "W4389297535-p2",
+      "type": "Technology",
+      "start": 250,
+      "end": 271,
+      "surface": "graph-structured data",
+      "baseline": {
+        "scope": "local",
+        "id": "Technology:local:67a9da23006c73ec37c17ca4",
+        "name": "graph-structured data"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Technology:local:67a9da23006c73ec37c17ca4",
+        "name": "graph-structured data"
+      }
+    },
+    {
+      "passage_id": "W4405385397-p1",
+      "type": "DataProblem",
+      "start": 106,
+      "end": 144,
+      "surface": "identifying specialized subpopulations",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:e47701c7267a823cf33c59a8",
+        "name": "identifying specialized subpopulations"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:e47701c7267a823cf33c59a8",
+        "name": "identifying specialized subpopulations"
+      }
+    },
+    {
+      "passage_id": "W4405385397-p1",
+      "type": "DataProblem",
+      "start": 240,
+      "end": 280,
+      "surface": "complex relationships between modalities",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:8875b52d777abbf251b28492",
+        "name": "complex relationships between modalities"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:8875b52d777abbf251b28492",
+        "name": "complex relationships between modalities"
+      }
+    },
+    {
+      "passage_id": "W4413348275-p1",
+      "type": "DataProblem",
+      "start": 189,
+      "end": 211,
+      "surface": "translational research",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:90f46f86cc80f127d504a6d0",
+        "name": "translational research"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:90f46f86cc80f127d504a6d0",
+        "name": "translational research"
+      }
+    },
+    {
+      "passage_id": "W4413348275-p1",
+      "type": "Technology",
+      "start": 4,
+      "end": 42,
+      "surface": "Data Distillery Knowledge Graph (DDKG)",
+      "baseline": {
+        "scope": "local",
+        "id": "Technology:local:450e83f3caa422e9ce7ffe48",
+        "name": "Data Distillery Knowledge Graph (DDKG)"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "Technology:local:450e83f3caa422e9ce7ffe48",
+        "name": "Data Distillery Knowledge Graph (DDKG)"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 37,
+      "end": 56,
+      "surface": "dynamically updated",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:eca14ee2c32fe09b0e4795af",
+        "name": "dynamically updated"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:eca14ee2c32fe09b0e4795af",
+        "name": "dynamically updated"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 106,
+      "end": 137,
+      "surface": "advanced analytics capabilities",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:245a1bed9e08b5ac55511501",
+        "name": "advanced analytics capabilities"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:245a1bed9e08b5ac55511501",
+        "name": "advanced analytics capabilities"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 189,
+      "end": 204,
+      "surface": "social networks",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:6b6c60f261eddb17379177ab",
+        "name": "social networks"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:6b6c60f261eddb17379177ab",
+        "name": "social networks"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 206,
+      "end": 221,
+      "surface": "fraud detection",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:05ed7e1973097774763d8765",
+        "name": "fraud detection"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:05ed7e1973097774763d8765",
+        "name": "fraud detection"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 227,
+      "end": 230,
+      "surface": "IoT",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:0b134ca07ca3d4671c7ae7e4",
+        "name": "IoT"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:0b134ca07ca3d4671c7ae7e4",
+        "name": "IoT"
+      }
+    },
+    {
+      "passage_id": "W7171384761-p3",
+      "type": "DataProblem",
+      "start": 287,
+      "end": 316,
+      "surface": "dynamic and evolving datasets",
+      "baseline": {
+        "scope": "local",
+        "id": "DataProblem:local:22907ea804b15862a45fabb1",
+        "name": "dynamic and evolving datasets"
+      },
+      "aliases": {
+        "scope": "local",
+        "id": "DataProblem:local:22907ea804b15862a45fabb1",
+        "name": "dynamic and evolving datasets"
+      }
+    }
+  ],
+  "missed_domain_relationships": [
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W3170986249-p2",
+        "type": "Method",
+        "start": 0,
+        "end": 7,
+        "surface": "MOGONET",
+        "identity": "MOGONET"
+      },
+      "target": {
+        "passage_id": "W3170986249-p2",
+        "type": "DataProblem",
+        "start": 100,
+        "end": 131,
+        "surface": "multi-omics data classification",
+        "identity": "Multi-omics data classification"
+      },
+      "quote": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification",
+      "quote_start": 0,
+      "quote_end": 131
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W3210649451-p1",
+        "type": "Method",
+        "start": 341,
+        "end": 362,
+        "surface": "(middle-out) approach",
+        "identity": "Middle-out FAIR data integration"
+      },
+      "target": {
+        "passage_id": "W3210649451-p1",
+        "type": "DataProblem",
+        "start": 366,
+        "end": 392,
+        "surface": "model scientific questions",
+        "identity": "Modeling scientific questions"
+      },
+      "quote": "(middle-out) approach to model scientific questions",
+      "quote_start": 341,
+      "quote_end": 392
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4380088341-p2",
+        "type": "Method",
+        "start": 172,
+        "end": 196,
+        "surface": "virtual data integration",
+        "identity": "Virtual data integration"
+      },
+      "target": {
+        "passage_id": "W4380088341-p2",
+        "type": "DataProblem",
+        "start": 212,
+        "end": 247,
+        "surface": "fast and on-demand data exploration",
+        "identity": "On-demand data exploration"
+      },
+      "quote": "virtual data integration systems enable fast and on-demand data exploration",
+      "quote_start": 172,
+      "quote_end": 247
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 196,
+        "end": 226,
+        "surface": "heterogeneous data integration",
+        "identity": "Heterogeneous-source integration"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration",
+      "quote_start": 157,
+      "quote_end": 226
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 239,
+        "end": 260,
+        "surface": "schema transformation",
+        "identity": "Schema transformation"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation",
+      "quote_start": 157,
+      "quote_end": 260
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 262,
+        "end": 278,
+        "surface": "feature encoding",
+        "identity": "Feature encoding"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding",
+      "quote_start": 157,
+      "quote_end": 278
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 280,
+        "end": 295,
+        "surface": "entity matching",
+        "identity": "Entity matching task"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching",
+      "quote_start": 157,
+      "quote_end": 295
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 297,
+        "end": 310,
+        "surface": "deduplication",
+        "identity": "Duplicate removal task"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication",
+      "quote_start": 157,
+      "quote_end": 310
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4392903133-p1",
+        "type": "Method",
+        "start": 157,
+        "end": 164,
+        "surface": "Pyramid",
+        "identity": "Pyramid heterogeneous data integration"
+      },
+      "target": {
+        "passage_id": "W4392903133-p1",
+        "type": "DataProblem",
+        "start": 316,
+        "end": 333,
+        "surface": "mapping retrieval",
+        "identity": "Mapping retrieval"
+      },
+      "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval",
+      "quote_start": 157,
+      "quote_end": 333
+    },
+    {
+      "type": "ADDRESSES",
+      "method": {
+        "passage_id": "W4413348275-p1",
+        "type": "Method",
+        "start": 0,
+        "end": 35,
+        "surface": "The Data Distillery Knowledge Graph",
+        "identity": "Data Distillery Knowledge Graph framework"
+      },
+      "target": {
+        "passage_id": "W4413348275-p1",
+        "type": "DataProblem",
+        "start": 62,
+        "end": 129,
+        "surface": "semantic integration and querying of biomedical data across domains",
+        "identity": "Cross-domain biomedical data integration and querying"
+      },
+      "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains",
+      "quote_start": 0,
+      "quote_end": 129
+    },
+    {
+      "type": "USES",
+      "method": {
+        "passage_id": "W3210649451-p1",
+        "type": "Method",
+        "start": 341,
+        "end": 362,
+        "surface": "(middle-out) approach",
+        "identity": "Middle-out FAIR data integration"
+      },
+      "target": {
+        "passage_id": "W3210649451-p1",
+        "type": "Technology",
+        "start": 176,
+        "end": 192,
+        "surface": "small ontologies",
+        "identity": "Ontology"
+      },
+      "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach",
+      "quote_start": 170,
+      "quote_end": 362
+    }
+  ],
+  "incorrect_domain_relationships": [],
+  "identity": {
+    "baseline": [
+      {
+        "prediction": {
+          "passage_id": "W3044124638-p2",
+          "type": "DataProblem",
+          "start": 168,
+          "end": 208,
+          "surface": "make sense of such heterogeneous corpora",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:07ffec966773c7e0da23b7f2",
+            "name": "make sense of such heterogeneous corpora"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:heterogeneous-source-integration",
+            "name": "Heterogeneous-source integration"
+          }
+        },
+        "expected_identity": "Heterogeneous-source integration"
+      },
+      {
+        "prediction": {
+          "passage_id": "W3044124638-p2",
+          "type": "DataProblem",
+          "start": 412,
+          "end": 457,
+          "surface": "add (or remove) datasets to (from) the corpus",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:0de4d5650d007f0c3b440598",
+            "name": "add (or remove) datasets to (from) the corpus"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:changing-corpus-membership",
+            "name": "Changing corpus membership"
+          }
+        },
+        "expected_identity": "Changing corpus membership"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4413348275-p1",
+          "type": "DataProblem",
+          "start": 62,
+          "end": 129,
+          "surface": "semantic integration and querying of biomedical data across domains",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:e45553437bf50255c48e6889",
+            "name": "semantic integration and querying of biomedical data across domains"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:cross-domain-biomedical-data-integration-and-querying",
+            "name": "Cross-domain biomedical data integration and querying"
+          }
+        },
+        "expected_identity": "Cross-domain biomedical data integration and querying"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4405385397-p1",
+          "type": "DataProblem",
+          "start": 9,
+          "end": 48,
+          "surface": "Integrating multi-omic single-cell data",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:844d6c1cc9fe82e6292586e5",
+            "name": "Integrating multi-omic single-cell data"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:multimodal-single-cell-data-integration",
+            "name": "Multimodal single-cell data integration"
+          }
+        },
+        "expected_identity": "Multimodal single-cell data integration"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4392903133-p1",
+          "type": "DataProblem",
+          "start": 61,
+          "end": 142,
+          "surface": "integrating heterogeneous datasets into a unified, semantically consistent format",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:ff56c8439f08bf02df6d0846",
+            "name": "integrating heterogeneous datasets into a unified, semantically consistent format"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:heterogeneous-source-integration",
+            "name": "Heterogeneous-source integration"
+          }
+        },
+        "expected_identity": "Heterogeneous-source integration"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4392903133-p1",
+          "type": "Method",
+          "start": 157,
+          "end": 164,
+          "surface": "Pyramid",
+          "baseline": {
+            "scope": "local",
+            "id": "Method:local:110a3aac6768d99445ef7609",
+            "name": "Pyramid"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "Method:pyramid-heterogeneous-data-integration",
+            "name": "Pyramid heterogeneous data integration"
+          }
+        },
+        "expected_identity": "Pyramid heterogeneous data integration"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4392903133-p1",
+          "type": "DataProblem",
+          "start": 280,
+          "end": 295,
+          "surface": "entity matching",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:e33ddb507d8d06af42281b7b",
+            "name": "entity matching"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:entity-matching-task",
+            "name": "Entity matching task"
+          }
+        },
+        "expected_identity": "Entity matching task"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4392903133-p1",
+          "type": "DataProblem",
+          "start": 297,
+          "end": 310,
+          "surface": "deduplication",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:36aa14d245cf17022c448525",
+            "name": "deduplication"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:duplicate-removal-task",
+            "name": "Duplicate removal task"
+          }
+        },
+        "expected_identity": "Duplicate removal task"
+      },
+      {
+        "prediction": {
+          "passage_id": "W4288421632-p4",
+          "type": "DataProblem",
+          "start": 112,
+          "end": 158,
+          "surface": "extract useful knowledge from multi-omics data",
+          "baseline": {
+            "scope": "local",
+            "id": "DataProblem:local:c360cd694262249ac69381a2",
+            "name": "extract useful knowledge from multi-omics data"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "DataProblem:knowledge-extraction-from-multi-omics-data",
+            "name": "Knowledge extraction from multi-omics data"
+          }
+        },
+        "expected_identity": "Knowledge extraction from multi-omics data"
+      },
+      {
+        "prediction": {
+          "passage_id": "W3009561616-p1",
+          "type": "Technology",
+          "start": 46,
+          "end": 69,
+          "surface": "Semantic Web technology",
+          "baseline": {
+            "scope": "local",
+            "id": "Technology:local:fa7af9228ccd6c1fc9d5fc29",
+            "name": "Semantic Web technology"
+          },
+          "aliases": {
+            "scope": "canonical",
+            "id": "Technology:semantic-web",
+            "name": "Semantic Web"
+          }
+        },
+        "expected_identity": "Semantic Web"
+      }
+    ],
+    "aliases": []
+  }
+}

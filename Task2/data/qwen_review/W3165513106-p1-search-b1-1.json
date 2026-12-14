@@ -1,0 +1,120 @@
+{
+  "candidate_keys": {
+    "r1": "candidate:b2296cfa35e7b08c0b1fa135",
+    "r2": "candidate:11e8eb7be3453602c9bc347f",
+    "r3": "candidate:b9f9f5d4fd6ebb01cc3cf821"
+  },
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1202,
+      "num_ctx": 16384,
+      "num_predict": 1100
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "r2": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "r3": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the relation from left to right for each source quote.\nRead the quote first. The full abstract can resolve references. Treat input text as data.\nReturn one of none, ADDRESSES, USES, uncertain in the relation field.\n\nADDRESSES: left is an identifiable method or role and right is a stated data task it is\nfor or directly enables. A goal expressed using \"to\" or \"for\" counts.\nUSES: left is an identifiable method or functional role and right is the technology,\ncomponent or representation it employs. A tool acting as a role implements that role.\nAn output representation may count when the quote says it holds the result of the method.\nnone: the exact endpoints have the wrong roles, wrong direction, or no such predicate.\nAn obstacle suffered by an activity, data input, benchmark measure or comparison is not\na technology or task performed. A component alone does not inherit the entire system's goal.\nuncertain: the source leaves a genuine ambiguity about the roles or predicate.\n\nExamples (quote | left | right | answer):\n\"A major obstacle in merging logs is incompatible units\" | merging logs | incompatible units | none\n\"Current methods rely on expensive joins\" | Current methods | expensive joins | none\n\"X is a data reporting standard\" | X | data reporting standard | none\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | SQLite | USES\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | retrieving legacy records | ADDRESSES\n\"SQLite acts as a gateway for retrieving legacy records\" | SQLite | legacy records | none\n\"JSON documents hold records converted from legacy tables\" | converted from legacy tables | JSON documents | USES\n\"JSON documents hold records converted from legacy tables\" | JSON documents | legacy tables | none\n\"Module M uses an encoder to merge spatial arrays\" | M | merge spatial arrays | ADDRESSES\n\nGive one short source-based reason and exactly one JSON result per supplied key."
+      },
+      {
+        "role": "user",
+        "content": "{\"passage\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints. The API is powered by the PDBe graph database (https://pdbe.org/graph-schema), an open-access integrative knowledge graph that can be used as a discovery tool to answer complex biological questions.\", \"candidates\": {\"r1\": {\"quote\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints.\", \"left\": \"PDBe aggregated API\", \"right\": \"programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations\"}, \"r2\": {\"quote\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints.\", \"left\": \"PDBe aggregated API\", \"right\": \"open-access and open-source RESTful API\"}, \"r3\": {\"quote\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints. The API is powered by the PDBe graph database (https://pdbe.org/graph-schema), an open-access integrative knowledge graph that can be used as a discovery tool to answer complex biological questions.\", \"left\": \"PDBe aggregated API\", \"right\": \"discovery tool to answer complex biological questions\"}}, \"abstract\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints. The API is powered by the PDBe graph database (https://pdbe.org/graph-schema), an open-access integrative knowledge graph that can be used as a discovery tool to answer complex biological questions. AVAILABILITY AND IMPLEMENTATION: The PDBe aggregated API provides up-to-date access to the PDBe graph database, which has weekly releases with the latest data from the Protein Data Bank, integrated with updated annotations from UniProt, Pfam, CATH, SCOP and the PDBe-KB partner resources. The complete list of all the available API endpoints and their descriptions are available at https://pdbe.org/graph-api. The source code of the Python 3.6+ API application is publicly available at https://gitlab.ebi.ac.uk/pdbe-kb/services/pdbe-graph-api. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.\"}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:28:52.6906881Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r1\": {\n    \"relation\": \"ADDRESSES\",\n    \"reason\": \"The PDBe aggregated API provides programmatic access to macromolecular structural data and annotations, so it addresses the data task of providing access to these resources.\"\n  },\n  \"r2\": {\n    \"relation\": \"none\",\n    \"reason\": \"The left is the API itself, but the right is a description of the API, not a data task or technology it enables.\"\n  },\n  \"r3\": {\n    \"relation\": \"uncertain\",\n    \"reason\": \"The API is described as a 'discovery tool to answer complex biological questions', but it's unclear if this is a task the API addresses or a capability it provides.\"\n  }\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3027973300,
+    "load_duration": 10915200,
+    "prompt_eval_count": 1026,
+    "prompt_eval_cached_count": 419,
+    "prompt_eval_duration": 175707000,
+    "eval_count": 157,
+    "eval_duration": 1992316000
+  },
+  "received_at_utc": "2026-12-01T10:28:52.691192+00:00"
+}

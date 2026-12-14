@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Graph-Community-Enabled Personalized Course-Job Recommendations with Cross-Domain Data Integration\", \"passages\": [{\"p\": 1, \"text\": \"With millions of students/employees browsing course information and job postings every day, the need for accurate, effective, meaningful, and transparent course and job recommender systems is more evident than ever. The current recommendation research has attracted wide attention in the academic and industrial areas.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"accurate, effective, meaningful, and transparent course and job recommender systems\"}, {\"type\": \"DataProblem\", \"surface\": \"need for accurate, effective, meaningful, and transparent course and job recommender systems\"}]}, {\"p\": 2, \"text\": \"However, existing studies primarily focus on content analysis and user feature extraction of courses or jobs and fail to investigate the problem of cross-domain data integration between career and education. At the same time, it also fails to fully utilize the relations between courses, skills, and jobs, which helps to improve the accuracy of the recommendation.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"cross-domain data integration between career and education\"}, {\"type\": \"DataProblem\", \"surface\": \"relations between courses, skills, and jobs\"}]}, {\"p\": 3, \"text\": \"Therefore, this study aims to propose a novel cross-domain recommendation model that can help students/employees search for suitable courses and jobs. Employing a heterogeneous graph and community detection algorithm, this study presents the Graph-Community-Enabled (GCE) model that merges course profiles and recruiting information data.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"Graph-Community-Enabled (GCE) model\"}, {\"type\": \"Technology\", \"surface\": \"heterogeneous graph\"}, {\"type\": \"Method\", \"surface\": \"community detection algorithm\"}]}, {\"p\": 4, \"text\": \"Specifically, to address the skill difference between occupation and curriculum, the skill community calculated by the community detection algorithm is used to connect curriculum and job information. Then, the innovative heterogeneous graph approach and the random walk algorithm enable cross-domain information recommendation.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"heterogeneous graph approach\"}, {\"type\": \"Method\", \"surface\": \"random walk algorithm\"}, {\"type\": \"DataProblem\", \"surface\": \"skill difference between occupation and curriculum\"}, {\"type\": \"Technology\", \"surface\": \"random walk algorithm\"}]}, {\"p\": 5, \"text\": \"The proposed model is evaluated on real job datasets from recruitment websites and the course datasets from MOOCs and higher education. Experiments show that the model is obviously superior to the classical baselines.\", \"mentions\": []}, {\"p\": 6, \"text\": \"The approach described can be replicated in a variety of education/career situations.\", \"mentions\": []}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:24:58.5396582Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"accurate, effective, meaningful, and transparent course and job recommender systems\",\n      \"t\": \"need for accurate, effective, meaningful, and transparent course and job recommender systems\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"cross-domain data integration between career and education\",\n      \"t\": \"relations between courses, skills, and jobs\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"Graph-Community-Enabled (GCE) model\",\n      \"t\": \"merges course profiles and recruiting information data\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"heterogeneous graph approach\",\n      \"t\": \"cross-domain information recommendation\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"random walk algorithm\",\n      \"t\": \"cross-domain information recommendation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5673271100,
+    "load_duration": 6332800,
+    "prompt_eval_count": 1030,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 171860000,
+    "eval_count": 241,
+    "eval_duration": 3038770000
+  },
+  "received_at_utc": "2026-12-01T10:24:58.540238+00:00"
+}

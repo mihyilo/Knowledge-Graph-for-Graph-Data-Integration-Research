@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph data integration research</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17283e; background: #eaf0f3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100vh; }
+  header { padding: 22px clamp(18px, 4vw, 48px) 18px; color: #fff; background: #14283d; }
+  h1 { margin: 0 0 13px; font-size: clamp(24px, 4vw, 38px); line-height: 1.08; letter-spacing: -.035em; }
+  h2 { margin: 0 0 10px; font-size: 19px; line-height: 1.25; }
+  h3 { margin: 19px 0 7px; font-size: 14px; }
+  p { line-height: 1.45; }
+  button, input, select { font: inherit; }
+  button, select { cursor: pointer; }
+  button { border: 1px solid #c8d7e1; border-radius: 6px; background: #fff; color: #162e44; padding: 7px 10px; }
+  button:hover, button:focus-visible { background: #e8f4f6; border-color: #3b8095; }
+  header button, header select { background: #213d54; color: #fff; border: 1px solid #536e84; border-radius: 6px; padding: 7px 10px; }
+  header button:hover, header button:focus-visible { background: #304e67; }
+  input[type=search] { width: min(390px, 76vw); color: #132b40; background: #fff; padding: 9px 11px; border: 0; border-radius: 6px; }
+  .controls, .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 13px; }
+  .controls { position: relative; }
+  .controls label { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; }
+  .legend { margin-top: 13px; color: #e4edf5; font-size: 12px; }
+  .legend span::before { content: ''; display: inline-block; vertical-align: middle; width: 9px; height: 9px;
+    border-radius: 50%; margin-right: 5px; background: var(--color); }
+  #results { position: absolute; z-index: 3; left: 0; top: 43px; width: min(390px, 76vw);
+    max-height: 285px; overflow: auto; padding: 4px; background: #fff; border: 1px solid #c8d7e1;
+    border-radius: 6px; box-shadow: 0 6px 20px #14283d30; }
+  #results button { display: block; border: 0; width: 100%; text-align: left; }
+  #results p { color: #17283e; margin: 9px; font-size: 14px; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) clamp(285px, 29%, 415px); min-height: 420px; }
+  #stage { position: relative; min-width: 0;
+    background: radial-gradient(circle, #c0d0da 1px, transparent 1px) #f7fafb; background-size: 19px 19px; }
+  #network { position: absolute; inset: 0; }
+  #status { position: absolute; bottom: 13px; left: 15px; padding: 5px 8px; background: #f7fafbf5; border: 1px solid #c8d7e1; border-radius: 5px; font-size: 12px; pointer-events: none; }
+  aside { padding: 21px; min-height: 0; overflow: auto; background: #fff; border-left: 1px solid #c8d7e1; overflow-wrap: anywhere; }
+  #connections { display: grid; gap: 5px; }
+  #connections button { text-align: left; font-size: 13px; }
+  .meta { color: #425b74; font-size: 13px; margin: 6px 0; }
+  blockquote { margin: 8px 0; padding: 6px 10px; border-left: 3px solid #36a1aa; background: #f3f8fa; line-height: 1.45; }
+  ol { padding-left: 20px; } li { margin-bottom: 14px; }
+  a { color: #075d83; }
+  @media (max-width: 760px) {
+    body { display: block; height: auto; }
+    main { grid-template-columns: 1fr; }
+    #stage { min-height: 360px; height: 57vh; }
+    aside { height: auto; min-height: 220px; border: 0; border-top: 1px solid #c8d7e1; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Graph data integration research</h1>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Find a work, author or concept" aria-label="Find a work, author or concept" autocomplete="off">
+    <div id="results" hidden></div>
+    <label><input id="bibliography" type="checkbox"> Include bibliography</label>
+    <label>Neighborhood <select id="depth"><option value="1">1 step</option><option value="2" selected>2 steps</option></select></label>
+    <button id="overview" type="button">Overview</button>
+    <button id="fit" type="button">Fit graph</button>
+  </div>
+  <div id="legend" class="legend" aria-label="Node colors"></div>
+</header>
+<main>
+  <div id="stage">
+    <div id="network" aria-label="Interactive directed graph"></div>
+    <div id="status" role="status"></div>
+  </div>
+  <aside id="details" aria-live="polite"></aside>
+</main>
+<script>/* VIS_NETWORK */</script>
+<script>
+const graph = /* GRAPH_DATA */;
+const colors = {Work: '#446a96', Person: '#a96731', Venue: '#78639f', Method: '#087b82',
+                Technology: '#a44867', DataProblem: '#8b762d'};
+const edgeColors = {DISCUSSES: '#526b82', USES: '#147f89', ADDRESSES: '#9a6f1c',
+                    AUTHORED_BY: '#9c6e4b', PUBLISHED_IN: '#7b6e97'};
+const nodes = new Map(graph.nodes.map(node => [node.id, node]));
+const adjacency = new Map(graph.nodes.map(node => [node.id, []]));
+graph.edges.forEach((edge, id) => {
+  edge.id = id;
+  adjacency.get(edge.source).push(edge);
+  adjacency.get(edge.target).push(edge);
+});
+const search = document.getElementById('search');
+const results = document.getElementById('results');
+const details = document.getElementById('details');
+const bibliography = document.getElementById('bibliography');
+const overview = document.getElementById('overview');
+const depth = document.getElementById('depth');
+const status = document.getElementById('status');
+const legend = document.getElementById('legend');
+
+function element(parent, name, text, className) {
+  const child = document.createElement(name);
+  child.textContent = text;
+  if (className) child.className = className;
+  parent.append(child);
+  return child;
+}
+
+for (const [type, color] of Object.entries(colors)) {
+  element(legend, 'span', type === 'DataProblem' ? 'Data problem' : type).style.setProperty('--color', color);
+}
+function link(parent, url) {
+  if (!/^https?:\/\//i.test(url || '')) return;
+  const a = element(parent, 'a', 'Open source');
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+}
+function bibEdge(edge) {
+  return edge.type === 'AUTHORED_BY' || edge.type === 'PUBLISHED_IN';
+}
+function isVisible(edge) {
+  return bibliography.checked || !bibEdge(edge);
+}
+function neighbor(edge, id) {
+  return edge.source === id ? edge.target : edge.source;
+}
+function edgeLabel(edge) {
+  return edge.type.replaceAll('_', ' ').toLowerCase();
+}
+
+let focus = nodes.has('Technology:graphql') ? 'Technology:graphql' :
+            graph.nodes.find(n => n.type === 'Work' && adjacency.get(n.id).some(isVisible))?.id || graph.nodes[0]?.id;
+if (!graph.edges.some(isVisible)) bibliography.checked = true;
+let whole = true;
+let selected = null;
+let selectedNode = null;
+let activeNodes = new Set();
+let activeEdges = [];
+const network = new vis.Network(document.getElementById('network'), {}, {
+  nodes: {shape: 'dot', size: 9, font: {color: '#17283e', size: 13}},
+  edges: {arrows: {to: {enabled: true, scaleFactor: .55}}, width: 1.4, smooth: false,
+          font: {color: '#22354f', size: 10, strokeColor: '#f7fafb', strokeWidth: 3}},
+  layout: {randomSeed: 42},
+  physics: {solver: 'forceAtlas2Based', stabilization: {iterations: 170}},
+  interaction: {hover: true, dragNodes: true, zoomView: true, dragView: true}
+});
+
+function tooltip(label) {
+  const title = document.createElement('span');
+  title.textContent = label;
+  return title;
+}
+
+function visibleNodes() {
+  if (whole) {
+    return graph.nodes.filter(n => bibliography.checked || (n.type !== 'Person' && n.type !== 'Venue'));
+  }
+  const seen = new Set([focus]);
+  let frontier = [focus];
+  for (let distance = 0; distance < Number(depth.value); distance++) {
+    const next = [];
+    for (const id of frontier) {
+      for (const edge of adjacency.get(id)) {
+        const adjacent = neighbor(edge, id);
+        if (!isVisible(edge) || seen.has(adjacent)) continue;
+        seen.add(adjacent);
+        next.push(adjacent);
+      }
+    }
+    frontier = next;
+  }
+  return [...seen].map(id => nodes.get(id));
+}
+
+function place() {
+  const visible = visibleNodes();
+  activeNodes = new Set(visible.map(n => n.id));
+  activeEdges = graph.edges.filter(edge => isVisible(edge) && activeNodes.has(edge.source) && activeNodes.has(edge.target));
+  network.setData({
+    nodes: new vis.DataSet(visible.map(n => ({id: n.id, label: n.label.length > 38 ? n.label.slice(0, 36) + '…' : n.label,
+                                            color: colors[n.type], title: tooltip(n.label)}))),
+    edges: new vis.DataSet(activeEdges.map(edge => ({id: edge.id, from: edge.source, to: edge.target,
+                                                    label: edge.type, color: edgeColors[edge.type]})))
+  });
+  status.textContent = visible.length + ' nodes · ' + activeEdges.length + ' links';
+}
+
+function showNode(id) {
+  details.replaceChildren();
+  const n = nodes.get(id);
+  element(details, 'h2', n.label);
+  element(details, 'p', [n.type, n.year, n.scope === 'local' ? 'Identity scoped to the source occurrence' : ''].filter(Boolean).join(' · '), 'meta');
+  link(details, n.source_url);
+  const actions = element(details, 'p', '');
+  element(actions, 'button', 'Show neighborhood').onclick = () => {
+    focus = id; whole = false;
+    if (n.type === 'Person' || n.type === 'Venue') bibliography.checked = true;
+    refresh();
+  };
+  const links = adjacency.get(id).filter(isVisible);
+  if (!links.length) {
+    element(details, 'p', 'No links in this view. The bibliography control adds authors and venues.');
+    return;
+  }
+  element(details, 'h3', 'Connections');
+  const list = element(details, 'div', '');
+  list.id = 'connections';
+  for (const edge of links) {
+    const label = nodes.get(neighbor(edge, id)).label;
+    const arrow = edge.source === id ? '→' : '←';
+    element(list, 'button', arrow + ' ' + edgeLabel(edge) + ' · ' + label).onclick = () => showEdge(edge);
+  }
+}
+function showEdge(edge) {
+  selected = edge;
+  selectedNode = null;
+  if (activeEdges.includes(edge)) network.selectEdges([edge.id]);
+  else network.unselectAll();
+  details.replaceChildren();
+  element(details, 'h2', edgeLabel(edge));
+  for (const [id, arrow] of [[edge.source, ''], [edge.target, '→ ']]) {
+    const p = element(details, 'p', arrow);
+    element(p, 'button', nodes.get(id).label).onclick = () => selectNode(id);
+  }
+  const list = element(details, 'ol', '');
+  for (const item of edge.evidence) {
+    const row = element(list, 'li', '');
+    if (item.work_id) element(row, 'strong', nodes.get(item.work_id).label);
+    if (item.passage_id) element(row, 'div', item.passage_id, 'meta');
+    if (item.quote) element(row, 'blockquote', item.quote);
+    if (item.extraction_method) element(row, 'p', [item.status, item.extraction_method].join(' · '), 'meta');
+    link(row, item.provenance);
+  }
+}
+function selectNode(id) {
+  selectedNode = id; selected = null;
+  if (activeNodes.has(id)) network.selectNodes([id], false);
+  else network.unselectAll();
+  showNode(id);
+}
+function refresh() {
+  place();
+  if (selectedNode) {
+    selectNode(selectedNode);
+    return;
+  }
+  if (selected && activeEdges.includes(selected)) {
+    showEdge(selected);
+    return;
+  }
+  selected = null;
+  details.replaceChildren();
+  element(details, 'h2', whole ? 'Graph overview' : 'Neighborhood');
+  element(details, 'p', 'Select a node for details or an arrow for source evidence.');
+}
+function searchNow() {
+  const query = search.value.trim().toLowerCase();
+  results.replaceChildren();
+  results.hidden = !query;
+  if (!query) return;
+  const found = graph.nodes.filter(n => n.label.toLowerCase().includes(query) || n.id.toLowerCase().includes(query))
+    .sort((a, b) => Number(b.label.toLowerCase() === query) - Number(a.label.toLowerCase() === query)).slice(0, 20);
+  for (const node of found) {
+    element(results, 'button', node.label + ' · ' + node.type).onclick = () => {
+      search.value = ''; results.hidden = true; selectNode(node.id);
+    };
+  }
+  if (!found.length) element(results, 'p', 'No matching nodes');
+}
+network.on('click', selection => {
+  if (selection.nodes.length) selectNode(selection.nodes[0]);
+  else if (selection.edges.length) showEdge(graph.edges[selection.edges[0]]);
+});
+search.addEventListener('input', searchNow);
+search.addEventListener('keydown', e => {
+  if (e.key === 'Escape') results.hidden = true;
+  if (e.key === 'Enter' && !results.hidden) results.querySelector('button')?.click();
+});
+document.addEventListener('pointerdown', e => {
+  if (e.target !== search && !results.contains(e.target)) results.hidden = true;
+});
+bibliography.addEventListener('change', refresh);
+depth.addEventListener('change', () => { if (!whole) refresh(); });
+overview.onclick = () => { whole = true; refresh(); };
+document.getElementById('fit').onclick = () => network.fit({animation: true});
+if (focus) refresh();
+</script>
+</body>
+</html>

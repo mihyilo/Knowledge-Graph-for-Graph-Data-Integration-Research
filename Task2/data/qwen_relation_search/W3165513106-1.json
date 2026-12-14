@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"PDBe aggregated API: programmatic access to an integrative knowledge graph of molecular structure data\", \"passages\": [{\"p\": 1, \"text\": \"SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints. The API is powered by the PDBe graph database (https://pdbe.org/graph-schema), an open-access integrative knowledge graph that can be used as a discovery tool to answer complex biological questions.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"PDBe graph database\"}, {\"type\": \"Technology\", \"surface\": \"open-access integrative knowledge graph\"}, {\"type\": \"Method\", \"surface\": \"PDBe aggregated API\"}, {\"type\": \"Technology\", \"surface\": \"RESTful API\"}]}, {\"p\": 2, \"text\": \"AVAILABILITY AND IMPLEMENTATION: The PDBe aggregated API provides up-to-date access to the PDBe graph database, which has weekly releases with the latest data from the Protein Data Bank, integrated with updated annotations from UniProt, Pfam, CATH, SCOP and the PDBe-KB partner resources. The complete list of all the available API endpoints and their descriptions are available at https://pdbe.org/graph-api.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"PDBe graph database\"}, {\"type\": \"Technology\", \"surface\": \"weekly releases\"}, {\"type\": \"Technology\", \"surface\": \"Protein Data Bank\"}, {\"type\": \"Technology\", \"surface\": \"UniProt\"}, {\"type\": \"Technology\", \"surface\": \"Pfam\"}, {\"type\": \"Technology\", \"surface\": \"CATH\"}, {\"type\": \"Technology\", \"surface\": \"SCOP\"}, {\"type\": \"Technology\", \"surface\": \"PDBe-KB partner resources\"}, {\"type\": \"Technology\", \"surface\": \"API endpoints\"}]}, {\"p\": 3, \"text\": \"The source code of the Python 3.6+ API application is publicly available at https://gitlab.ebi.ac.uk/pdbe-kb/services/pdbe-graph-api. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"Python 3.6+ API application\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:23:56.2641809Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"PDBe aggregated API\",\n      \"t\": \"programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"PDBe aggregated API\",\n      \"t\": \"open-access and open-source RESTful API\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"PDBe aggregated API\",\n      \"t\": \"discovery tool to answer complex biological questions\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2934019600,
+    "load_duration": 5890600,
+    "prompt_eval_count": 928,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 142121000,
+    "eval_count": 147,
+    "eval_duration": 1873503000
+  },
+  "received_at_utc": "2026-12-01T10:23:56.264827+00:00"
+}

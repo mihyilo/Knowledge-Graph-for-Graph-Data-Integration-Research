@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"The Data Distillery: A Graph Framework for Semantic Integration and Querying of Biomedical Data\", \"passages\": [{\"p\": 1, \"text\": \"The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains. Built for the NIH Common Fund Data Ecosystem, it supports translational research by linking clinical and experimental datasets in a unified graph model.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"semantic integration and querying of biomedical data across domains\"}, {\"type\": \"DataProblem\", \"surface\": \"translational research\"}, {\"type\": \"Technology\", \"surface\": \"Data Distillery Knowledge Graph (DDKG)\"}]}, {\"p\": 2, \"text\": \"Clinical standards such as ICD-10, SNOMED, and DrugBank are integrated through UMLS, while genomics and basic science data are structured using ontologies and standards such as HPO, GENCODE, Ensembl, STRING, and ClinVar. The DDKG uses a property graph architecture based on the UBKG infrastructure and supports ontology-based ingestion, identifier normalization, and graph-native querying.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"UBKG infrastructure\"}, {\"type\": \"Technology\", \"surface\": \"property graph architecture\"}, {\"type\": \"Technology\", \"surface\": \"UMLS\"}, {\"type\": \"Technology\", \"surface\": \"HPO\"}, {\"type\": \"Technology\", \"surface\": \"GENCODE\"}, {\"type\": \"Technology\", \"surface\": \"Ensembl\"}, {\"type\": \"Technology\", \"surface\": \"STRING\"}, {\"type\": \"Technology\", \"surface\": \"ClinVar\"}, {\"type\": \"Method\", \"surface\": \"ontology-based ingestion\"}, {\"type\": \"Method\", \"surface\": \"identifier normalization\"}, {\"type\": \"Method\", \"surface\": \"graph-native querying\"}, {\"type\": \"DataProblem\", \"surface\": \"genomics and basic science data\"}, {\"type\": \"DataProblem\", \"surface\": \"ICD-10\"}, {\"type\": \"DataProblem\", \"surface\": \"SNOMED\"}, {\"type\": \"DataProblem\", \"surface\": \"DrugBank\"}]}, {\"p\": 3, \"text\": \"The system is modular and can be extended with new datasets or schema modules. We demonstrate its utility for informatics queries across eight use cases, including regulatory variant analysis, tissue-specific expression, biomarker discovery, and cross-species variant prioritization.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"regulatory variant analysis\"}, {\"type\": \"DataProblem\", \"surface\": \"tissue-specific expression\"}, {\"type\": \"DataProblem\", \"surface\": \"biomarker discovery\"}, {\"type\": \"DataProblem\", \"surface\": \"cross-species variant prioritization\"}, {\"type\": \"DataProblem\", \"surface\": \"informatics queries\"}]}, {\"p\": 4, \"text\": \"The DDKG is accessible via a public interface, a programmatic API, and downloadable builds for local use.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"public interface\"}, {\"type\": \"Technology\", \"surface\": \"programmatic API\"}, {\"type\": \"Technology\", \"surface\": \"downloadable builds\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:22:31.1463147Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Data Distillery Knowledge Graph (DDKG)\",\n      \"t\": \"semantic integration and querying of biomedical data across domains\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Data Distillery Knowledge Graph (DDKG)\",\n      \"t\": \"translational research\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6743983800,
+    "load_duration": 5813400,
+    "prompt_eval_count": 1108,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 191350000,
+    "eval_count": 99,
+    "eval_duration": 1266817000
+  },
+  "received_at_utc": "2026-12-01T10:22:31.146819+00:00"
+}

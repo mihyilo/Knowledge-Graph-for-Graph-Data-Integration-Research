@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Knowledge Graphs for Efficient Integration and Access of Manufacturing Data\", \"passages\": [{\"p\": 1, \"text\": \"Achieving interoperability is a crucial factor for realizing the Industry 4.0 (I4.0) vision. In I4.0 different systems exist, and the demand for the creation of an integrated view using the existing data increases.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"Achieving interoperability\"}, {\"type\": \"DataProblem\", \"surface\": \"realizing the Industry 4.0 (I4.0) vision\"}, {\"type\": \"DataProblem\", \"surface\": \"creation of an integrated view using the existing data\"}]}, {\"p\": 2, \"text\": \"However, interoperability between data sources is hampered due to different representation of similar processes or production parts. In this paper, we present a knowledge graph based approach for semantically integrating data sources in I4.0 scenarios.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"interoperability between data sources\"}, {\"type\": \"DataProblem\", \"surface\": \"semantically integrating data sources in I4.0 scenarios\"}]}, {\"p\": 3, \"text\": \"To tackle the problem of interoperability, we developed the Bosch Industry 4.0 Knowledge Graph (BI40KG). The BI40KG comprises a set of ontologies for describing common concepts and relations that can be reused in the domain.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"Bosch Industry 4.0 Knowledge Graph (BI40KG)\"}, {\"type\": \"Method\", \"surface\": \"ontologies for describing common concepts and relations\"}]}, {\"p\": 4, \"text\": \"We present a general approach for using the BI40KG to semantically integrate data from different data sources in I4.0. The benefits of such an approach are manifold.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"using the BI40KG to semantically integrate data from different data sources in I4.0\"}]}, {\"p\": 5, \"text\": \"Besides achieving interoperability, the semantics encoded in BI40KG allow for creating a common understating across I4.0 applications that are developed. In addition, KG based data integration enables effortless tracebility of product parts for production lines which in general is a tedious task.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"creating a common understating across I4.0 applications\"}, {\"type\": \"DataProblem\", \"surface\": \"effortless tracebility of product parts for production lines\"}]}, {\"p\": 6, \"text\": \"Two use cases are presented to demonstrate the applicability of the described approach.\", \"mentions\": []}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:20:51.6968966Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"realizing the Industry 4.0 (I4.0) vision\",\n      \"t\": \"Achieving interoperability\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"creation of an integrated view using the existing data\",\n      \"t\": \"Achieving interoperability\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"the demand for the creation of an integrated view using the existing data\",\n      \"t\": \"Achieving interoperability\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5695168900,
+    "load_duration": 6416900,
+    "prompt_eval_count": 1017,
+    "prompt_eval_cached_count": 428,
+    "prompt_eval_duration": 168023000,
+    "eval_count": 149,
+    "eval_duration": 1877615000
+  },
+  "received_at_utc": "2026-12-01T10:20:51.697402+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Knowledge Graphs for Intelligent Data Integration Systems\", \"passages\": [{\"p\": 1, \"text\": \"The increasing presence of heterogeneous data sources in modern information systems has intensified the need for intelligent data integration processes capable of handling semantic complexity, structural diversity, and dynamic changes. Traditional data integration methods, primarily based on relational schemas and syntactic mappings, struggle to address semantic heterogeneity in large-scale distributed environments.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"heterogeneous data sources\"}, {\"type\": \"DataProblem\", \"surface\": \"semantic complexity\"}, {\"type\": \"DataProblem\", \"surface\": \"structural diversity\"}, {\"type\": \"DataProblem\", \"surface\": \"dynamic changes\"}, {\"type\": \"DataProblem\", \"surface\": \"intelligent data integration processes\"}, {\"type\": \"DataProblem\", \"surface\": \"semantic heterogeneity\"}, {\"type\": \"DataProblem\", \"surface\": \"large-scale distributed environments\"}]}, {\"p\": 2, \"text\": \"Knowledge graphs have emerged as a powerful paradigm, enabling semantically rich, flexible, and scalable integration by representing data as interconnected entities with metadata, ontologies, and inference capabilities. Using technologies such as RDF and OWL, knowledge graphs support interoperability, contextual reasoning, and unified data views across systems.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"RDF\"}, {\"type\": \"Technology\", \"surface\": \"OWL\"}, {\"type\": \"Technology\", \"surface\": \"knowledge graphs\"}, {\"type\": \"DataProblem\", \"surface\": \"interoperability\"}, {\"type\": \"DataProblem\", \"surface\": \"contextual reasoning\"}, {\"type\": \"DataProblem\", \"surface\": \"unified data views\"}]}, {\"p\": 3, \"text\": \"This paper examines knowledge graph-based intelligent data integration systems, focusing on their architecture, methodology, and practical applications. It highlights their advantages in schema alignment, entity resolution, and semantic enrichment over traditional ETL approaches.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"schema alignment\"}, {\"type\": \"DataProblem\", \"surface\": \"entity resolution\"}, {\"type\": \"DataProblem\", \"surface\": \"semantic enrichment\"}, {\"type\": \"DataProblem\", \"surface\": \"traditional ETL approaches\"}]}, {\"p\": 4, \"text\": \"The integration of machine learning techniques further enhances automation in data mapping, anomaly detection, and knowledge discovery. A systematic framework is proposed, covering ontology design, data ingestion, graph construction, and query optimization.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"ontology design\"}, {\"type\": \"Technology\", \"surface\": \"data ingestion\"}, {\"type\": \"Technology\", \"surface\": \"graph construction\"}, {\"type\": \"Technology\", \"surface\": \"query optimization\"}]}, {\"p\": 5, \"text\": \"A conceptual case study demonstrates improved integration accuracy, scalability, and query performance. Evaluation results indicate enhanced data quality, interoperability, and reasoning capabilities, along with reduced integration latency.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"integration accuracy\"}, {\"type\": \"DataProblem\", \"surface\": \"scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"query performance\"}, {\"type\": \"DataProblem\", \"surface\": \"data quality\"}, {\"type\": \"DataProblem\", \"surface\": \"interoperability\"}, {\"type\": \"DataProblem\", \"surface\": \"reasoning capabilities\"}, {\"type\": \"DataProblem\", \"surface\": \"integration latency\"}]}, {\"p\": 6, \"text\": \"Overall, knowledge graphs serve as a key enabler for next-generation intelligent data integration, supporting complex relationships and data-driven decision-making. Future work includes improving scalability, real-time processing, and integration with deep learning models.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"next-generation intelligent data integration\"}, {\"type\": \"DataProblem\", \"surface\": \"complex relationships\"}, {\"type\": \"DataProblem\", \"surface\": \"data-driven decision-making\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:21:30.8056987Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"heterogeneous data sources\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"semantic complexity\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"structural diversity\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"dynamic changes\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"semantic heterogeneity\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"intelligent data integration processes\",\n      \"t\": \"large-scale distributed environments\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"U\",\n      \"m\": \"RDF\",\n      \"t\": \"knowledge graphs\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"U\",\n      \"m\": \"OWL\",\n      \"t\": \"knowledge graphs\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"interoperability\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"contextual reasoning\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"unified data views\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"knowledge graph-based intelligent data integration systems\",\n      \"t\": \"schema alignment\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"knowledge graph-based intelligent data integration systems\",\n      \"t\": \"entity resolution\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"knowledge graph-based intelligent data integration systems\",\n      \"t\": \"semantic enrichment\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"knowledge graph-based intelligent data integration systems\",\n      \"t\": \"traditional ETL approaches\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"U\",\n      \"m\": \"ontology design\",\n      \"t\": \"systematic framework\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"U\",\n      \"m\": \"data ingestion\",\n      \"t\": \"systematic framework\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"U\",\n      \"m\": \"graph construction\",\n      \"t\": \"systematic framework\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"U\",\n      \"m\": \"query optimization\",\n      \"t\": \"systematic framework\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"integration accuracy\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"scalability\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"query performance\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"data quality\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"interoperability\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"reasoning capabilities\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"A conceptual case study\",\n      \"t\": \"integration latency\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"next-generation intelligent data integration\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"complex relationships\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"knowledge graphs\",\n      \"t\": \"data-driven decision-making\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 17251200000,
+    "load_duration": 6347600,
+    "prompt_eval_count": 1260,
+    "prompt_eval_cached_count": 428,
+    "prompt_eval_duration": 218343000,
+    "eval_count": 1070,
+    "eval_duration": 13872424000
+  },
+  "received_at_utc": "2026-12-01T10:21:30.806332+00:00"
+}

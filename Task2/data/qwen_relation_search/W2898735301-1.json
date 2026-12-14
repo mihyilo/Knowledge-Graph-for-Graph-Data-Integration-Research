@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Data Integration for Supporting Biomedical Knowledge Graph Creation at Large-Scale\", \"passages\": [{\"p\": 1, \"text\": \"In recent years, following FAIR and open data principles, the number of available big data including biomedical data has been increased exponentially. In order to extract knowledge, these data should be curated, integrated, and semantically described.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"extract knowledge\"}, {\"type\": \"DataProblem\", \"surface\": \"curated\"}, {\"type\": \"DataProblem\", \"surface\": \"integrated\"}, {\"type\": \"DataProblem\", \"surface\": \"semantically described\"}]}, {\"p\": 2, \"text\": \"Accordingly, several semantic integration techniques have been developed; albeit effective, they may suffer from scalability in terms of different properties of big data. Even scaled-up approaches may be highly costly because tasks of semantification, curation and integration are performed independently.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"semantification\"}, {\"type\": \"DataProblem\", \"surface\": \"curation\"}, {\"type\": \"DataProblem\", \"surface\": \"integration\"}]}, {\"p\": 3, \"text\": \"In order to overcome these issues, we devise ConMap, a semantic integration approach which exploits knowledge encoded in ontology in order to describe mapping rules to perform these tasks at the same time. Experimental results performed on different data sets suggest that ConMap can significantly reduce the time required for knowledge graph creation by up to 70\\\\% of the time that is consumed following a traditional approach.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"ConMap\"}, {\"type\": \"Method\", \"surface\": \"semantic integration approach\"}, {\"type\": \"Technology\", \"surface\": \"ontology\"}, {\"type\": \"Technology\", \"surface\": \"mapping rules\"}, {\"type\": \"DataProblem\", \"surface\": \"knowledge graph creation\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:25:13.6164933Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"extract knowledge\",\n      \"t\": \"curated\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"extract knowledge\",\n      \"t\": \"integrated\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"extract knowledge\",\n      \"t\": \"semantically described\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"scalability\",\n      \"t\": \"semantification\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"scalability\",\n      \"t\": \"curation\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"scalability\",\n      \"t\": \"integration\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4077350700,
+    "load_duration": 5796500,
+    "prompt_eval_count": 848,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 124828000,
+    "eval_count": 215,
+    "eval_duration": 2747341000
+  },
+  "received_at_utc": "2026-12-01T10:25:13.616997+00:00"
+}

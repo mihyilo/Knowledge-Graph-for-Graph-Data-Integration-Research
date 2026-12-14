@@ -1,0 +1,14 @@
+[ {
+  "work_id" : "work:https://openalex.org/W3204151456",
+  "venue" : "Procedia Computer Science",
+  "problem" : "Heterogeneous-source integration",
+  "method" : "proxy",
+  "evidence" : "GraphQL acting as a proxy for retrieving virtually connected data from heterogeneous sources",
+  "year" : 2021,
+  "author" : "Ana-Maria Ghiran",
+  "method_id" : "Method:local:aa06c5e3e384f9df979390d8",
+  "passage_id" : "W3204151456-p3",
+  "evidence_id" : "fact:63b3faca0b40556a05145a52",
+  "title" : "Evaluation of Data Integration Plans based on Graph Data",
+  "source_url" : "https://doi.org/10.1016/j.procs.2021.08.107"
+} ]

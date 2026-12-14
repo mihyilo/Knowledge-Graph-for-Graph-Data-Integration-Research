@@ -1,0 +1,3081 @@
+{
+  "input_hashes": {
+    "abstracts.csv": "95088436d5bc4bd8af051f42d980611d99c8553d93bcfe1f5d777fd4d5677240",
+    "output/graph.json": "f567ebd0c63cd9b1a6aece0a525067f03d5cf5b7966bf3d0d26d61e93ddc4734"
+  },
+  "papers": [
+    {
+      "id": "W2945612322",
+      "work_id": "work:https://openalex.org/W2945612322",
+      "openalex_id": "https://openalex.org/W2945612322",
+      "source_url": "https://doi.org/10.1016/j.procs.2019.04.181",
+      "title": "Adaptive, efficient and effective graph data integration and search framework",
+      "year": 2019,
+      "venue": "Procedia Computer Science",
+      "passages": [
+        {
+          "id": "W2945612322-p1",
+          "number": 1,
+          "start": 0,
+          "end": 326,
+          "text": "This paper proposes an idea for a new graph data integration and search system leveraging techniques of provenance, visualization and association rules. The graph data model, along with techniques of web data integration and database usability are central to the development of the web which provides motivation for this work."
+        },
+        {
+          "id": "W2945612322-p2",
+          "number": 2,
+          "start": 327,
+          "end": 2043,
+          "text": "The overall proposed system consists of three components: a) Quality-aware graph visualization leveraging user feedback : we propose a solution to utilize user feedback on relevant portions of schema of graph database in graph sample selections so as to provide an adaptive way to choose graph samples via schemas in order to provide relevant quality-aware visualization later on and a solution based on statistical techniques of averages and heatmaps visualization in assigning color intensity to spatial positions of vertices and edges based on quality to allow the user to gauge the quality of graph datasets. b) Visualization-enabled graph alignment leveraging query logs : we propose a solution to utilize graph query logs along with run-time information of graph neighborhoods that led to graph alignment decisions in task of graph alignment so as to improve its effectiveness as well as a solution based on assigning spatial positions to graph vertices and edges based on graph similarity measures to allow the user to visually compare graph datasets during integration. c) Efficient batch generation of multiple graph query autocompletion suggestions : Techniques in literature typically make use of data clustering, data reduction, utilizing query logs to provide feedback and autocompletion suggestions to users during query formulation. As another solution with a focus on efficiency in context of graph datasets, we propose to leverage the fact that multiple queries may have many autocompletion suggestions in common and therefore propose an efficient algorithm to generate them together efficiently and show the performance improvement over the current sequential approach that involves repeated scans."
+        }
+      ]
+    },
+    {
+      "id": "W2959531607",
+      "work_id": "work:https://openalex.org/W2959531607",
+      "openalex_id": "https://openalex.org/W2959531607",
+      "source_url": "https://doi.org/10.1109/access.2019.2928847",
+      "title": "Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance",
+      "year": 2019,
+      "venue": "IEEE Access",
+      "passages": [
+        {
+          "id": "W2959531607-p1",
+          "number": 1,
+          "start": 0,
+          "end": 295,
+          "text": "This paper proposes new techniques in a visualization-enabled graph data quality assessment and alignment system leveraging feedback-driven provenance with goal of improving scalability, reducing execution time, and increasing relevance. The proposed system consists of following two components."
+        },
+        {
+          "id": "W2959531607-p2",
+          "number": 2,
+          "start": 296,
+          "end": 928,
+          "text": "First, graph data quality assessment with spatial-oriented visualization and feedback-driven provenance; in this section, we propose a new paradigm of feedback-driven provenance in order to streamline the collection of run-time provenance information based on user feedback with the goal of reducing execution time and improving relevance. We apply this idea in the context of graph data quality assessment and alignment, in which we propose a system that leverages user feedback on various components on the schema of a graph database during selection of samples of graphs to maintain provenance of representative nodes of samples."
+        },
+        {
+          "id": "W2959531607-p3",
+          "number": 3,
+          "start": 929,
+          "end": 1471,
+          "text": "We utilize this provenance of representative nodes of samples to improve the effectiveness of future graph samples during quality assessment task. For the visualization component, we propose a solution based on the spatial-oriented approach with the goal of improving scalability, along with statistics and a visualization system based on the notion of heatmaps that involves utilizing quality information of dataset in order to assign to the spatial locations of various graph vertices on the screen varying degree of color intensity pixels."
+        },
+        {
+          "id": "W2959531607-p4",
+          "number": 4,
+          "start": 1472,
+          "end": 2173,
+          "text": "Second, graph data alignment leveraging spatial-oriented visualization and feedback-driven provenance: in this section, we propose a solution based feedback-driven provenance paradigm discussed earlier in context of graph databases by utilizing graph query logs as a feedback to select relevant data of neighborhoods of nodes that were matched during the process of graph alignment at run-time so as to improve its relevance and reduce execution time as well as a spatial-oriented solution to utilize the graph similarity measures in order to allocate spatial pixel positions to graph vertices as a part of a visual analytics tool with a focus on scalability allowing users to compare graphs visually."
+        }
+      ]
+    },
+    {
+      "id": "W4225278475",
+      "work_id": "work:https://openalex.org/W4225278475",
+      "openalex_id": "https://openalex.org/W4225278475",
+      "source_url": "https://doi.org/10.1038/s41587-022-01284-4",
+      "title": "Multi-omics single-cell data integration and regulatory inference with graph-linked embedding",
+      "year": 2022,
+      "venue": "Nature Biotechnology",
+      "passages": [
+        {
+          "id": "W4225278475-p1",
+          "number": 1,
+          "start": 0,
+          "end": 312,
+          "text": "Despite the emergence of experimental methods for simultaneous measurement of multiple omics modalities in single cells, most single-cell datasets include only one modality. A major obstacle in integrating omics data from multiple modalities is that different omics layers typically have distinct feature spaces."
+        },
+        {
+          "id": "W4225278475-p2",
+          "number": 2,
+          "start": 313,
+          "end": 652,
+          "text": "Here, we propose a computational framework called GLUE (graph-linked unified embedding), which bridges the gap by modeling regulatory interactions across omics layers explicitly. Systematic benchmarking demonstrated that GLUE is more accurate, robust and scalable than state-of-the-art tools for heterogeneous single-cell multi-omics data."
+        },
+        {
+          "id": "W4225278475-p3",
+          "number": 3,
+          "start": 653,
+          "end": 988,
+          "text": "We applied GLUE to various challenging tasks, including triple-omics integration, integrative regulatory inference and multi-omics human cell atlas construction over millions of cells, where GLUE was able to correct previous annotations. GLUE features a modular design that can be flexibly extended and enhanced for new analysis tasks."
+        },
+        {
+          "id": "W4225278475-p4",
+          "number": 4,
+          "start": 989,
+          "end": 1062,
+          "text": "The full package is available online at https://github.com/gao-lab/GLUE ."
+        }
+      ]
+    },
+    {
+      "id": "W4387359690",
+      "work_id": "work:https://openalex.org/W4387359690",
+      "openalex_id": "https://openalex.org/W4387359690",
+      "source_url": "https://doi.org/10.1016/j.autcon.2023.105109",
+      "title": "Knowledge graph-based data integration system for digital twins of built assets",
+      "year": 2023,
+      "venue": "Automation in Construction",
+      "passages": [
+        {
+          "id": "W4387359690-p1",
+          "number": 1,
+          "start": 0,
+          "end": 299,
+          "text": "The emergence of digital twin technologies offers a promising avenue for improving decision-making through the integrated use of up-to-date physical or synthetically simulated data. Nevertheless, the practical implementation of digital twins in the built environment remains a significant challenge."
+        },
+        {
+          "id": "W4387359690-p2",
+          "number": 2,
+          "start": 300,
+          "end": 522,
+          "text": "This paper describes a system that seamlessly integrates data into digital twins of built assets. The system uses a knowledge graph to achieve data integration, which is designed to be modular, flexible, and interoperable."
+        },
+        {
+          "id": "W4387359690-p3",
+          "number": 3,
+          "start": 523,
+          "end": 725,
+          "text": "The graph includes BIM models, metadata from an external IoT platform, and process-related information. The system is microservice-based and revolves around a graph database housing the knowledge graph."
+        },
+        {
+          "id": "W4387359690-p4",
+          "number": 4,
+          "start": 726,
+          "end": 1051,
+          "text": "It employs dynamic operations to update the knowledge graph and is tested using civil engineering infrastructure examples. Results from this work can be used to create pipelines that extract and operate with data connecting computational agents integrated into the system as microservices or connected through the system API."
+        }
+      ]
+    },
+    {
+      "id": "W3092084867",
+      "work_id": "work:https://openalex.org/W3092084867",
+      "openalex_id": "https://openalex.org/W3092084867",
+      "source_url": "https://doi.org/10.1109/etfa46521.2020.9212156",
+      "title": "Knowledge Graphs for Efficient Integration and Access of Manufacturing Data",
+      "year": 2020,
+      "venue": "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+      "passages": [
+        {
+          "id": "W3092084867-p1",
+          "number": 1,
+          "start": 0,
+          "end": 214,
+          "text": "Achieving interoperability is a crucial factor for realizing the Industry 4.0 (I4.0) vision. In I4.0 different systems exist, and the demand for the creation of an integrated view using the existing data increases."
+        },
+        {
+          "id": "W3092084867-p2",
+          "number": 2,
+          "start": 215,
+          "end": 467,
+          "text": "However, interoperability between data sources is hampered due to different representation of similar processes or production parts. In this paper, we present a knowledge graph based approach for semantically integrating data sources in I4.0 scenarios."
+        },
+        {
+          "id": "W3092084867-p3",
+          "number": 3,
+          "start": 468,
+          "end": 692,
+          "text": "To tackle the problem of interoperability, we developed the Bosch Industry 4.0 Knowledge Graph (BI40KG). The BI40KG comprises a set of ontologies for describing common concepts and relations that can be reused in the domain."
+        },
+        {
+          "id": "W3092084867-p4",
+          "number": 4,
+          "start": 693,
+          "end": 858,
+          "text": "We present a general approach for using the BI40KG to semantically integrate data from different data sources in I4.0. The benefits of such an approach are manifold."
+        },
+        {
+          "id": "W3092084867-p5",
+          "number": 5,
+          "start": 859,
+          "end": 1156,
+          "text": "Besides achieving interoperability, the semantics encoded in BI40KG allow for creating a common understating across I4.0 applications that are developed. In addition, KG based data integration enables effortless tracebility of product parts for production lines which in general is a tedious task."
+        },
+        {
+          "id": "W3092084867-p6",
+          "number": 6,
+          "start": 1157,
+          "end": 1244,
+          "text": "Two use cases are presented to demonstrate the applicability of the described approach."
+        }
+      ]
+    },
+    {
+      "id": "W3204151456",
+      "work_id": "work:https://openalex.org/W3204151456",
+      "openalex_id": "https://openalex.org/W3204151456",
+      "source_url": "https://doi.org/10.1016/j.procs.2021.08.107",
+      "title": "Evaluation of Data Integration Plans based on Graph Data",
+      "year": 2021,
+      "venue": "Procedia Computer Science",
+      "passages": [
+        {
+          "id": "W3204151456-p1",
+          "number": 1,
+          "start": 0,
+          "end": 400,
+          "text": "In data management, new data storage models and technologies are gradually adopted, including graph-based data models that have been enabled by technologies such as RDF, GraphQL and LPG. These are particularly fit when dealing with the coexistence of multitude and heterogeneous data sources that require an integration architecture in a data-centric organization due to intrinsic data connectedness."
+        },
+        {
+          "id": "W3204151456-p2",
+          "number": 2,
+          "start": 401,
+          "end": 875,
+          "text": "Two prominent approaches are distinguished in our study: (1) embracing a unifying graph format, where, following a series of transformations, all data sources are lifted to a common format in a consolidated graph repository, (2) creating a mediator tier where legacy data sources hold their data but are accessed through a virtual graph integration layer. Each approach comes with a specific way to query data and a plethora of query languages were created for this purpose."
+        },
+        {
+          "id": "W3204151456-p3",
+          "number": 3,
+          "start": 876,
+          "end": 1431,
+          "text": "In the context of a data integration project we investigated two approaches to data retrieval and data modeling that have gained momentum during recent years: RDF graphs holding data lifted from non-graph data sources and GraphQL acting as a proxy for retrieving virtually connected data from heterogeneous sources. The paper reports on comparative experiments with technological instantiations of the two approaches, which can inform further IT strategies in an institutional project advocating a migration from app-centricity towards data connectedness."
+        }
+      ]
+    },
+    {
+      "id": "W3170986249",
+      "work_id": "work:https://openalex.org/W3170986249",
+      "openalex_id": "https://openalex.org/W3170986249",
+      "source_url": "https://doi.org/10.1038/s41467-021-23774-w",
+      "title": "MOGONET integrates multi-omics data using graph convolutional networks allowing patient classification and biomarker identification",
+      "year": 2021,
+      "venue": "Nature Communications",
+      "passages": [
+        {
+          "id": "W3170986249-p1",
+          "number": 1,
+          "start": 0,
+          "end": 360,
+          "text": "To fully utilize the advances in omics technologies and achieve a more comprehensive understanding of human diseases, novel computational methods are required for integrative analysis of multiple types of omics data. Here, we present a novel multi-omics integrative method named Multi-Omics Graph cOnvolutional NETworks (MOGONET) for biomedical classification."
+        },
+        {
+          "id": "W3170986249-p2",
+          "number": 2,
+          "start": 361,
+          "end": 745,
+          "text": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification. We demonstrate that MOGONET outperforms other state-of-the-art supervised multi-omics integrative analysis approaches from different biomedical classification applications using mRNA expression data, DNA methylation data, and microRNA expression data."
+        },
+        {
+          "id": "W3170986249-p3",
+          "number": 3,
+          "start": 746,
+          "end": 881,
+          "text": "Furthermore, MOGONET can identify important biomarkers from different omics data types related to the investigated biomedical problems."
+        }
+      ]
+    },
+    {
+      "id": "W2898162043",
+      "work_id": "work:https://openalex.org/W2898162043",
+      "openalex_id": "https://openalex.org/W2898162043",
+      "source_url": "https://doi.org/10.6092/unibo/amsdottorato/8348",
+      "title": "A new Nested Graph Model for Data Integration",
+      "year": 2018,
+      "venue": "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+      "passages": [
+        {
+          "id": "W2898162043-p1",
+          "number": 1,
+          "start": 0,
+          "end": 468,
+          "text": "Despite graph data gained increasing interest in several fields, no data model suitable for both querying and integrating differently structured graph and (semi)structured data has been currently conceived. The lack of operators allowing combinations of (multiple) graphs in current graph query languages (graph joins), and on graph data structure allowing neither data integration nor nested multidimensional representations (graph nesting) are a possible motivation."
+        },
+        {
+          "id": "W2898162043-p2",
+          "number": 2,
+          "start": 469,
+          "end": 1248,
+          "text": "In order to make such data integration possible, this thesis proposes a novel model (General Semistructured data Model) allowing the representation of both graphs and arbitrarily nested contents (e.g., one node can be contained by more than just \\none parent node), thus allowing the definition of a nested graph model, where both vertices and edges may include (overlapping) graphs. \\n \\nWe provide two graph joins algorithms (Graph Conjunctive Equijoin Algorithm and Graph Conjunctive Less-equal Algorithm) and one graph nesting algorithm (Two HOp Separated Patterns). Their evaluation on top of our secondary memory representation showed the inefficiency of existing query languages’ query plan on top of their respective data models (relational, graph and document-oriented)."
+        },
+        {
+          "id": "W2898162043-p3",
+          "number": 3,
+          "start": 1249,
+          "end": 1940,
+          "text": "In all three algorithms, the enhancement was possible by using an adjacency list graph representation, thus reducing the cost of joining the vertices with their respective outgoing (or ingoing) edges, and by associating hash values to both vertices and edges. \\n \\nAs a secondary outcome of this thesis, a general data integration scenario is provided where both graph data and other semistructured and structured data could be represented and integrated into the General Semistructured data Model. A new query language outlines the feasibility of this approach (General Semistructured Query Language) over the former data model, also allowing to express both graph joins and graph nestings."
+        },
+        {
+          "id": "W2898162043-p4",
+          "number": 4,
+          "start": 1941,
+          "end": 2034,
+          "text": "This language is also capable of representing both traversal and data manipulation operators."
+        }
+      ]
+    },
+    {
+      "id": "W4395072907",
+      "work_id": "work:https://openalex.org/W4395072907",
+      "openalex_id": "https://openalex.org/W4395072907",
+      "source_url": "https://doi.org/10.1080/10095020.2024.2337360",
+      "title": "Integrating 3D city data through knowledge graphs",
+      "year": 2024,
+      "venue": "Geo-spatial Information Science",
+      "passages": [
+        {
+          "id": "W4395072907-p1",
+          "number": 1,
+          "start": 0,
+          "end": 236,
+          "text": "CityGML is a widely adopted standard for representing and exchanging 3D city models. The representation of semantic and topological properties in CityGML makes it possible to query such 3D city data for analysis in various applications."
+        },
+        {
+          "id": "W4395072907-p2",
+          "number": 2,
+          "start": 237,
+          "end": 472,
+          "text": "Nevertheless, the potential of querying CityGML data has not been fully exploited. The official GML encoding of CityGML is mainly an information model used for data storage and exchange, but not suitable for performing complex queries."
+        },
+        {
+          "id": "W4395072907-p3",
+          "number": 3,
+          "start": 473,
+          "end": 806,
+          "text": "The most common way of dealing with CityGML data is to store them as tables in the 3DCityDB system. However, it remains a challenging task for end users to formulate SQL queries over 3DCityDB directly for their ad-hoc analytical tasks because of the gap between the semantics of CityGML and the relational schema adopted in 3DCityDB."
+        },
+        {
+          "id": "W4395072907-p4",
+          "number": 4,
+          "start": 807,
+          "end": 1102,
+          "text": "The technology of Knowledge Graphs (KGs), where an ontology is at the core, is a good solution to bridge such a gap. Moreover, embracing KGs makes it easier to integrate with other spatial data sources, e.g. OpenStreetMap, and to perform queries combining information from multiple data sources."
+        },
+        {
+          "id": "W4395072907-p5",
+          "number": 5,
+          "start": 1103,
+          "end": 1318,
+          "text": "In this work, we describe a CityGML-KG framework to expose the CityGML data in 3DCityDB as a KG. To evaluate our approach, we use CityGML data from the city of Munich as a test area and integrate OpenStreetMap data."
+        }
+      ]
+    },
+    {
+      "id": "W3001452598",
+      "work_id": "work:https://openalex.org/W3001452598",
+      "openalex_id": "https://openalex.org/W3001452598",
+      "source_url": "https://doi.org/10.48550/arxiv.2001.06543",
+      "title": "Siamese Graph Neural Networks for Data Integration",
+      "year": 2020,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W3001452598-p1",
+          "number": 1,
+          "start": 0,
+          "end": 182,
+          "text": "Data integration has been studied extensively for decades and approached from different angles. However, this domain still remains largely rule-driven and lacks universal automation."
+        },
+        {
+          "id": "W3001452598-p2",
+          "number": 2,
+          "start": 183,
+          "end": 551,
+          "text": "Recent development in machine learning and in particular deep learning has opened the way to more general and more efficient solutions to data integration problems. In this work, we propose a general approach to modeling and integrating entities from structured data, such as relational databases, as well as unstructured sources, such as free text from news articles."
+        },
+        {
+          "id": "W3001452598-p3",
+          "number": 3,
+          "start": 552,
+          "end": 867,
+          "text": "Our approach is designed to explicitly model and leverage relations between entities, thereby using all available information and preserving as much context as possible. This is achieved by combining siamese and graph neural networks to propagate information between connected entities and support high scalability."
+        },
+        {
+          "id": "W3001452598-p4",
+          "number": 4,
+          "start": 868,
+          "end": 1102,
+          "text": "We evaluate our method on the task of integrating data about business entities, and we demonstrate that it outperforms standard rule-based systems, as well as other deep learning approaches that do not use graph-based representations."
+        }
+      ]
+    },
+    {
+      "id": "W4382787257",
+      "work_id": "work:https://openalex.org/W4382787257",
+      "openalex_id": "https://openalex.org/W4382787257",
+      "source_url": "https://doi.org/10.1093/nargab/lqad063",
+      "title": "SUPREME: multiomics data integration using graph convolutional networks",
+      "year": 2023,
+      "venue": "NAR Genomics and Bioinformatics",
+      "passages": [
+        {
+          "id": "W4382787257-p1",
+          "number": 1,
+          "start": 0,
+          "end": 292,
+          "text": "Abstract To pave the road towards precision medicine in cancer, patients with highly similar biology ought to be grouped into the same cancer subtypes. Utilizing high-dimensional multiomics datasets, several integrative computational approaches have been developed to uncover cancer subtypes."
+        },
+        {
+          "id": "W4382787257-p2",
+          "number": 2,
+          "start": 293,
+          "end": 727,
+          "text": "Recently, Graph Neural Networks (GNNs) was discovered to learn node embeddings while utilizing node features and node associations at the same time on graph-structured data. Although there are some commonly used architectures such as Graph Convolutional Network (GCN) for cancer subtype prediction, the existing prediction tools have some limitations in leveraging those architectures with multiomics integration on multiple networks."
+        },
+        {
+          "id": "W4382787257-p3",
+          "number": 3,
+          "start": 728,
+          "end": 1095,
+          "text": "Addressing them, we developed SUPREME (a su btype pre diction me thodology) by comprehensively analyzing multiomics data and associations between patients with graph convolutions on multiple patient similarity networks. Unlike the existing tools, SUPREME generates patient embeddings from patient similarity networks, on which it utilizes all the multiomics features."
+        },
+        {
+          "id": "W4382787257-p4",
+          "number": 4,
+          "start": 1096,
+          "end": 1355,
+          "text": "In addition, SUPREME integrates all the possible combinations of embeddings with the raw multiomics features to capture the complementary signals. Extensive evaluation of all combinations makes SUPREME interpretable in terms of utilized networks and features."
+        },
+        {
+          "id": "W4382787257-p5",
+          "number": 5,
+          "start": 1356,
+          "end": 1868,
+          "text": "On three different datasets from The Cancer Genome Atlas (TCGA), Molecular Taxonomy of Breast Cancer International Consortium (METABRIC), and both combined, our method significantly outperformed other integrative cancer (sub)type prediction tools and baseline methods, with overall consistent results. SUPREME-inferred subtypes had significant survival differences, mostly having more significance than ground truth (PAM50) labels, and outperformed nine cancer subtype differentiating tools and baseline methods."
+        },
+        {
+          "id": "W4382787257-p6",
+          "number": 6,
+          "start": 1869,
+          "end": 2261,
+          "text": "These results suggest that with proper utilization of multiple datatypes and patient associations, SUPREME could demystify the undiscovered characteristics in cancer subtypes that cause significant survival differences and could improve the ground truth label, which depends mainly on a single datatype. Source code for our tool is publicly available at https://github.com/bozdaglab/SUPREME ."
+        }
+      ]
+    },
+    {
+      "id": "W3005336948",
+      "work_id": "work:https://openalex.org/W3005336948",
+      "openalex_id": "https://openalex.org/W3005336948",
+      "source_url": "https://doi.org/10.1109/bibm47256.2019.8982986",
+      "title": "A linked data graph approach to integration of immunological data",
+      "year": 2019,
+      "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "passages": [
+        {
+          "id": "W3005336948-p1",
+          "number": 1,
+          "start": 0,
+          "end": 427,
+          "text": "Systems biology involves the integration of multiple data types (across different data sources) to offer a more complete picture of the biological system being studied. While many existing biological databases are implemented using the traditional SQL (Structured Query Language) database technology, NoSQL database technologies have been explored as a more relationship-based, flexible and scalable method of data integration."
+        },
+        {
+          "id": "W3005336948-p2",
+          "number": 2,
+          "start": 428,
+          "end": 825,
+          "text": "In this paper, we describe how to use the Neo4J graph database to integrate a variety of types of data sets in the context of systems vaccinology. Specifically, we have converted into a common graph model diverse types of vaccine response measurement data from the NIH/NIAID ImmPort data repository, pathway data from Reactome, influenza virus strains from WHO, and taxonomic data from NCBI Taxon."
+        },
+        {
+          "id": "W3005336948-p3",
+          "number": 3,
+          "start": 826,
+          "end": 1123,
+          "text": "While Neo4J provides a graph-based query language (Cypher) for data retrieval, we develop a web-based dashboard for users to easily browse and visualize data without the need to learn Cypher. In addition, we have prototyped a natural language query interface for users to interact with our system."
+        },
+        {
+          "id": "W3005336948-p4",
+          "number": 4,
+          "start": 1124,
+          "end": 1422,
+          "text": "In conclusion, we demonstrate the feasibility of using a graph-based database for storing and querying immunological data with complex biological relationships. Querying a graph database through such relationships has the potential to reveal novel relationships among heterogeneous biological data."
+        }
+      ]
+    },
+    {
+      "id": "W7171169643",
+      "work_id": "work:https://openalex.org/W7171169643",
+      "openalex_id": "https://openalex.org/W7171169643",
+      "source_url": "https://doi.org/10.67228/30713498/ijadsmc-2020pii3m9b",
+      "title": "Knowledge Graphs for Intelligent Data Integration Systems",
+      "year": 2020,
+      "venue": "International Journal of Applied Data Science & Modern Computing",
+      "passages": [
+        {
+          "id": "W7171169643-p1",
+          "number": 1,
+          "start": 0,
+          "end": 419,
+          "text": "The increasing presence of heterogeneous data sources in modern information systems has intensified the need for intelligent data integration processes capable of handling semantic complexity, structural diversity, and dynamic changes. Traditional data integration methods, primarily based on relational schemas and syntactic mappings, struggle to address semantic heterogeneity in large-scale distributed environments."
+        },
+        {
+          "id": "W7171169643-p2",
+          "number": 2,
+          "start": 420,
+          "end": 783,
+          "text": "Knowledge graphs have emerged as a powerful paradigm, enabling semantically rich, flexible, and scalable integration by representing data as interconnected entities with metadata, ontologies, and inference capabilities. Using technologies such as RDF and OWL, knowledge graphs support interoperability, contextual reasoning, and unified data views across systems."
+        },
+        {
+          "id": "W7171169643-p3",
+          "number": 3,
+          "start": 784,
+          "end": 1064,
+          "text": "This paper examines knowledge graph-based intelligent data integration systems, focusing on their architecture, methodology, and practical applications. It highlights their advantages in schema alignment, entity resolution, and semantic enrichment over traditional ETL approaches."
+        },
+        {
+          "id": "W7171169643-p4",
+          "number": 4,
+          "start": 1065,
+          "end": 1322,
+          "text": "The integration of machine learning techniques further enhances automation in data mapping, anomaly detection, and knowledge discovery. A systematic framework is proposed, covering ontology design, data ingestion, graph construction, and query optimization."
+        },
+        {
+          "id": "W7171169643-p5",
+          "number": 5,
+          "start": 1323,
+          "end": 1563,
+          "text": "A conceptual case study demonstrates improved integration accuracy, scalability, and query performance. Evaluation results indicate enhanced data quality, interoperability, and reasoning capabilities, along with reduced integration latency."
+        },
+        {
+          "id": "W7171169643-p6",
+          "number": 6,
+          "start": 1564,
+          "end": 1837,
+          "text": "Overall, knowledge graphs serve as a key enabler for next-generation intelligent data integration, supporting complex relationships and data-driven decision-making. Future work includes improving scalability, real-time processing, and integration with deep learning models."
+        }
+      ]
+    },
+    {
+      "id": "W3195258857",
+      "work_id": "work:https://openalex.org/W3195258857",
+      "openalex_id": "https://openalex.org/W3195258857",
+      "source_url": "https://doi.org/10.1186/s12859-021-04031-9",
+      "title": "LinkedImm: a linked data graph database for integrating immunological data",
+      "year": 2021,
+      "venue": "BMC Bioinformatics",
+      "passages": [
+        {
+          "id": "W3195258857-p1",
+          "number": 1,
+          "start": 0,
+          "end": 404,
+          "text": "BACKGROUND: Many systems biology studies leverage the integration of multiple data types (across different data sources) to offer a more comprehensive view of the biological system being studied. While SQL (Structured Query Language) databases are popular in the biomedical domain, NoSQL database technologies have been used as a more relationship-based, flexible and scalable method of data integration."
+        },
+        {
+          "id": "W3195258857-p2",
+          "number": 2,
+          "start": 405,
+          "end": 688,
+          "text": "RESULTS: We have created a graph database integrating data from multiple sources. In addition to using a graph-based query language (Cypher) for data retrieval, we have developed a web-based dashboard that allows users to easily browse and plot data without the need to learn Cypher."
+        },
+        {
+          "id": "W3195258857-p3",
+          "number": 3,
+          "start": 689,
+          "end": 878,
+          "text": "We have also implemented a visual graph query interface for users to browse graph data. Finally, we have built a prototype to allow the user to query the graph database in natural language."
+        },
+        {
+          "id": "W3195258857-p4",
+          "number": 4,
+          "start": 879,
+          "end": 1205,
+          "text": "CONCLUSION: We have demonstrated the feasibility and flexibility of using a graph database for storing and querying immunological data with complex biological relationships. Querying a graph database through such relationships has the potential to discover novel relationships among heterogeneous biological data and metadata."
+        }
+      ]
+    },
+    {
+      "id": "W3022228001",
+      "work_id": "work:https://openalex.org/W3022228001",
+      "openalex_id": "https://openalex.org/W3022228001",
+      "source_url": "https://doi.org/10.1101/2020.05.09.084897",
+      "title": "Clinical Knowledge Graph Integrates Proteomics Data into Clinical Decision-Making",
+      "year": 2020,
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "passages": [
+        {
+          "id": "W3022228001-p1",
+          "number": 1,
+          "start": 0,
+          "end": 360,
+          "text": "Summary The promise of precision medicine is to deliver personalized treatment based on the unique physiology of each patient. This concept was fueled by the genomic revolution, but it is now evident that integrating other types of omics data, like proteomics, into the clinical decision-making process will be essential to accomplish precision medicine goals."
+        },
+        {
+          "id": "W3022228001-p2",
+          "number": 2,
+          "start": 361,
+          "end": 796,
+          "text": "However, quantity and diversity of biomedical data, and the spread of clinically relevant knowledge across myriad biomedical databases and publications makes this exceptionally difficult. To address this, we developed the Clinical Knowledge Graph (CKG), an open source platform currently comprised of more than 16 million nodes and 220 million relationships to represent relevant experimental data, public databases and the literature."
+        },
+        {
+          "id": "W3022228001-p3",
+          "number": 3,
+          "start": 797,
+          "end": 1084,
+          "text": "The CKG also incorporates the latest statistical and machine learning algorithms, drastically accelerating analysis and interpretation of typical proteomics workflows. We use several biomarker studies to illustrate how the CKG may support, enrich and accelerate clinical decision-making."
+        },
+        {
+          "id": "W3022228001-p4",
+          "number": 4,
+          "start": 1085,
+          "end": 1103,
+          "text": "Graphical Abstract"
+        }
+      ]
+    },
+    {
+      "id": "W4226218349",
+      "work_id": "work:https://openalex.org/W4226218349",
+      "openalex_id": "https://openalex.org/W4226218349",
+      "source_url": "https://doi.org/10.1145/3534678.3539213",
+      "title": "Graph Neural Networks for Multimodal Single-Cell Data Integration",
+      "year": 2022,
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "passages": [
+        {
+          "id": "W4226218349-p1",
+          "number": 1,
+          "start": 0,
+          "end": 437,
+          "text": "Recent advances in multimodal single-cell technologies have enabled simultaneous acquisitions of multiple omics data from the same cell, providing deeper insights into cellular states and dynamics. However, it is challenging to learn the joint representations from the multimodal data, model the relationship between modalities, and, more importantly, incorporate the vast amount of single-modality datasets into the downstream analyses."
+        },
+        {
+          "id": "W4226218349-p2",
+          "number": 2,
+          "start": 438,
+          "end": 868,
+          "text": "To address these challenges and correspondingly facilitate multimodal single-cell data analyses, three key tasks have been introduced: Modality prediction, Modality matching andJoint embedding. In this work, we present a general Graph Neural Network framework scMoGNN to tackle these three tasks and show that scMoGNN demonstrates superior results in all three tasks compared with the state-of-the-art and conventional approaches."
+        },
+        {
+          "id": "W4226218349-p3",
+          "number": 3,
+          "start": 869,
+          "end": 1133,
+          "text": "Our method is an official winner in the overall ranking ofModality prediction from NeurIPS 2021 Competition (https://openproblems.bio/neurips_2021/), and all implementations of our methods have been integrated into DANCE package (https://github.com/OmicsML/dance)."
+        }
+      ]
+    },
+    {
+      "id": "W3000009382",
+      "work_id": "work:https://openalex.org/W3000009382",
+      "openalex_id": "https://openalex.org/W3000009382",
+      "source_url": "https://doi.org/10.3233/sw-190371",
+      "title": "Leveraging Knowledge Graphs for Big Data Integration: the XI Pipeline",
+      "year": 2020,
+      "venue": "Semantic Web",
+      "passages": [
+        {
+          "id": "W3000009382-p1",
+          "number": 1,
+          "start": 0,
+          "end": 217,
+          "text": "This article gives an overview of recent efforts focusing on integrating heterogeneous data using Knowledge Graphs. I introduce a pipeline consisting of five steps to integrate semi-structured or unstructured content."
+        },
+        {
+          "id": "W3000009382-p2",
+          "number": 2,
+          "start": 218,
+          "end": 398,
+          "text": "I discuss some of the key applications of this pipeline through three use-cases, and present the lessons learnt along the way while designing and building data integration systems."
+        }
+      ]
+    },
+    {
+      "id": "W3044124638",
+      "work_id": "work:https://openalex.org/W3044124638",
+      "openalex_id": "https://openalex.org/W3044124638",
+      "source_url": "https://doi.org/10.48550/arxiv.2007.12488",
+      "title": "Graph integration of structured, semistructured and unstructured data for data journalism",
+      "year": 2020,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W3044124638-p1",
+          "number": 1,
+          "start": 0,
+          "end": 293,
+          "text": "Nowadays, journalism is facilitated by the existence of large amounts of digital data sources, including many Open Data ones. Such data sources are extremely heterogeneous, ranging from highly struc-tured (relational databases), semi-structured (JSON, XML, HTML), graphs (e.g., RDF), and text."
+        },
+        {
+          "id": "W3044124638-p2",
+          "number": 2,
+          "start": 294,
+          "end": 752,
+          "text": "Journalists (and other classes of users lacking advanced IT expertise, such as most non-governmental-organizations, or small public administrations) need to be able to make sense of such heterogeneous corpora, even if they lack the ability to de ne and deploy custom extract-transform-load work ows. These are di cult to set up not only for arbitrary heterogeneous inputs , but also given that users may want to add (or remove) datasets to (from) the corpus."
+        },
+        {
+          "id": "W3044124638-p3",
+          "number": 3,
+          "start": 753,
+          "end": 1119,
+          "text": "We describe a complete approach for integrating dynamic sets of heterogeneous data sources along the lines described above: the challenges we faced to make such graphs useful, allow their integration to scale, and the solutions we proposed for these problems. Our approach is implemented within the ConnectionLens system; we validate it through a set of experiments."
+        }
+      ]
+    },
+    {
+      "id": "W7109716350",
+      "work_id": "work:https://openalex.org/W7109716350",
+      "openalex_id": "https://openalex.org/W7109716350",
+      "source_url": "https://doi.org/10.59350/qqp61-xx876",
+      "title": "Knowledge Graphs for Data Integration - UHasselt 2023",
+      "year": 2023,
+      "venue": null,
+      "passages": [
+        {
+          "id": "W7109716350-p1",
+          "number": 1,
+          "start": 0,
+          "end": 242,
+          "text": "In June 2023 I attended a workshop in Hasselt, Belgium, organized by a research network on Knowledge Graphs and Data Integration. Linked Data-based systems and declarative SPARQL queries somehow magically do all the work efficiently, but how?"
+        },
+        {
+          "id": "W7109716350-p2",
+          "number": 2,
+          "start": 243,
+          "end": 440,
+          "text": "For many people, presentations about using Linked Data and SPARQL already seem very technical. But this event went further, it covered the fundamental algorithms that power the Linked Data systems!"
+        }
+      ]
+    },
+    {
+      "id": "W4387245254",
+      "work_id": "work:https://openalex.org/W4387245254",
+      "openalex_id": "https://openalex.org/W4387245254",
+      "source_url": "https://doi.org/10.59350/rwmp4-kmt63",
+      "title": "Knowledge Graphs for Data Integration - UHasselt 2023",
+      "year": 2023,
+      "venue": null,
+      "passages": [
+        {
+          "id": "W4387245254-p1",
+          "number": 1,
+          "start": 0,
+          "end": 242,
+          "text": "In June 2023 I attended a workshop in Hasselt, Belgium, organized by a research network on Knowledge Graphs and Data Integration. Linked Data-based systems and declarative SPARQL queries somehow magically do all the work efficiently, but how?"
+        },
+        {
+          "id": "W4387245254-p2",
+          "number": 2,
+          "start": 243,
+          "end": 440,
+          "text": "For many people, presentations about using Linked Data and SPARQL already seem very technical. But this event went further, it covered the fundamental algorithms that power the Linked Data systems!"
+        }
+      ]
+    },
+    {
+      "id": "W4295198017",
+      "work_id": "work:https://openalex.org/W4295198017",
+      "openalex_id": "https://openalex.org/W4295198017",
+      "source_url": "https://doi.org/10.1038/s41467-022-33026-0",
+      "title": "Integrating and formatting biomedical data as pre-calculated knowledge graph embeddings in the Bioteque",
+      "year": 2022,
+      "venue": "Nature Communications",
+      "passages": [
+        {
+          "id": "W4295198017-p1",
+          "number": 1,
+          "start": 0,
+          "end": 460,
+          "text": "Biomedical data is accumulating at a fast pace and integrating it into a unified framework is a major challenge, so that multiple views of a given biological event can be considered simultaneously. Here we present the Bioteque, a resource of unprecedented size and scope that contains pre-calculated biomedical descriptors derived from a gigantic knowledge graph, displaying more than 450 thousand biological entities and 30 million relationships between them."
+        },
+        {
+          "id": "W4295198017-p2",
+          "number": 2,
+          "start": 461,
+          "end": 1043,
+          "text": "The Bioteque integrates, harmonizes, and formats data collected from over 150 data sources, including 12 biological entities (e.g., genes, diseases, drugs) linked by 67 types of associations (e.g., 'drug treats disease', 'gene interacts with gene'). We show how Bioteque descriptors facilitate the assessment of high-throughput protein-protein interactome data, the prediction of drug response and new repurposing opportunities, and demonstrate that they can be used off-the-shelf in downstream machine learning tasks without loss of performance with respect to using original data."
+        },
+        {
+          "id": "W4295198017-p3",
+          "number": 3,
+          "start": 1044,
+          "end": 1193,
+          "text": "The Bioteque thus offers a thoroughly processed, tractable, and highly optimized assembly of the biomedical knowledge available in the public domain."
+        }
+      ]
+    },
+    {
+      "id": "W7161483153",
+      "work_id": "work:https://openalex.org/W7161483153",
+      "openalex_id": "https://openalex.org/W7161483153",
+      "source_url": "https://doi.org/10.5281/zenodo.20252821",
+      "title": "Knowledge Graph Architecture for Enterprise Data Integration",
+      "year": 2021,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "passages": [
+        {
+          "id": "W7161483153-p1",
+          "number": 1,
+          "start": 0,
+          "end": 608,
+          "text": "This article presents a comprehensive examination of knowledge graph architecture for enterprise data integration, addressing the critical challenges and opportunities at the intersection of architecture, advanced system architecture, and artificial intelligence. The study synthesizes insights from peer-reviewed references spanning digital twin security, adaptive defense frameworks, deep learning-based anomaly detection, cloud-IoT security management, encrypted search optimization, 5G network security, massive MIMO signal processing, privacy-preserving architectures, and generative model applications."
+        },
+        {
+          "id": "W7161483153-p2",
+          "number": 2,
+          "start": 609,
+          "end": 974,
+          "text": "Each reference is individually cited and contextualized within the broader discourse on ontology design, semantic reasoning, graph databases, and entity resolution. The article examines how these diverse research contributions collectively inform the design, implementation, and evaluation of robust solutions for contemporary security and architectural challenges."
+        },
+        {
+          "id": "W7161483153-p3",
+          "number": 3,
+          "start": 975,
+          "end": 1212,
+          "text": "By integrating technical analyses with organizational and practical considerations, this work provides a holistic perspective that is relevant to both researchers and practitioners working to advance the state of the art in architecture."
+        }
+      ]
+    },
+    {
+      "id": "W4220924437",
+      "work_id": "work:https://openalex.org/W4220924437",
+      "openalex_id": "https://openalex.org/W4220924437",
+      "source_url": "https://doi.org/10.1080/00207543.2022.2042416",
+      "title": "An ABGE-aided manufacturing knowledge graph construction approach for heterogeneous IIoT data integration",
+      "year": 2022,
+      "venue": "International Journal of Production Research",
+      "passages": [
+        {
+          "id": "W4220924437-p1",
+          "number": 1,
+          "start": 0,
+          "end": 277,
+          "text": "The Industrial Internet of Things (IIoT) provides a foundation for the development of emerging digital servitization paradigm in smart manufacturing. The deep integration of massive heterogeneous IIOT data plays a critical role in realising manufacturing digital servitization."
+        },
+        {
+          "id": "W4220924437-p2",
+          "number": 2,
+          "start": 278,
+          "end": 643,
+          "text": "However, there is a knowledge gap between different manufacturing fields, which brings a challenge for efficient integration and leverage of industrial big data. For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge."
+        },
+        {
+          "id": "W4220924437-p3",
+          "number": 3,
+          "start": 644,
+          "end": 935,
+          "text": "Also, an attention-based graph embedding model (ABGE) is proposed to discover and complement the implicit missing relationships in the knowledge graph to obtain a complete industrial knowledge graph. The effectiveness of the ABGE model has been verified on several knowledge graph data sets."
+        },
+        {
+          "id": "W4220924437-p4",
+          "number": 4,
+          "start": 936,
+          "end": 1107,
+          "text": "And an aerospace enterprise production process was taken as an example to establish a product quality knowledge graph, which proved the feasibility of the proposed method."
+        }
+      ]
+    },
+    {
+      "id": "W3201218557",
+      "work_id": "work:https://openalex.org/W3201218557",
+      "openalex_id": "https://openalex.org/W3201218557",
+      "source_url": "https://openalex.org/W3201218557",
+      "title": "Integrating Nested Data into Knowledge Graphs with RML Fields.",
+      "year": 2021,
+      "venue": "Ghent University Academic Bibliography (Ghent University)",
+      "passages": [
+        {
+          "id": "W3201218557-p1",
+          "number": 1,
+          "start": 0,
+          "end": 1243,
+          "text": "To support business decisions or improve operational efficiency, heterogeneous data is often integrated into a knowledge graph.This integration can be achieved with one of the existing declarative mapping languages, which offer declarative data integration in the form of knowledge graphs.However, current mapping languages cannot always integrate data with nested structure, such as JSON or XML files or JSON documents stored in a database column.We designed a backwards-compatible extension of the RDF Mapping Language (RML) which empowers it to integrate nested data: RML fields.In this paper, we introduce RML fields, compare it with the state of the art in mapping languages, and validate it on mapping challenges formulated by the Knowledge Graph Construction W3C community group.Our extension allows addressing several of the challenges related to nested data that were previously not possible.RML fields can integrate even more datasets into knowledge graphs with all the advantages of using a language specially designed for that purpose.Our extension intends integrating multiple data sets independently, but some use cases require joins or other operations during knowledge graph generation, which we will investigate in the future."
+        }
+      ]
+    },
+    {
+      "id": "W3128900826",
+      "work_id": "work:https://openalex.org/W3128900826",
+      "openalex_id": "https://openalex.org/W3128900826",
+      "source_url": "https://doi.org/10.3390/su13031583",
+      "title": "A Knowledge Graph-Based Data Integration Framework Applied to Battery Data Management",
+      "year": 2021,
+      "venue": "Sustainability",
+      "passages": [
+        {
+          "id": "W3128900826-p1",
+          "number": 1,
+          "start": 0,
+          "end": 272,
+          "text": "Today, the automotive and transportation sector is undergoing a transformation process to meet the requirements of sustainable and efficient operations. This transformation mainly reveals itself by electric vehicles, hybrid electric vehicles, and electric vehicle sharing."
+        },
+        {
+          "id": "W3128900826-p2",
+          "number": 2,
+          "start": 273,
+          "end": 561,
+          "text": "One significant, and the most expensive, component in electric vehicles is the batteries, and the management of batteries is crucial. It is essential to perform constant monitoring of behavior changes for operational purposes and quickly adjust components and operations to these changes."
+        },
+        {
+          "id": "W3128900826-p3",
+          "number": 3,
+          "start": 562,
+          "end": 1016,
+          "text": "Thus, to address these challenges, we propose a knowledge graph-based data integration framework for simplifying access and analysis of data accumulated through the operations of vehicles and related transportation systems. The proposed framework aims to enable the effortless analysis and navigation of integrated knowledge and the creation of additional data sets from this knowledge to use during the application of data analysis and machine learning."
+        },
+        {
+          "id": "W3128900826-p4",
+          "number": 4,
+          "start": 1017,
+          "end": 1308,
+          "text": "The knowledge graph serves as a significant component to simplify the extraction, enrichment, exploration, and generation of data in this framework. We have developed it according to the human-centered design, and various roles of the data science and machine learning life cycle can use it."
+        },
+        {
+          "id": "W3128900826-p5",
+          "number": 5,
+          "start": 1309,
+          "end": 1536,
+          "text": "Its main objective is to streamline the exploration and interaction with the integrated data to maximize human productivity. Finally, we present a battery use case to show the feasibility and benefits of the proposed framework."
+        },
+        {
+          "id": "W3128900826-p6",
+          "number": 6,
+          "start": 1537,
+          "end": 1698,
+          "text": "The use case illustrates the usage of the framework to extract knowledge from raw data, navigate and enrich it with additional knowledge, and generate data sets."
+        }
+      ]
+    },
+    {
+      "id": "W4293359654",
+      "work_id": "work:https://openalex.org/W4293359654",
+      "openalex_id": "https://openalex.org/W4293359654",
+      "source_url": "https://openalex.org/W4293359654",
+      "title": "Graph integration of structured, semistructured and unstructured data for data journalism",
+      "year": 2020,
+      "venue": "HAL",
+      "passages": [
+        {
+          "id": "W4293359654-p1",
+          "number": 1,
+          "start": 0,
+          "end": 293,
+          "text": "Nowadays, journalism is facilitated by the existence of large amounts of digital data sources, including many Open Data ones. Such data sources are extremely heterogeneous, ranging from highly struc-tured (relational databases), semi-structured (JSON, XML, HTML), graphs (e.g., RDF), and text."
+        },
+        {
+          "id": "W4293359654-p2",
+          "number": 2,
+          "start": 294,
+          "end": 752,
+          "text": "Journalists (and other classes of users lacking advanced IT expertise, such as most non-governmental-organizations, or small public administrations) need to be able to make sense of such heterogeneous corpora, even if they lack the ability to de ne and deploy custom extract-transform-load work ows. These are di cult to set up not only for arbitrary heterogeneous inputs , but also given that users may want to add (or remove) datasets to (from) the corpus."
+        },
+        {
+          "id": "W4293359654-p3",
+          "number": 3,
+          "start": 753,
+          "end": 1119,
+          "text": "We describe a complete approach for integrating dynamic sets of heterogeneous data sources along the lines described above: the challenges we faced to make such graphs useful, allow their integration to scale, and the solutions we proposed for these problems. Our approach is implemented within the ConnectionLens system; we validate it through a set of experiments."
+        }
+      ]
+    },
+    {
+      "id": "W4310430069",
+      "work_id": "work:https://openalex.org/W4310430069",
+      "openalex_id": "https://openalex.org/W4310430069",
+      "source_url": "https://doi.org/10.48550/arxiv.2211.15561",
+      "title": "Graph Neural Networks for Breast Cancer Data Integration",
+      "year": 2022,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W4310430069-p1",
+          "number": 1,
+          "start": 0,
+          "end": 513,
+          "text": "International initiatives such as METABRIC (Molecular Taxonomy of Breast Cancer International Consortium) have collected several multigenomic and clinical data sets to identify the undergoing molecular processes taking place throughout the evolution of various cancers. Numerous Machine Learning and statistical models have been designed and trained to analyze these types of data independently, however, the integration of such differently shaped and sourced information streams has not been extensively studied."
+        },
+        {
+          "id": "W4310430069-p2",
+          "number": 2,
+          "start": 514,
+          "end": 1075,
+          "text": "To better integrate these data sets and generate meaningful representations that can ultimately be leveraged for cancer detection tasks could lead to giving well-suited treatments to patients. Hence, we propose a novel learning pipeline comprising three steps - the integration of cancer data modalities as graphs, followed by the application of Graph Neural Networks in an unsupervised setting to generate lower-dimensional embeddings from the combined data, and finally feeding the new representations on a cancer sub-type classification model for evaluation."
+        },
+        {
+          "id": "W4310430069-p3",
+          "number": 3,
+          "start": 1076,
+          "end": 1450,
+          "text": "The graph construction algorithms are described in-depth as METABRIC does not store relationships between the patient modalities, with a discussion of their influence over the quality of the generated embeddings. We also present the models used to generate the lower-latent space representations: Graph Neural Networks, Variational Graph Autoencoders and Deep Graph Infomax."
+        },
+        {
+          "id": "W4310430069-p4",
+          "number": 4,
+          "start": 1451,
+          "end": 1885,
+          "text": "In parallel, the pipeline is tested on a synthetic dataset to demonstrate that the characteristics of the underlying data, such as homophily levels, greatly influence the performance of the pipeline, which ranges between 51\\% to 98\\% accuracy on artificial data, and 13\\% and 80\\% on METABRIC. This project has the potential to improve cancer data understanding and encourages the transition of regular data sets to graph-shaped data."
+        }
+      ]
+    },
+    {
+      "id": "W4399040385",
+      "work_id": "work:https://openalex.org/W4399040385",
+      "openalex_id": "https://openalex.org/W4399040385",
+      "source_url": "https://doi.org/10.1109/tcss.2024.3385672",
+      "title": "Multimodal Knowledge Graph Embedding With Missing Data Integration",
+      "year": 2024,
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "passages": [
+        {
+          "id": "W4399040385-p1",
+          "number": 1,
+          "start": 0,
+          "end": 235,
+          "text": "In real-world network scenarios, modal absence may be caused by various factors, such as sensor damage, data corruption, and human errors in recording. Effectively integrating multimodal missing data still poses significant challenges."
+        },
+        {
+          "id": "W4399040385-p2",
+          "number": 2,
+          "start": 236,
+          "end": 483,
+          "text": "Different combinations of missing modes can form feature sets of inconsistent dimensions and quantities. Additionally, effectively merging multimodal data requires a thorough understanding of specific modal information and intermodal interactions."
+        },
+        {
+          "id": "W4399040385-p3",
+          "number": 3,
+          "start": 484,
+          "end": 726,
+          "text": "The abundance of missing data can significantly reduce the sample set size, leading to learning interaction features from only a few samples. Moreover, there is a lack of clear correspondence between heterogeneous data from different sources."
+        },
+        {
+          "id": "W4399040385-p4",
+          "number": 4,
+          "start": 727,
+          "end": 1107,
+          "text": "To address these issues, we focus our research on multimodal knowledge graph scenarios with different types of structures and content and develop a new knowledge graph embedding method. First, we use three embedding components to automatically extract feature vector representations of items from the structural content, textual content, and visual content of the knowledge graph."
+        },
+        {
+          "id": "W4399040385-p5",
+          "number": 5,
+          "start": 1108,
+          "end": 1626,
+          "text": "Then, we divide the dataset into several modal groups and model these modal groups using a multilayer network structure, with each multilayer network corresponding to a specific multimodal combination. Subsequently, we construct corresponding multilayer network projection layers and propose a two-stage GAT-based transfer learning framework for the projection layers, in which the extracted incomplete multimodal information and intermodal interaction information are integrated and mapped to a low-dimensional space."
+        },
+        {
+          "id": "W4399040385-p6",
+          "number": 6,
+          "start": 1627,
+          "end": 1806,
+          "text": "Finally, we not only theoretically prove the feasibility of the proposed method but also validate its effectiveness through extensive comparative experiments on multiple datasets."
+        }
+      ]
+    },
+    {
+      "id": "W7171384761",
+      "work_id": "work:https://openalex.org/W7171384761",
+      "openalex_id": "https://openalex.org/W7171384761",
+      "source_url": "https://doi.org/10.67228/30715717/ijdeic-2022pii3t9d",
+      "title": "Graph Database Pipeline Integration for Dynamic Data Analytics",
+      "year": 2022,
+      "venue": "International Journal of Data Engineering and Intelligent Computing",
+      "passages": [
+        {
+          "id": "W7171384761-p1",
+          "number": 1,
+          "start": 0,
+          "end": 352,
+          "text": "The integration of graph databases into dynamic data analytics pipelines presents a promising solution for efficiently processing and analyzing complex, interconnected data. As organizations generate and consume increasing amounts of data, traditional data models struggle to keep up with the demands for real-time insights and dynamic data processing."
+        },
+        {
+          "id": "W7171384761-p2",
+          "number": 2,
+          "start": 353,
+          "end": 647,
+          "text": "Graph databases, with their ability to represent relationships between entities in a highly flexible structure, offer significant advantages in such scenarios. This paper explores the design, implementation, and challenges of integrating graph databases into modern data pipeline architectures."
+        },
+        {
+          "id": "W7171384761-p3",
+          "number": 3,
+          "start": 648,
+          "end": 965,
+          "text": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities. We also explore use cases from industries such as social networks, fraud detection, and IoT, demonstrating the value of graph databases in handling dynamic and evolving datasets."
+        },
+        {
+          "id": "W7171384761-p4",
+          "number": 4,
+          "start": 966,
+          "end": 1138,
+          "text": "Finally, we identify key challenges and future research opportunities in the field, emphasizing the need for scalability, performance optimization, and real-time analytics."
+        }
+      ]
+    },
+    {
+      "id": "W4413348275",
+      "work_id": "work:https://openalex.org/W4413348275",
+      "openalex_id": "https://openalex.org/W4413348275",
+      "source_url": "https://doi.org/10.1101/2025.08.11.666099",
+      "title": "The Data Distillery: A Graph Framework for Semantic Integration and Querying of Biomedical Data",
+      "year": 2025,
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "passages": [
+        {
+          "id": "W4413348275-p1",
+          "number": 1,
+          "start": 0,
+          "end": 283,
+          "text": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains. Built for the NIH Common Fund Data Ecosystem, it supports translational research by linking clinical and experimental datasets in a unified graph model."
+        },
+        {
+          "id": "W4413348275-p2",
+          "number": 2,
+          "start": 284,
+          "end": 673,
+          "text": "Clinical standards such as ICD-10, SNOMED, and DrugBank are integrated through UMLS, while genomics and basic science data are structured using ontologies and standards such as HPO, GENCODE, Ensembl, STRING, and ClinVar. The DDKG uses a property graph architecture based on the UBKG infrastructure and supports ontology-based ingestion, identifier normalization, and graph-native querying."
+        },
+        {
+          "id": "W4413348275-p3",
+          "number": 3,
+          "start": 674,
+          "end": 957,
+          "text": "The system is modular and can be extended with new datasets or schema modules. We demonstrate its utility for informatics queries across eight use cases, including regulatory variant analysis, tissue-specific expression, biomarker discovery, and cross-species variant prioritization."
+        },
+        {
+          "id": "W4413348275-p4",
+          "number": 4,
+          "start": 958,
+          "end": 1063,
+          "text": "The DDKG is accessible via a public interface, a programmatic API, and downloadable builds for local use."
+        }
+      ]
+    },
+    {
+      "id": "W4416935856",
+      "work_id": "work:https://openalex.org/W4416935856",
+      "openalex_id": "https://openalex.org/W4416935856",
+      "source_url": "https://doi.org/10.48550/arxiv.2511.20285",
+      "title": "Schema Matching on Graph: Iterative Graph Exploration for Efficient and Explainable Data Integration",
+      "year": 2025,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W4416935856-p1",
+          "number": 1,
+          "start": 0,
+          "end": 341,
+          "text": "Schema matching is a critical task in data integration, particularly in the medical domain where disparate Electronic Health Record (EHR) systems must be aligned to standard models like OMOP CDM. While Large Language Models (LLMs) have shown promise in schema matching, they suffer from hallucination and lack of up-to-date domain knowledge."
+        },
+        {
+          "id": "W4416935856-p2",
+          "number": 2,
+          "start": 342,
+          "end": 579,
+          "text": "Knowledge Graphs (KGs) offer a solution by providing structured, verifiable knowledge. However, existing KG-augmented LLM approaches often rely on inefficient complex multi-hop queries or storage-intensive vector-based retrieval methods."
+        },
+        {
+          "id": "W4416935856-p3",
+          "number": 3,
+          "start": 580,
+          "end": 976,
+          "text": "This paper introduces SMoG (Schema Matching on Graph), a novel framework that leverages iterative execution of simple 1-hop SPARQL queries, inspired by successful strategies in Knowledge Graph Question Answering (KGQA). SMoG enhances explainability and reliability by generating human-verifiable query paths while significantly reducing storage requirements by directly querying SPARQL endpoints."
+        },
+        {
+          "id": "W4416935856-p4",
+          "number": 4,
+          "start": 977,
+          "end": 1190,
+          "text": "Experimental results on real-world medical datasets demonstrate that SMoG achieves performance comparable to state-of-the-art baselines, validating its effectiveness and efficiency in KG-augmented schema matching."
+        }
+      ]
+    },
+    {
+      "id": "W2996825971",
+      "work_id": "work:https://openalex.org/W2996825971",
+      "openalex_id": "https://openalex.org/W2996825971",
+      "source_url": "https://doi.org/10.1109/iotsms48152.2019.8939173",
+      "title": "Knowledge Graph-Enhanced Blockchains by Integrating a Graph-Data Service-Layer",
+      "year": 2019,
+      "venue": "International Conference on Internet of Things: Systems, Management and Security (IOTSMS)",
+      "passages": [
+        {
+          "id": "W2996825971-p1",
+          "number": 1,
+          "start": 0,
+          "end": 282,
+          "text": "No doubt that blockchain technology has revolutionized a decentralized consensus technique allowing for increased security and trust among people and machines. This has paved the way for many and various types of applications to make use of the notions of this promising technology."
+        },
+        {
+          "id": "W2996825971-p2",
+          "number": 2,
+          "start": 283,
+          "end": 524,
+          "text": "These applications are concerned with persisting historically attested and tamper resistant datasets. Having these datasets persisted calls for techniques that fulfill the emerging requirements for managing these stored datasets efficiently."
+        },
+        {
+          "id": "W2996825971-p3",
+          "number": 3,
+          "start": 525,
+          "end": 747,
+          "text": "This includes providing efficient and direct ways to access, query, interlink, and retrieve those datasets. The absence of such solutions imposes many hindrances to make use of the full extent of the blockchain technology."
+        },
+        {
+          "id": "W2996825971-p4",
+          "number": 4,
+          "start": 748,
+          "end": 1151,
+          "text": "In this paper, we introduce our approach which aims at adding a data-graph service-layer to the component stack of a blockchain system. This added service-layer employs data graphs such as RDF-encoded data, reasoning, and the underlying inference rules allowing to implement applications with advanced requirements for sophisticated data models that need to be built on top of blockchain infrastructure."
+        }
+      ]
+    },
+    {
+      "id": "W7134198316",
+      "work_id": "work:https://openalex.org/W7134198316",
+      "openalex_id": "https://openalex.org/W7134198316",
+      "source_url": "https://doi.org/10.1109/bigdata66926.2025.11400991",
+      "title": "Contextual Graph Embeddings: Accounting for Data Characteristics in Heterogeneous Data Integration",
+      "year": 2025,
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "passages": [
+        {
+          "id": "W7134198316-p1",
+          "number": 1,
+          "start": 0,
+          "end": 236,
+          "text": "As organizations continue to access diverse datasets, the demand for effective data integration has increased. Key tasks in this process, such as schema matching and entity resolution, are essential but often require significant effort."
+        },
+        {
+          "id": "W7134198316-p2",
+          "number": 2,
+          "start": 237,
+          "end": 647,
+          "text": "Although previous studies have aimed to automate these tasks, the influence of dataset characteristics on the matching effectiveness has not been thoroughly examined, and combinations of different methods remain limited. This study introduces a contextual graph embedding technique that integrates structural details from tabular data and contextual elements such as column descriptions and external knowledge."
+        },
+        {
+          "id": "W7134198316-p3",
+          "number": 3,
+          "start": 648,
+          "end": 1114,
+          "text": "Tests conducted on datasets with varying properties such as domain specificity, data size, missing rate, and overlap rate showed that our approach consistently surpassed existing graph-based methods, especially in difficult scenarios such those with a high proportion of numerical values or significant missing data. However, we identified specific failure cases, such as columns that were semantically similar but distinct, which remains a challenge for our method."
+        },
+        {
+          "id": "W7134198316-p4",
+          "number": 4,
+          "start": 1115,
+          "end": 1433,
+          "text": "The study highlights two main insights: (i) contextual embeddings enhance the matching reliability, and (ii) dataset characteristics significantly affect the integration outcomes. These contributions can advance the development of practical data integration systems that can support real-world enterprise applications."
+        }
+      ]
+    },
+    {
+      "id": "W2907725319",
+      "work_id": "work:https://openalex.org/W2907725319",
+      "openalex_id": "https://openalex.org/W2907725319",
+      "source_url": "https://openalex.org/W2907725319",
+      "title": "Towards Integrating Public Procurement Data into a Semantic Knowledge Graph",
+      "year": 2018,
+      "venue": "ePrints Soton (University of Southampton)",
+      "passages": [
+        {
+          "id": "W2907725319-p1",
+          "number": 1,
+          "start": 0,
+          "end": 223,
+          "text": "Public procurement accounts for a substantial part of the public investment and global economy. Therefore, improving effectiveness, efficiency, transparency and accountability of government procurement is of broad interest."
+        },
+        {
+          "id": "W2907725319-p2",
+          "number": 2,
+          "start": 224,
+          "end": 633,
+          "text": "To this end, in this poster paper, we present our approach for integrating procurement data, including public spending and corporate data, from multiple sources across the EU into a semantic knowledge graph. We are aiming to improve procurement processes through supporting multiple stake holders, such as government agencies, companies, control authorities, journalists, researchers, and individual citizens."
+        }
+      ]
+    },
+    {
+      "id": "W4394842347",
+      "work_id": "work:https://openalex.org/W4394842347",
+      "openalex_id": "https://openalex.org/W4394842347",
+      "source_url": "https://doi.org/10.1109/pacet60398.2024.10497048",
+      "title": "Socio-environmental Spatial Data Reduction and Integration in Knowledge Graphs",
+      "year": 2024,
+      "venue": "Panhellenic Conference on Electronics & Telecommunications (PACET)",
+      "passages": [
+        {
+          "id": "W4394842347-p1",
+          "number": 1,
+          "start": 0,
+          "end": 345,
+          "text": "Nowadays, more and more spatial data have become available at regional, national, and global levels. Interlinking and introducing them into a knowledge graph provides new possibilities in data analysis, given that knowledge graphs are powerful tools that can host structured or unstructured data from diverse sources and semantically align them."
+        },
+        {
+          "id": "W4394842347-p2",
+          "number": 2,
+          "start": 346,
+          "end": 848,
+          "text": "Various challenges exist for the integration of spatial data into knowledge graphs, considering the data heterogeneity, the lack of semantic description, the need for management of high data volumes, and the absence of qualitative data in many cases. Under this perspective, we present a set of methods for the efficient and qualitative integration of socio-environmental spatial data to the SustainGraph, a labeled property knowledge graph that hosts data related to the Sustainable Development Goals."
+        },
+        {
+          "id": "W4394842347-p3",
+          "number": 3,
+          "start": 849,
+          "end": 1058,
+          "text": "Initial validation and analysis results are provided based on the population of the SustainGraph with specific socio-environmental data and the realization of spatial analysis for the area of Athens in Greece."
+        }
+      ]
+    },
+    {
+      "id": "W4380088341",
+      "work_id": "work:https://openalex.org/W4380088341",
+      "openalex_id": "https://openalex.org/W4380088341",
+      "source_url": "https://doi.org/10.3233/sw-233347",
+      "title": "Incremental schema integration for data wrangling via knowledge graphs",
+      "year": 2023,
+      "venue": "Semantic Web",
+      "passages": [
+        {
+          "id": "W4380088341-p1",
+          "number": 1,
+          "start": 0,
+          "end": 312,
+          "text": "Virtual data integration is the current approach to go for data wrangling in data-driven decision-making. In this paper, we focus on automating schema integration, which extracts a homogenised representation of the data source schemata and integrates them into a global schema to enable virtual data integration."
+        },
+        {
+          "id": "W4380088341-p2",
+          "number": 2,
+          "start": 313,
+          "end": 581,
+          "text": "Schema integration requires a set of well-known constructs: the data source schemata and wrappers, a global integrated schema and the mappings between them. Based on them, virtual data integration systems enable fast and on-demand data exploration via query rewriting."
+        },
+        {
+          "id": "W4380088341-p3",
+          "number": 3,
+          "start": 582,
+          "end": 809,
+          "text": "Unfortunately, the generation of such constructs is currently performed in a largely manual manner, hindering its feasibility in real scenarios. This becomes aggravated when dealing with heterogeneous and evolving data sources."
+        },
+        {
+          "id": "W4380088341-p4",
+          "number": 4,
+          "start": 810,
+          "end": 1166,
+          "text": "To overcome these issues, we propose a fully-fledged semi-automatic and incremental approach grounded on knowledge graphs to generate the required schema integration constructs in four main steps: bootstrapping, schema matching, schema integration, and generation of system-specific constructs. We also present Nextia DI , a tool implementing our approach."
+        },
+        {
+          "id": "W4380088341-p5",
+          "number": 5,
+          "start": 1167,
+          "end": 1243,
+          "text": "Finally, a comprehensive evaluation is presented to scrutinize our approach."
+        }
+      ]
+    },
+    {
+      "id": "W2989831443",
+      "work_id": "work:https://openalex.org/W2989831443",
+      "openalex_id": "https://openalex.org/W2989831443",
+      "source_url": "https://doi.org/10.1145/3344341.3368806",
+      "title": "High Performance Dynamic Graph Model for Consistent Data Integration",
+      "year": 2019,
+      "venue": "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
+      "passages": [
+        {
+          "id": "W2989831443-p1",
+          "number": 1,
+          "start": 0,
+          "end": 322,
+          "text": "In a distributed environment, data from heterogeneous sources are brought together in a unified and consistent manner for analytics and insights. Inconsistencies arising due to the dynamic nature of sources such as addition/deletion of column or merging of columns can compromise the consistency of the distributed system."
+        },
+        {
+          "id": "W2989831443-p2",
+          "number": 2,
+          "start": 323,
+          "end": 449,
+          "text": "This can lead to the linking of inaccurate records and faulty data entries. Resulting in false reports and erroneous analyses."
+        },
+        {
+          "id": "W2989831443-p3",
+          "number": 3,
+          "start": 450,
+          "end": 647,
+          "text": "Furthermore, issues such as performance guarantees and scalability fuel the existing challenges. We have proposed an alternate graph-based approach to integrate data using an in-memory environment."
+        },
+        {
+          "id": "W2989831443-p4",
+          "number": 4,
+          "start": 648,
+          "end": 903,
+          "text": "The central idea of the approach is the use of graphs to integrate heterogeneous data sources in a distributed environment. The underlying approach provides both high-performance and scalability to address changes in a dynamic system for data integration."
+        },
+        {
+          "id": "W2989831443-p5",
+          "number": 5,
+          "start": 904,
+          "end": 1193,
+          "text": "This allows the generation of graphs from individual source data and modifications in a consistent manner so that the state of the overall distributed system always remains coherent. It provides a novel way of combining consistent data integration and performance in a distributed sys-tem."
+        },
+        {
+          "id": "W2989831443-p6",
+          "number": 6,
+          "start": 1194,
+          "end": 1469,
+          "text": "Our system performs better than existing graph systems for dynamic graph evolution ensuring consistency and provides the necessary scalability guarantees as the size of the data increases. Results also show the correctness of the approach when integrating disparate data-sets"
+        }
+      ]
+    },
+    {
+      "id": "W4389297535",
+      "work_id": "work:https://openalex.org/W4389297535",
+      "openalex_id": "https://openalex.org/W4389297535",
+      "source_url": "https://doi.org/10.12794/metadc2137646",
+      "title": "Multiomics Data Integration and Multiplex Graph Neural Network Approaches",
+      "year": 2023,
+      "venue": null,
+      "passages": [
+        {
+          "id": "W4389297535-p1",
+          "number": 1,
+          "start": 0,
+          "end": 222,
+          "text": "With increasing data and technology, multiple types of data from the same set of nodes have been generated. Since each data modality contains a unique aspect of the underlying mechanisms, multiple datatypes are integrated."
+        },
+        {
+          "id": "W4389297535-p2",
+          "number": 2,
+          "start": 223,
+          "end": 639,
+          "text": "In addition to multiple datatypes, networks are important to store information representing associations between entities such as genes of a protein-protein interaction network and authors of a citation network. Recently, some advanced approaches to graph-structured data leverage node associations and features simultaneously, called Graph Neural Network (GNN), but they have limitations for integrative approaches."
+        },
+        {
+          "id": "W4389297535-p3",
+          "number": 3,
+          "start": 640,
+          "end": 954,
+          "text": "The overall aim of this dissertation is to integrate multiple data modalities on graph-structured data to infer some context-specific gene regulation and predict outcomes of interest. To this end, first, we introduce a computational tool named CRINET to infer genome-wide competing endogenous RNA (ceRNA) networks."
+        },
+        {
+          "id": "W4389297535-p4",
+          "number": 4,
+          "start": 955,
+          "end": 1270,
+          "text": "By integrating multiple data properly, we had a better understanding of gene regulatory circuitry addressing important drawbacks pertaining to ceRNA regulation. We tested CRINET on breast cancer data and found that ceRNA interactions and groups were significantly enriched in the cancer-related genes and processes."
+        },
+        {
+          "id": "W4389297535-p5",
+          "number": 5,
+          "start": 1271,
+          "end": 1558,
+          "text": "CRINET-inferred ceRNA groups supported the studies claiming the relation between immunotherapy and cancer. Second, we present SUPREME, a node classification framework, by comprehensively analyzing multiple data and associations between nodes with graph convolutions on multiple networks."
+        },
+        {
+          "id": "W4389297535-p6",
+          "number": 6,
+          "start": 1559,
+          "end": 1877,
+          "text": "Our results on survival analysis suggested that SUPREME could demystify the characteristics of classes with proper utilization of multiple data and networks. Finally, we introduce an attention-aware fusion approach, called GRAF, which fuses multiple networks and utilizes attention mechanisms on graph-structured data."
+        },
+        {
+          "id": "W4389297535-p7",
+          "number": 7,
+          "start": 1878,
+          "end": 2288,
+          "text": "Utilization of learned node- and association-level attention with network fusion allowed us to prioritize the edges properly, leading to improvement in the prediction results. Given the findings of all three tools and their outperformance over state-of-the-art methods, the proposed dissertation shows the importance of integrating multiple types of data and the exploitation of multiple graph structured data."
+        }
+      ]
+    },
+    {
+      "id": "W4327675690",
+      "work_id": "work:https://openalex.org/W4327675690",
+      "openalex_id": "https://openalex.org/W4327675690",
+      "source_url": "https://doi.org/10.1093/bib/bbad081",
+      "title": "A universal framework for single-cell multi-omics data integration with graph convolutional networks",
+      "year": 2023,
+      "venue": "Briefings in Bioinformatics",
+      "passages": [
+        {
+          "id": "W4327675690-p1",
+          "number": 1,
+          "start": 0,
+          "end": 354,
+          "text": "Single-cell omics data are growing at an unprecedented rate, whereas effective integration of them remains challenging due to different sequencing methods, quality, and expression pattern of each omics data. In this study, we propose a universal framework for the integration of single-cell multi-omics data based on graph convolutional network (GCN-SC)."
+        },
+        {
+          "id": "W4327675690-p2",
+          "number": 2,
+          "start": 355,
+          "end": 675,
+          "text": "Among the multiple single-cell data, GCN-SC usually selects one data with the largest number of cells as the reference and the rest as the query dataset. It utilizes mutual nearest neighbor algorithm to identify cell-pairs, which provide connections between cells both within and across the reference and query datasets."
+        },
+        {
+          "id": "W4327675690-p3",
+          "number": 3,
+          "start": 676,
+          "end": 912,
+          "text": "A GCN algorithm further takes the mixed graph constructed from these cell-pairs to adjust count matrices from the query datasets. Finally, dimension reduction is performed by using non-negative matrix factorization before visualization."
+        },
+        {
+          "id": "W4327675690-p4",
+          "number": 4,
+          "start": 913,
+          "end": 1180,
+          "text": "By applying GCN-SC on six datasets, we show that GCN-SC can effectively integrate sequencing data from multiple single-cell sequencing technologies, species or different omics, which outperforms the state-of-the-art methods, including Seurat, LIGER, GLUER and Pamona."
+        }
+      ]
+    },
+    {
+      "id": "W3202125983",
+      "work_id": "work:https://openalex.org/W3202125983",
+      "openalex_id": "https://openalex.org/W3202125983",
+      "source_url": "https://doi.org/10.48550/arxiv.2110.02021",
+      "title": "The Typed Graph Model -- a Supermodel for Model Management and Data Integration",
+      "year": 2021,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W3202125983-p1",
+          "number": 1,
+          "start": 0,
+          "end": 223,
+          "text": "In recent years, the Graph Model has become increasingly popular, especially in the application domain of social networks. The model has been semantically augmented with properties and labels attached to the graph elements."
+        },
+        {
+          "id": "W3202125983-p2",
+          "number": 2,
+          "start": 224,
+          "end": 433,
+          "text": "It is difficult to ensure data quality for the properties and the data structure because the model does not need a schema. In this paper, we propose a schema bound Typed Graph Model with properties and labels."
+        },
+        {
+          "id": "W3202125983-p3",
+          "number": 3,
+          "start": 434,
+          "end": 669,
+          "text": "These enhancements improve not only data quality but also the quality of graph analysis. The power of this model is provided by using hyper-nodes and hyper-edges, which allows to present data structures on different abstraction levels."
+        },
+        {
+          "id": "W3202125983-p4",
+          "number": 4,
+          "start": 670,
+          "end": 850,
+          "text": "We prove that the model is at least equivalent in expressive power to most popular data models. Therefore, it can be used as a supermodel for model management and data integration."
+        },
+        {
+          "id": "W3202125983-p5",
+          "number": 5,
+          "start": 851,
+          "end": 1051,
+          "text": "We illustrate by example the superiority of this model over the property graph data model of Hidders and other prevalent data models, namely the relational, object-oriented, XML model, and RDF Schema."
+        }
+      ]
+    },
+    {
+      "id": "W4405385397",
+      "work_id": "work:https://openalex.org/W4405385397",
+      "openalex_id": "https://openalex.org/W4405385397",
+      "source_url": "https://doi.org/10.1101/2024.12.06.627151",
+      "title": "Explainable Graph Learning for Multimodal Single-Cell Data Integration",
+      "year": 2024,
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "passages": [
+        {
+          "id": "W4405385397-p1",
+          "number": 1,
+          "start": 0,
+          "end": 281,
+          "text": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations. However, achieving both explainable and expressive integration remains challenging due to the complex relationships between modalities."
+        },
+        {
+          "id": "W4405385397-p2",
+          "number": 2,
+          "start": 282,
+          "end": 665,
+          "text": "Here, we introduce Single-Cell PROteomics Vertical Integration (SCPRO-VI), a novel algorithm that integrates paired multi- omic data through similarity graph fusion, enhanced with a multi-view variational graph auto-encoder. SCPRO-VI incorporates a biologically guided distance met- ric and a multi-view graph-based embedding approach to effectively capture cross-modality relations."
+        },
+        {
+          "id": "W4405385397-p3",
+          "number": 3,
+          "start": 666,
+          "end": 1030,
+          "text": "Extensive benchmark on multi-omic CITE-seq datasets shows that SCPRO-VI significantly enhances inter-cell type heterogeneity and identifies biologically meaningful sub-clusters that remain indistinguishable by existing methods. These results demonstrate robustness of SCPRO-VI and its potential to address key challenges in single-cell multi-omic data integration."
+        }
+      ]
+    },
+    {
+      "id": "W3025963652",
+      "work_id": "work:https://openalex.org/W3025963652",
+      "openalex_id": "https://openalex.org/W3025963652",
+      "source_url": "https://doi.org/10.5281/zenodo.3823094",
+      "title": "Enterprise Knowledge Graph and Machine Learning Integration with Behavioral Data",
+      "year": 2020,
+      "venue": "Figshare",
+      "passages": [
+        {
+          "id": "W3025963652-p1",
+          "number": 1,
+          "start": 0,
+          "end": 333,
+          "text": "In the realm of enterprise applications such as cybersecurity and anti-money laundering (AML), data and system engineers team up to deal with interconnected data of great scale and richness. The regulatory need adds requirements to instant tracibility and explanability of data and analytic models, to aid and reduce human workloads."
+        },
+        {
+          "id": "W3025963652-p2",
+          "number": 2,
+          "start": 334,
+          "end": 673,
+          "text": "Moreover, the teams have to deal with reliability and timeliness of data and events that are of dubious precision and cleanliness. In this work, we will share our real-world experiences of integrating streaming graph operations, with automatically tuned analytics including Graph Behavior Learning, Machine Learning and Bayesian Reasoning."
+        },
+        {
+          "id": "W3025963652-p3",
+          "number": 3,
+          "start": 674,
+          "end": 781,
+          "text": "We will also describe the use of imperfect learning which is critical to real-time enterprise applications."
+        }
+      ]
+    },
+    {
+      "id": "W4392903133",
+      "work_id": "work:https://openalex.org/W4392903133",
+      "openalex_id": "https://openalex.org/W4392903133",
+      "source_url": "https://doi.org/10.1109/icassp48485.2024.10447879",
+      "title": "Pyramid: A Heterogeneous Data Integration Algorithm Based on Hierarchical Graph",
+      "year": 2024,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "passages": [
+        {
+          "id": "W4392903133-p1",
+          "number": 1,
+          "start": 0,
+          "end": 334,
+          "text": "The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval."
+        },
+        {
+          "id": "W4392903133-p2",
+          "number": 2,
+          "start": 335,
+          "end": 595,
+          "text": "At its core, a hierarchical graph captures relationships across databases, bridging diverse data sources. We employ a bottom-up encoding strategy, factoring in data context, and a top-down matching mechanism, curbing attribute misalignment across entity types."
+        },
+        {
+          "id": "W4392903133-p3",
+          "number": 3,
+          "start": 596,
+          "end": 887,
+          "text": "Enhanced by the transformer model and contrastive learning, our approach realizes unsupervised feature synthesis, bolstering integration. Extensive experiments and evaluations validate the broad applicability and superior performance of our method across a variety of heterogeneous datasets."
+        }
+      ]
+    },
+    {
+      "id": "W4288421632",
+      "work_id": "work:https://openalex.org/W4288421632",
+      "openalex_id": "https://openalex.org/W4288421632",
+      "source_url": "https://doi.org/10.1145/3535508.3545517",
+      "title": "A multi-omics graph database for data integration and knowledge extraction",
+      "year": 2022,
+      "venue": "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+      "passages": [
+        {
+          "id": "W4288421632-p1",
+          "number": 1,
+          "start": 0,
+          "end": 225,
+          "text": "Major recent advances in sequencing technologies have created new opportunities for studying the complex microbiome domain. However, microbial communities have many unknown roles and unclear impacts on their host environment."
+        },
+        {
+          "id": "W4288421632-p2",
+          "number": 2,
+          "start": 226,
+          "end": 524,
+          "text": "The increased availability of microbial omics data associated with heterogeneous metadata has the potential to revolutionize microbiome research. This study proposes a novel data-integration model and a practical pipeline to explore microbial community functions with the integration of omics data."
+        },
+        {
+          "id": "W4288421632-p3",
+          "number": 3,
+          "start": 525,
+          "end": 782,
+          "text": "Three case studies were employed to highlight the advanced abilities and applications of our graph database model. Furthermore, we show that a variety of information can be queried against our model and easily extracted using the proposed analysis pipeline."
+        },
+        {
+          "id": "W4288421632-p4",
+          "number": 4,
+          "start": 783,
+          "end": 1062,
+          "text": "Our findings suggest that the proposed model is highly queryable and provides a critical analytical platform to extract useful knowledge from multi-omics data. We show that such knowledge extraction can lead to new discoveries, particularly when utilizing all available datasets."
+        }
+      ]
+    },
+    {
+      "id": "W4286512643",
+      "work_id": "work:https://openalex.org/W4286512643",
+      "openalex_id": "https://openalex.org/W4286512643",
+      "source_url": "https://doi.org/10.1016/j.jbi.2022.104147",
+      "title": "Multiview Incomplete Knowledge Graph Integration with application to cross-institutional EHR data harmonization",
+      "year": 2022,
+      "venue": "Journal of Biomedical Informatics",
+      "passages": [
+        {
+          "id": "W4286512643-p1",
+          "number": 1,
+          "start": 0,
+          "end": 324,
+          "text": "OBJECTIVE: The growing availability of electronic health records (EHR) data opens opportunities for integrative analysis of multi-institutional EHR to produce generalizable knowledge. A key barrier to such integrative analyses is the lack of semantic interoperability across different institutions due to coding differences."
+        },
+        {
+          "id": "W4286512643-p2",
+          "number": 2,
+          "start": 325,
+          "end": 855,
+          "text": "We propose a Multiview Incomplete Knowledge Graph Integration (MIKGI) algorithm to integrate information from multiple sources with partially overlapping EHR concept codes to enable translations between healthcare systems. METHODS: The MIKGI algorithm combines knowledge graph information from (i) embeddings trained from the co-occurrence patterns of medical codes within each EHR system and (ii) semantic embeddings of the textual strings of all medical codes obtained from the Self-Aligning Pretrained BERT (SAPBERT) algorithm."
+        },
+        {
+          "id": "W4286512643-p3",
+          "number": 3,
+          "start": 856,
+          "end": 1223,
+          "text": "Due to the heterogeneity in the coding across healthcare systems, each EHR source provides partial coverage of the available codes. MIKGI synthesizes the incomplete knowledge graphs derived from these multi-source embeddings by minimizing a spherical loss function that combines the pairwise directional similarities of embeddings computed from all available sources."
+        },
+        {
+          "id": "W4286512643-p4",
+          "number": 4,
+          "start": 1224,
+          "end": 1777,
+          "text": "MIKGI outputs harmonized semantic embedding vectors for all EHR codes, which improves the quality of the embeddings and enables direct assessment of both similarity and relatedness between any pair of codes from multiple healthcare systems. RESULTS: With EHR co-occurrence data from Veteran Affairs (VA) healthcare and Mass General Brigham (MGB), MIKGI algorithm produces high quality embeddings for a variety of downstream tasks including detecting known similar or related entity pairs and mapping VA local codes to the relevant EHR codes used at MGB."
+        },
+        {
+          "id": "W4286512643-p5",
+          "number": 5,
+          "start": 1778,
+          "end": 2175,
+          "text": "Based on the cosine similarity of the MIKGI trained embeddings, the AUC was 0.918 for detecting similar entity pairs and 0.809 for detecting related pairs. For cross-institutional medical code mapping, the top 1 and top 5 accuracy were 91.0% and 97.5% when mapping medication codes at VA to RxNorm medication codes at MGB; 59.1% and 75.8% when mapping VA local laboratory codes to LOINC hierarchy."
+        },
+        {
+          "id": "W4286512643-p6",
+          "number": 6,
+          "start": 2176,
+          "end": 2427,
+          "text": "When trained with 500 labels, the lab code mapping attained top 1 and 5 accuracy at 77.7% and 87.9%. MIKGI also attained best performance in selecting VA local lab codes for desired laboratory tests and COVID-19 related features for COVID EHR studies."
+        },
+        {
+          "id": "W4286512643-p7",
+          "number": 7,
+          "start": 2428,
+          "end": 2817,
+          "text": "Compared to existing methods, MIKGI attained the most robust performance with accuracy the highest or near the highest across all tasks. CONCLUSIONS: The proposed MIKGI algorithm can effectively integrate incomplete summary data from biomedical text and EHR data to generate harmonized embeddings for EHR codes for knowledge graph modeling and cross-institutional translation of EHR codes."
+        }
+      ]
+    },
+    {
+      "id": "W3117182994",
+      "work_id": "work:https://openalex.org/W3117182994",
+      "openalex_id": "https://openalex.org/W3117182994",
+      "source_url": "https://doi.org/10.1109/bdcat50828.2020.00028",
+      "title": "Large-scale Data Integration Using Graph Probabilistic Dependencies (GPDs)",
+      "year": 2020,
+      "venue": "IEEE/ACM International Conference on Big Data Computing, Applications and Technologies (BDCAT)",
+      "passages": [
+        {
+          "id": "W3117182994-p1",
+          "number": 1,
+          "start": 0,
+          "end": 245,
+          "text": "The diversity and proliferation of Knowledge bases have made data integration one of the key challenges in the data science domain. The imperfect representations of entities, particularly in graphs, add additional challenges in data integration."
+        },
+        {
+          "id": "W3117182994-p2",
+          "number": 2,
+          "start": 246,
+          "end": 453,
+          "text": "Graph dependencies (GDs) were investigated in existing studies for the integration and maintenance of data quality on graphs. However, the majority of graphs contain plenty of duplicates with high diversity."
+        },
+        {
+          "id": "W3117182994-p3",
+          "number": 3,
+          "start": 454,
+          "end": 721,
+          "text": "Consequently, the existence of dependencies over these graphs becomes highly uncertain. In this paper, we proposed graph probabilistic dependencies (GPDs) to address the issue of uncertainty over these large-scale graphs with a novel class of dependencies for graphs."
+        },
+        {
+          "id": "W3117182994-p4",
+          "number": 4,
+          "start": 722,
+          "end": 950,
+          "text": "GPDs can provide a probabilistic explanation for dealing with uncertainty while discovering dependencies over graphs. Furthermore, a case study is provided to verify the correctness of the data integration process based on GPDs."
+        },
+        {
+          "id": "W3117182994-p5",
+          "number": 5,
+          "start": 951,
+          "end": 1092,
+          "text": "Preliminary results demonstrated the effectiveness of GPDs in terms of reducing redundancies and inconsistencies over the benchmark datasets."
+        }
+      ]
+    },
+    {
+      "id": "W4414079607",
+      "work_id": "work:https://openalex.org/W4414079607",
+      "openalex_id": "https://openalex.org/W4414079607",
+      "source_url": "https://doi.org/10.1109/icirdc65564.2024.00156",
+      "title": "Integration and Analysis of Biodiversity Data Based on Graph Neural Network",
+      "year": 2024,
+      "venue": "International Conference on Internet of Things, Robotics and Distributed Computing (ICIRDC)",
+      "passages": [
+        {
+          "id": "W4414079607-p1",
+          "number": 1,
+          "start": 0,
+          "end": 476,
+          "text": "This article introduces a method for integrating and analyzing biodiversity data based on Graph Neural Networks (GNN), aiming to address the limitations of traditional data analysis methods when dealing with highly complex and heterogeneous biodiversity data. In this study, collected data were first preprocessed and feature extraction was performed, followed by the construction of a multilayer heterogeneous graph containing entities such as species, genes, and ecosystems."
+        },
+        {
+          "id": "W4414079607-p2",
+          "number": 2,
+          "start": 477,
+          "end": 889,
+          "text": "Building on this, a Heterogeneous Graph Attention Network (HGAT) model was adopted to learn the mutual influences between different data sources and their overall contribution to biodiversity. Experimental results show that the HGAT model achieved significantly better performance than traditional methods in species classification tasks, with an accuracy rate of 89.2 %, F1 score of 0.885, and ROC-AUC of 0.932."
+        },
+        {
+          "id": "W4414079607-p3",
+          "number": 3,
+          "start": 890,
+          "end": 1289,
+          "text": "Additionally, by analyzing species diversity and interaction networks, the stability and health status of ecosystems were evaluated, and key species crucial for ecological network balance were identified. This research not only improves prediction accuracy but also enhances the interpretability of the model, providing new perspectives and tools for the conservation and management of biodiversity."
+        }
+      ]
+    },
+    {
+      "id": "W7106677846",
+      "work_id": "work:https://openalex.org/W7106677846",
+      "openalex_id": "https://openalex.org/W7106677846",
+      "source_url": "https://doi.org/10.48550/arxiv.2511.18364",
+      "title": "KGpipe: Generation and Evaluation of Pipelines for Data Integration into Knowledge Graphs",
+      "year": 2025,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W7106677846-p1",
+          "number": 1,
+          "start": 0,
+          "end": 353,
+          "text": "Building high-quality knowledge graphs (KGs) from diverse sources requires combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion. Numerous methods and tools exist for each of these tasks, but support for combining them into reproducible and effective end-to-end pipelines is still lacking."
+        },
+        {
+          "id": "W7106677846-p2",
+          "number": 2,
+          "start": 354,
+          "end": 679,
+          "text": "We present a new framework, KGpipe for defining and executing integration pipelines that can combine existing tools or LLM (Large Language Model) functionality. To evaluate different pipelines and the resulting KGs, we propose a benchmark to integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG."
+        },
+        {
+          "id": "W7106677846-p3",
+          "number": 3,
+          "start": 680,
+          "end": 879,
+          "text": "We demonstrate the flexibility of KGpipe by running and comparatively evaluating several pipelines integrating sources of the same or different formats using selected performance and quality metrics."
+        }
+      ]
+    },
+    {
+      "id": "W3169296926",
+      "work_id": "work:https://openalex.org/W3169296926",
+      "openalex_id": "https://openalex.org/W3169296926",
+      "source_url": "https://doi.org/10.17762/turcomat.v12i10.5081",
+      "title": "A Graph based Data Integration and Aggregation Technique for Big Data",
+      "year": 2021,
+      "venue": "Turkish Journal of Computer and Mathematics Education (TURCOMAT)",
+      "passages": [
+        {
+          "id": "W3169296926-p1",
+          "number": 1,
+          "start": 0,
+          "end": 158,
+          "text": "Data integration is a vital issue in the conditions of heterogeneous data sources. As of now, the in advance of referenced heterogeneity is getting boundless."
+        },
+        {
+          "id": "W3169296926-p2",
+          "number": 2,
+          "start": 159,
+          "end": 541,
+          "text": "In view of different data sources, in the event that we need to acquire valuable information and knowledge, we should take care of data integration issues to apply suitable insightful techniques to extensive and uniform data. All the more especially, we propose a novel engineering for instance matching that considers the particularities of this heterogeneous and conveyed setting."
+        },
+        {
+          "id": "W3169296926-p3",
+          "number": 3,
+          "start": 542,
+          "end": 873,
+          "text": "Rather than expecting that instances share a similar schema, the proposed technique works in any event, when there is no cover between schema, aside from a key name that matching instances should share. In addition, we have thought about the conveyed idea of the Semantic Web to propose another design for general data integration."
+        },
+        {
+          "id": "W3169296926-p4",
+          "number": 4,
+          "start": 874,
+          "end": 1069,
+          "text": "The arrangement consolidates ETL innovation and a wrapper layer known from intervened frameworks. It additionally gives semantic integration through association component between data components."
+        },
+        {
+          "id": "W3169296926-p5",
+          "number": 5,
+          "start": 1070,
+          "end": 1190,
+          "text": "The outcomes accomplished in this work are especially intriguing for the Semantic Web and Data Integration people group."
+        }
+      ]
+    },
+    {
+      "id": "W4410661600",
+      "work_id": "work:https://openalex.org/W4410661600",
+      "openalex_id": "https://openalex.org/W4410661600",
+      "source_url": "https://doi.org/10.1093/bib/bbaf210",
+      "title": "StereoMM: a graph fusion model for integrating spatial transcriptomic data and pathological images",
+      "year": 2025,
+      "venue": "Briefings in Bioinformatics",
+      "passages": [
+        {
+          "id": "W4410661600-p1",
+          "number": 1,
+          "start": 0,
+          "end": 456,
+          "text": "Abstract Spatial omics technologies, generating high-throughput and multimodal data, have necessitated the development of advanced data integration methods to facilitate comprehensive biological and clinical treatment discoveries. Based on the cross-attention concept, we developed an AI learning based toolchain called StereoMM, a graph based fusion model that can incorporate omics data such as gene expression, histological images, and spatial location."
+        },
+        {
+          "id": "W4410661600-p2",
+          "number": 2,
+          "start": 457,
+          "end": 716,
+          "text": "StereoMM uses an attention module for omics data interaction and a graph autoencoder to integrate spatial positions and omics data in a self-supervised manner. Applying StereoMM across various cancer types and platforms has demonstrated its robust capability."
+        },
+        {
+          "id": "W4410661600-p3",
+          "number": 3,
+          "start": 717,
+          "end": 1158,
+          "text": "StereoMM outperforms competitors in identifying spatial regions reflecting tumour progression and shows promise in classifying colorectal cancer patients into deficient mismatch repair and proficient mismatch repair groups. The comprehensive inter-modal integration and efficiency of StereoMM enable researchers to construct spatial views of integrated multimodal features efficiently, advancing thorough tissue and patient characterization."
+        }
+      ]
+    },
+    {
+      "id": "W7166908256",
+      "work_id": "work:https://openalex.org/W7166908256",
+      "openalex_id": "https://openalex.org/W7166908256",
+      "source_url": "https://openalex.org/W7166908256",
+      "title": "Leveraging Graph Databases for Multimodal Travel Data Integration and Analysis",
+      "year": 2025,
+      "venue": "Spectrum Research Repository (Concordia University)",
+      "passages": [
+        {
+          "id": "W7166908256-p1",
+          "number": 1,
+          "start": 0,
+          "end": 320,
+          "text": "Recent advances in communication, mobility, and sensing technologies have enabled the collection of detailed travel data through smartphones. These advances offer the potential to capture not only traditional trip characteristics such as mode, purpose, and timing, but also real-time contextual feedback from travellers."
+        },
+        {
+          "id": "W7166908256-p2",
+          "number": 2,
+          "start": 321,
+          "end": 717,
+          "text": "However, most existing systems focus on post-trip, text-only feedback, overlooking live events that can significantly influence travel time, distance, and user experience. This research develops and applies a real-time, multimodal feedback framework integrated into the BDMobility app, a bespoke smartphone application designed to link trip records with video, audio, images, text, and documents."
+        },
+        {
+          "id": "W7166908256-p3",
+          "number": 3,
+          "start": 718,
+          "end": 1081,
+          "text": "The framework records detailed contextual metadata covering who, when, how, what, and where feedback originates and associates it directly with ongoing trips. The framework’s benchmark assessment demonstrated the significant computational advantage of the graph database (Neo4j) compared to the relational database (PostgreSQL and SQL) with increasing data sizes."
+        },
+        {
+          "id": "W7166908256-p4",
+          "number": 4,
+          "start": 1082,
+          "end": 1472,
+          "text": "Neo4j achieved up to a 90–95% reduction in query latency, maintaining response times below 150 ms at 50,000 records, whereas SQL exceeded 18,000 ms and PostgreSQL averaged around 9,500 ms under equivalent loads. In terms of indexing and scalability, Neo4j processed operations up to 85% faster, with latency stabilizing at under 10 ms, compared to PostgreSQL (60–120ms) and SQL (80–140 ms)."
+        },
+        {
+          "id": "W7166908256-p5",
+          "number": 5,
+          "start": 1473,
+          "end": 1713,
+          "text": "CPU utilization further reinforced this trend. PostgreSQL performed adequately during insertions and retrievals, however, its efficiency decreased significantly at peak utilization with CPU usage exceeding 300% with increasing record sizes."
+        },
+        {
+          "id": "W7166908256-p6",
+          "number": 6,
+          "start": 1714,
+          "end": 2007,
+          "text": "Neo4j consistently used 60–70% less CPU and 40% less memory than SQL during complex graph traversals. Neo4j’s storage footprint decreased by 80% and demonstrated horizontal scalability, validating its suitability for real-time, multimodal, and feedback-enhanced urban transportation analytics."
+        },
+        {
+          "id": "W7166908256-p7",
+          "number": 7,
+          "start": 2008,
+          "end": 2383,
+          "text": "These findings reiterate that the graph-based system offers enhanced computational performance and establishes a structural and energy-efficient basis for future human-centered, data-intensive transportation system capable of integrating structured and unstructured data at scale through capturing comprehensive travel experiences in large-scale, real-world mobility studies."
+        }
+      ]
+    },
+    {
+      "id": "W4280605145",
+      "work_id": "work:https://openalex.org/W4280605145",
+      "openalex_id": "https://openalex.org/W4280605145",
+      "source_url": "https://doi.org/10.3389/fgene.2022.884028",
+      "title": "Molecular Subtyping of Cancer Based on Robust Graph Neural Network and Multi-Omics Data Integration",
+      "year": 2022,
+      "venue": "Frontiers in Genetics",
+      "passages": [
+        {
+          "id": "W4280605145-p1",
+          "number": 1,
+          "start": 0,
+          "end": 256,
+          "text": "Accurate molecular subtypes prediction of cancer patients is significant for personalized cancer diagnosis and treatments. Large amount of multi-omics data and the advancement of data-driven methods are expected to facilitate molecular subtyping of cancer."
+        },
+        {
+          "id": "W4280605145-p2",
+          "number": 2,
+          "start": 257,
+          "end": 762,
+          "text": "Most existing machine learning-based methods usually classify samples according to single omics data, fail to integrate multi-omics data to learn comprehensive representations of the samples, and ignore that information transfer and aggregation among samples can better represent them and ultimately help in classification. We propose a novel framework named multi-omics graph convolutional network (M-GCN) for molecular subtyping based on robust graph convolutional networks integrating multi-omics data."
+        },
+        {
+          "id": "W4280605145-p3",
+          "number": 3,
+          "start": 763,
+          "end": 1214,
+          "text": "We first apply the Hilbert-Schmidt independence criterion least absolute shrinkage and selection operator (HSIC Lasso) to select the molecular subtype-related transcriptomic features and then construct a sample-sample similarity graph with low noise by using these features. Next, we take the selected gene expression, single nucleotide variants (SNV), and copy number variation (CNV) data as input and learn the multi-view representations of samples."
+        },
+        {
+          "id": "W4280605145-p4",
+          "number": 4,
+          "start": 1215,
+          "end": 1527,
+          "text": "On this basis, a robust variant of graph convolutional network (GCN) model is finally developed to obtain samples' new representations by aggregating their subgraphs. Experimental results of breast and stomach cancer demonstrate that the classification performance of M-GCN is superior to other existing methods."
+        },
+        {
+          "id": "W4280605145-p5",
+          "number": 5,
+          "start": 1528,
+          "end": 1712,
+          "text": "Moreover, the identified subtype-specific biomarkers are highly consistent with current clinical understanding and promising to assist accurate diagnosis and targeted drug development."
+        }
+      ]
+    },
+    {
+      "id": "W4415317545",
+      "work_id": "work:https://openalex.org/W4415317545",
+      "openalex_id": "https://openalex.org/W4415317545",
+      "source_url": "https://doi.org/10.48550/arxiv.2510.06880",
+      "title": "MoRE-GNN: Multi-omics Data Integration with a Heterogeneous Graph Autoencoder",
+      "year": 2025,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W4415317545-p1",
+          "number": 1,
+          "start": 0,
+          "end": 381,
+          "text": "The integration of multi-omics single-cell data remains challenging due to high-dimensionality and complex inter-modality relationships. To address this, we introduce MoRE-GNN (Multi-omics Relational Edge Graph Neural Network), a heterogeneous graph autoencoder that combines graph convolution and attention mechanisms to dynamically construct relational graphs directly from data."
+        },
+        {
+          "id": "W4415317545-p2",
+          "number": 2,
+          "start": 382,
+          "end": 697,
+          "text": "Evaluations on six publicly available datasets demonstrate that MoRE-GNN captures biologically meaningful relationships and outperforms existing methods, particularly in settings with strong inter-modality correlations. Furthermore, the learned representations allow for accurate downstream cross-modal predictions."
+        },
+        {
+          "id": "W4415317545-p3",
+          "number": 3,
+          "start": 698,
+          "end": 854,
+          "text": "While performance may vary with dataset complexity, MoRE-GNN offers an adaptive, scalable and interpretable framework for advancing multi-omics integration."
+        }
+      ]
+    },
+    {
+      "id": "W3165513106",
+      "work_id": "work:https://openalex.org/W3165513106",
+      "openalex_id": "https://openalex.org/W3165513106",
+      "source_url": "https://doi.org/10.1093/bioinformatics/btab424",
+      "title": "PDBe aggregated API: programmatic access to an integrative knowledge graph of molecular structure data",
+      "year": 2021,
+      "venue": "Bioinformatics",
+      "passages": [
+        {
+          "id": "W3165513106-p1",
+          "number": 1,
+          "start": 0,
+          "end": 433,
+          "text": "SUMMARY: The PDBe aggregated API is an open-access and open-source RESTful API that provides programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations through 80+ API endpoints. The API is powered by the PDBe graph database (https://pdbe.org/graph-schema), an open-access integrative knowledge graph that can be used as a discovery tool to answer complex biological questions."
+        },
+        {
+          "id": "W3165513106-p2",
+          "number": 2,
+          "start": 434,
+          "end": 843,
+          "text": "AVAILABILITY AND IMPLEMENTATION: The PDBe aggregated API provides up-to-date access to the PDBe graph database, which has weekly releases with the latest data from the Protein Data Bank, integrated with updated annotations from UniProt, Pfam, CATH, SCOP and the PDBe-KB partner resources. The complete list of all the available API endpoints and their descriptions are available at https://pdbe.org/graph-api."
+        },
+        {
+          "id": "W3165513106-p3",
+          "number": 3,
+          "start": 844,
+          "end": 1063,
+          "text": "The source code of the Python 3.6+ API application is publicly available at https://gitlab.ebi.ac.uk/pdbe-kb/services/pdbe-graph-api. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online."
+        }
+      ]
+    },
+    {
+      "id": "W4415002610",
+      "work_id": "work:https://openalex.org/W4415002610",
+      "openalex_id": "https://openalex.org/W4415002610",
+      "source_url": "https://doi.org/10.1093/bib/bbaf497",
+      "title": "Heterogeneous graph contrastive learning for integration and alignment of spatial transcriptomics data",
+      "year": 2025,
+      "venue": "Briefings in Bioinformatics",
+      "passages": [
+        {
+          "id": "W4415002610-p1",
+          "number": 1,
+          "start": 0,
+          "end": 327,
+          "text": "Spatial transcriptomics (ST) technology enables the simultaneous capture of gene expression profile and spatial information within 2D tissue slices. However, conventional analyses that process each individual slice independently often overlook shared features across multiple slices, limiting comprehensive biological insights."
+        },
+        {
+          "id": "W4415002610-p2",
+          "number": 2,
+          "start": 328,
+          "end": 962,
+          "text": "To address this, we introduce GRASS, a deep graph representation learning-based framework designed for the integration and alignment of multislice ST data. GRASS consists of two core modules: GRASS_Integration, which employs a heterogeneous graph architecture integrating contrastive learning and a multi-expert collaboration strategy to fully utilize both shared and unique information, enabling multislice integration, clustering, and various downstream analyses; and GRASS_Alignment, which uses a dual-perception similarity metric to guide spot-level alignment, supporting downstream tasks such as imputation and 3D reconstruction."
+        },
+        {
+          "id": "W4415002610-p3",
+          "number": 3,
+          "start": 963,
+          "end": 1302,
+          "text": "Experimental results on seven ST datasets from five different platforms demonstrate that GRASS consistently outperforms eight state-of-the-art methods in both integration and alignment tasks. By comprehensively addressing multi-level information integration, GRASS emerges as an ideal solution for the joint analysis of multislice ST data."
+        }
+      ]
+    },
+    {
+      "id": "W2978098940",
+      "work_id": "work:https://openalex.org/W2978098940",
+      "openalex_id": "https://openalex.org/W2978098940",
+      "source_url": "https://openalex.org/W2978098940",
+      "title": "Semantic Knowledge Graph Embeddings for biomedical Research: Data Integration using Linked Open Data.",
+      "year": 2019,
+      "venue": "Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft)",
+      "passages": [
+        {
+          "id": "W2978098940-p1",
+          "number": 1,
+          "start": 0,
+          "end": 298,
+          "text": "Knowledge Graphs are becoming a key instrument for biomedical knowledge discovery and modeling. These approaches rely on structured data, e.g. about related proteins or genes, and form cause-and-effect networks or - if enriched with literature data and other linked data sources - knowledge graphs."
+        },
+        {
+          "id": "W2978098940-p2",
+          "number": 2,
+          "start": 299,
+          "end": 517,
+          "text": "A key aspect of analysis on these graphs is the missing context. Here we present a novel semantic approach towards a context enriched Knowledge Graph for biomedical research utilizing data integration with linked data."
+        },
+        {
+          "id": "W2978098940-p3",
+          "number": 3,
+          "start": 518,
+          "end": 626,
+          "text": "The result is a general graph concept that can be used for graph embeddings in different contexts or layers."
+        }
+      ]
+    },
+    {
+      "id": "W4322503300",
+      "work_id": "work:https://openalex.org/W4322503300",
+      "openalex_id": "https://openalex.org/W4322503300",
+      "source_url": "https://doi.org/10.3390/metabo13030339",
+      "title": "Identification of Cancer Driver Genes by Integrating Multiomics Data with Graph Neural Networks",
+      "year": 2023,
+      "venue": "Metabolites",
+      "passages": [
+        {
+          "id": "W4322503300-p1",
+          "number": 1,
+          "start": 0,
+          "end": 642,
+          "text": "Cancer is a heterogeneous disease that is driven by the accumulation of both genetic and nongenetic alterations, so integrating multiomics data and extracting effective information from them is expected to be an effective way to predict cancer driver genes. In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system."
+        },
+        {
+          "id": "W4322503300-p2",
+          "number": 2,
+          "start": 643,
+          "end": 986,
+          "text": "When applied to eight tumor types, experimental results suggest that GGraphSAGE outperforms several state-of-the-art computational methods for driver genes identification. Moreover, it broadens our current understanding of cancer driver genes from multiomics level and identifies driver genes specific to the tumor type rather than pan-cancer."
+        },
+        {
+          "id": "W4322503300-p3",
+          "number": 3,
+          "start": 987,
+          "end": 1110,
+          "text": "We expect GGraphSAGE to open new avenues in precision medicine and even further predict drivers for other complex diseases."
+        }
+      ]
+    },
+    {
+      "id": "W4414834079",
+      "work_id": "work:https://openalex.org/W4414834079",
+      "openalex_id": "https://openalex.org/W4414834079",
+      "source_url": "https://doi.org/10.48550/arxiv.2502.15689",
+      "title": "Knowledge Graphs: The Future of Data Integration and Insightful Discovery",
+      "year": 2024,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W4414834079-p1",
+          "number": 1,
+          "start": 0,
+          "end": 309,
+          "text": "Knowledge graphs are an efficient method for representing and connecting information across various concepts, useful in reasoning, question answering, and knowledge base completion tasks. They organize data by linking points, enabling researchers to combine diverse information sources into a single database."
+        },
+        {
+          "id": "W4414834079-p2",
+          "number": 2,
+          "start": 310,
+          "end": 562,
+          "text": "This interdisciplinary approach helps uncover new research questions and ideas. Knowledge graphs create a web of data points (nodes) and their connections (edges), which enhances navigation, comprehension, and utilization of data for multiple purposes."
+        },
+        {
+          "id": "W4414834079-p3",
+          "number": 3,
+          "start": 563,
+          "end": 832,
+          "text": "They capture complex relationships inherent in unstructured data sources, offering a semantic framework for diverse entities and their attributes. Strategies for developing knowledge graphs include using seed data, named entity recognition, and relationship extraction."
+        },
+        {
+          "id": "W4414834079-p4",
+          "number": 4,
+          "start": 833,
+          "end": 1076,
+          "text": "These graphs enhance chatbot accuracy and include multimedia data for richer information. Creating high-quality knowledge graphs involves both automated methods and human oversight, essential for accurate and comprehensive data representation."
+        }
+      ]
+    },
+    {
+      "id": "W4392275335",
+      "work_id": "work:https://openalex.org/W4392275335",
+      "openalex_id": "https://openalex.org/W4392275335",
+      "source_url": "https://doi.org/10.70675/9985dee9z55c4z4558z899az7d3b7d8b1cd7",
+      "title": "Multilayer Graph Embeddings for Omics Data Integration in Bioinformatics",
+      "year": 2023,
+      "venue": "HAL",
+      "passages": [
+        {
+          "id": "W4392275335-p1",
+          "number": 1,
+          "start": 0,
+          "end": 211,
+          "text": "Biological systems are composed of interacting bio-molecules at different molecular levels. With the advent of high-throughput technologies, omics data at their respective molecular level can be easily obtained."
+        },
+        {
+          "id": "W4392275335-p2",
+          "number": 2,
+          "start": 212,
+          "end": 565,
+          "text": "These huge, complex multi-omics data can be useful to provide insights into the flow of information at multiple levels, unraveling the mechanisms underlying the biological condition of interest. Integration of different omics data types is often expected to elucidate potential causative changes that lead to specific phenotypes, or targeted treatments."
+        },
+        {
+          "id": "W4392275335-p3",
+          "number": 3,
+          "start": 566,
+          "end": 878,
+          "text": "With the recent advances in network science, we choose to handle this integration issue by representing omics data through networks. In this thesis, we have developed three models, namely BraneExp, BraneNet, and BraneMF, for learning node embeddings from multilayer biological networks generated with omics data."
+        },
+        {
+          "id": "W4392275335-p4",
+          "number": 4,
+          "start": 879,
+          "end": 1079,
+          "text": "We aim to tackle various challenging problems arising in multi-omics data integration, developing expressive and scalable methods capable of leveraging rich structural semantics of realworld networks."
+        }
+      ]
+    },
+    {
+      "id": "W3179467342",
+      "work_id": "work:https://openalex.org/W3179467342",
+      "openalex_id": "https://openalex.org/W3179467342",
+      "source_url": "https://doi.org/10.1109/tcbb.2021.3096960",
+      "title": "Integrating Molecular Graph Data of Drugs and Multiple -Omic Data of Cell Lines for Drug Response Prediction",
+      "year": 2021,
+      "venue": "IEEE Transactions on Computational Biology and Bioinformatics",
+      "passages": [
+        {
+          "id": "W3179467342-p1",
+          "number": 1,
+          "start": 0,
+          "end": 377,
+          "text": "Previous studies have either learned drug's features from their string or numeric representations, which are not natural forms of drugs, or only used genomic data of cell lines for the drug response prediction problem. Here, we proposed a deep learning model, GraOmicDRP, to learn drug's features from their graph representation and integrate multiple -omic data of cell lines."
+        },
+        {
+          "id": "W3179467342-p2",
+          "number": 2,
+          "start": 378,
+          "end": 680,
+          "text": "In GraOmicDRP, drugs are represented as graphs of bindings among atoms; meanwhile, cell lines are depicted by not only genomic but also transcriptomic and epigenomic data. Graph convolutional and convolutional neural networks were used to learn the representation of drugs and cell lines, respectively."
+        },
+        {
+          "id": "W3179467342-p3",
+          "number": 3,
+          "start": 681,
+          "end": 873,
+          "text": "A combination of the two representations was then used to be representative of each pair of drug-cell line. Finally, the response value of each pair was predicted by a fully connected network."
+        },
+        {
+          "id": "W3179467342-p4",
+          "number": 4,
+          "start": 874,
+          "end": 1389,
+          "text": "Experimental results indicate that transcriptomic data shows the best among single -omic data; meanwhile, the combinations of transcriptomic and other -omic data achieved the best performance overall in terms of both Root Mean Square Error and Pearson correlation coefficient. In addition, we also show that GraOmicDRP outperforms some state-of-the-art methods, including ones integrating -omic data with drug information such as GraphDRP, and ones using -omic data without drug information such as DeepDR and MOLI."
+        }
+      ]
+    },
+    {
+      "id": "W4391093129",
+      "work_id": "work:https://openalex.org/W4391093129",
+      "openalex_id": "https://openalex.org/W4391093129",
+      "source_url": "https://doi.org/10.1109/bigdata59044.2023.10386570",
+      "title": "BUILD-KG: Integrating Heterogeneous Data Into Analytics-Enabling Knowledge Graphs",
+      "year": 2023,
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "passages": [
+        {
+          "id": "W4391093129-p1",
+          "number": 1,
+          "start": 0,
+          "end": 235,
+          "text": "Knowledge graphs (KGs), with their flexible encoding of heterogeneous data, have been increasingly used in a variety of applications. At the same time, domain data are routinely stored in formats such as spreadsheets, text, or figures."
+        },
+        {
+          "id": "W4391093129-p2",
+          "number": 2,
+          "start": 236,
+          "end": 953,
+          "text": "Storing such data in KGs can open the door to more complex types of analytics, which might not be supported by the data sources taken in isolation. Giving domain experts the option to use a predefined automated workflow for integrating heterogeneous data from multiple sources into a single unified KG could significantly alleviate their data-integration time and resource burden, while potentially resulting in higher-quality KG data capable of enabling meaningful rule mining and machine learning.In this paper we introduce a domain-agnostic workflow called BUILD-KG for integrating heterogeneous scientific and experimental data from multiple sources into a single unified KG potentially enabling richer analytics."
+        },
+        {
+          "id": "W4391093129-p3",
+          "number": 3,
+          "start": 954,
+          "end": 1165,
+          "text": "BUILD-KG is broadly applicable, accepting input data in popular structured and unstructured formats. BUILD-KG is also designed to be carried out with end users as humans-in-the-loop, which makes it domain aware."
+        },
+        {
+          "id": "W4391093129-p4",
+          "number": 4,
+          "start": 1166,
+          "end": 1393,
+          "text": "We present the workflow, report on our experiences with applying it to scientific and experimental data in the materials science domain, and provide suggestions for involving domain scientists in BUILD-KG as humans-in-the-loop."
+        }
+      ]
+    },
+    {
+      "id": "W4415884556",
+      "work_id": "work:https://openalex.org/W4415884556",
+      "openalex_id": "https://openalex.org/W4415884556",
+      "source_url": "https://doi.org/10.1109/icbda65366.2025.11211488",
+      "title": "Data Integration and Knowledge Graph Visualization for the Dispersion of Financial Data: A Case Study in Taiwan",
+      "year": 2025,
+      "venue": "IEEE International Conference on Big Data Analytics (ICBDA)",
+      "passages": [
+        {
+          "id": "W4415884556-p1",
+          "number": 1,
+          "start": 0,
+          "end": 196,
+          "text": "Financial data is crucial for many stakeholders as it provides insights into business operations. The eXtensible Business Reporting Language (XBRL) has become a global standard for data reporting."
+        },
+        {
+          "id": "W4415884556-p2",
+          "number": 2,
+          "start": 197,
+          "end": 532,
+          "text": "Despite these standards, issues such as data dispersion remain prevalent; stakeholders often spend considerable time integrating information from various tables and financial reports. To address these challenges, we propose two main research directions: a financial data integration module and a knowledge graph visualization platform."
+        },
+        {
+          "id": "W4415884556-p3",
+          "number": 3,
+          "start": 533,
+          "end": 878,
+          "text": "The former automates the processes of data collection, cleaning, and consolidation, while the latter enables stakeholders to more easily view and interpret financial information through knowledge graphs. This study focuses on financial data in Taiwan, illustrating how to integrate dispersed data and enhance visualization with knowledge graphs."
+        },
+        {
+          "id": "W4415884556-p4",
+          "number": 4,
+          "start": 879,
+          "end": 1122,
+          "text": "Our approach provides a convenient and practical platform that is expected to save significant time and resources, thus maximizing efficiency and value. The platform is accessible at: http://financialdashboard.japaneast.cloudapp.azure.com/en/."
+        }
+      ]
+    },
+    {
+      "id": "W3198879735",
+      "work_id": "work:https://openalex.org/W3198879735",
+      "openalex_id": "https://openalex.org/W3198879735",
+      "source_url": "https://doi.org/10.1093/bioinformatics/btab651",
+      "title": "MVGCN: data integration through multi-view graph convolutional network for predicting links in biomedical bipartite networks",
+      "year": 2021,
+      "venue": "Bioinformatics",
+      "passages": [
+        {
+          "id": "W3198879735-p1",
+          "number": 1,
+          "start": 0,
+          "end": 300,
+          "text": "MOTIVATION: There are various interaction/association bipartite networks in biomolecular systems. Identifying unobserved links in biomedical bipartite networks helps to understand the underlying molecular mechanisms of human complex diseases and thus benefits the diagnosis and treatment of diseases."
+        },
+        {
+          "id": "W3198879735-p2",
+          "number": 2,
+          "start": 301,
+          "end": 735,
+          "text": "Although a great number of computational methods have been proposed to predict links in biomedical bipartite networks, most of them heavily depend on features and structures involving the bioentities in one specific bipartite network, which limits the generalization capacity of applying the models to other bipartite networks. Meanwhile, bioentities usually have multiple features, and how to leverage them has also been challenging."
+        },
+        {
+          "id": "W3198879735-p3",
+          "number": 3,
+          "start": 736,
+          "end": 1151,
+          "text": "RESULTS: In this study, we propose a novel multi-view graph convolution network (MVGCN) framework for link prediction in biomedical bipartite networks. We first construct a multi-view heterogeneous network (MVHN) by combining the similarity networks with the biomedical bipartite network, and then perform a self-supervised learning strategy on the bipartite network to obtain node attributes as initial embeddings."
+        },
+        {
+          "id": "W3198879735-p4",
+          "number": 4,
+          "start": 1152,
+          "end": 1571,
+          "text": "Further, a neighborhood information aggregation (NIA) layer is designed for iteratively updating the embeddings of nodes by aggregating information from inter- and intra-domain neighbors in every view of the MVHN. Next, we combine embeddings of multiple NIA layers in each view, and integrate multiple views to obtain the final node embeddings, which are then fed into a discriminator to predict the existence of links."
+        },
+        {
+          "id": "W3198879735-p5",
+          "number": 5,
+          "start": 1572,
+          "end": 1864,
+          "text": "Extensive experiments show MVGCN performs better than or on par with baseline methods and has the generalization capacity on six benchmark datasets involving three typical tasks. AVAILABILITY AND IMPLEMENTATION: Source code and data can be downloaded from https://github.com/fuhaitao95/MVGCN."
+        },
+        {
+          "id": "W3198879735-p6",
+          "number": 6,
+          "start": 1865,
+          "end": 1950,
+          "text": "SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online."
+        }
+      ]
+    },
+    {
+      "id": "W4409460165",
+      "work_id": "work:https://openalex.org/W4409460165",
+      "openalex_id": "https://openalex.org/W4409460165",
+      "source_url": "https://doi.org/10.54660/.ijmrge.2023.4.1.1102-1119",
+      "title": "Developing a Knowledge Graph for Integrating Health Data from Multiple Sources",
+      "year": 2023,
+      "venue": "International Journal of Multidisciplinary Research and Growth Evaluation",
+      "passages": [
+        {
+          "id": "W4409460165-p1",
+          "number": 1,
+          "start": 0,
+          "end": 474,
+          "text": "The increasing volume, variety, and velocity of health-related data generated from diverse sources—such as electronic health records (EHRs), wearable devices, public health databases, and clinical trials—has created an urgent need for effective integration and interpretation frameworks. Traditional data integration approaches often struggle to reconcile heterogeneous structures, semantics, and formats, resulting in fragmented insights and suboptimal healthcare outcomes."
+        },
+        {
+          "id": "W4409460165-p2",
+          "number": 2,
+          "start": 475,
+          "end": 840,
+          "text": "To address this challenge, this study presents the development of a comprehensive Knowledge Graph (KG) designed to unify and semantically enrich health data from multiple sources. The proposed Knowledge Graph leverages ontologies and semantic web technologies to create a scalable and interoperable framework for integrating structured and unstructured health data."
+        },
+        {
+          "id": "W4409460165-p3",
+          "number": 3,
+          "start": 841,
+          "end": 1297,
+          "text": "Through entity extraction, relationship mapping, and schema alignment, the KG captures complex interconnections among patient data, medical concepts, treatments, diagnoses, and outcomes. We utilize natural language processing (NLP) techniques to transform unstructured text from clinical notes and research articles into structured knowledge, while standardized vocabularies such as SNOMED CT, ICD-10, and LOINC are employed to ensure semantic consistency."
+        },
+        {
+          "id": "W4409460165-p4",
+          "number": 4,
+          "start": 1298,
+          "end": 1712,
+          "text": "The architecture of the Knowledge Graph incorporates a hybrid model that combines rule-based reasoning with machine learning algorithms for knowledge inference and data validation. Real-world case studies demonstrate how the system enables advanced querying, patient stratification, and disease progression modeling, offering clinicians and researchers a unified view of patient histories and public health trends."
+        },
+        {
+          "id": "W4409460165-p5",
+          "number": 5,
+          "start": 1713,
+          "end": 2052,
+          "text": "Furthermore, the integration of temporal and geospatial dimensions enhances the capacity to monitor epidemics, identify risk factors, and support precision medicine. This research highlights the importance of semantic interoperability, data provenance, and real-time updating mechanisms in the design of robust health data infrastructures."
+        },
+        {
+          "id": "W4409460165-p6",
+          "number": 6,
+          "start": 2053,
+          "end": 2439,
+          "text": "By fostering a holistic understanding of multi-source health data, the Knowledge Graph not only streamlines clinical decision-making but also opens new avenues for population health management, biomedical discovery, and policy formulation. Future work will explore the integration of privacy-preserving technologies and federated learning to ensure data security and ethical compliance."
+        }
+      ]
+    },
+    {
+      "id": "W3009561616",
+      "work_id": "work:https://openalex.org/W3009561616",
+      "openalex_id": "https://openalex.org/W3009561616",
+      "source_url": "https://doi.org/10.1109/bdkcse48644.2019.9010668",
+      "title": "Query Performance Evaluation of Sensor Data Integration Methods for Knowledge Graphs",
+      "year": 2019,
+      "venue": "International Conference on Big Data, Knowledge and Control Systems Engineering (BdKCSE)",
+      "passages": [
+        {
+          "id": "W3009561616-p1",
+          "number": 1,
+          "start": 0,
+          "end": 370,
+          "text": "In this paper, a Smart Data Service, based on Semantic Web technology is introduced, which supports the control engineer during the data-driven model development process by enabling enhanced data analysis. As a perquisite for such a service, sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph."
+        },
+        {
+          "id": "W3009561616-p2",
+          "number": 2,
+          "start": 371,
+          "end": 650,
+          "text": "Therefore, three different integration approaches, found in the literature, were evaluated and compared regarding their query execution performance. The characteristics and limitations of these three methods are discussed to specify the conditions for their specific utilization."
+        }
+      ]
+    },
+    {
+      "id": "W7133361481",
+      "work_id": "work:https://openalex.org/W7133361481",
+      "openalex_id": "https://openalex.org/W7133361481",
+      "source_url": "https://doi.org/10.65521/ijaece.v14i1.881",
+      "title": "Semantic Data Lakes: Integrating Big Data and Knowledge Graphs for Enterprise Decision Support",
+      "year": 2025,
+      "venue": "International Journal on Advanced Electrical and Computer Engineering",
+      "passages": [
+        {
+          "id": "W7133361481-p1",
+          "number": 1,
+          "start": 0,
+          "end": 375,
+          "text": "The exponential growth of heterogeneous enterprise data has exposed the limitations of traditional Big Data architectures, which prioritize storage scalability over semantic understanding. This paper presents a Semantic Data Lake (SDL) framework that integrates Big Data technologies with knowledge graphs and ontology-driven reasoning to enhance enterprise decision support."
+        },
+        {
+          "id": "W7133361481-p2",
+          "number": 2,
+          "start": 376,
+          "end": 746,
+          "text": "The SDL architecture introduces a multi-layered system encompassing data ingestion, semantic annotation, ontology alignment, and graph-based reasoning for contextual query processing. Implemented using Hadoop, Spark, and GraphDB, the framework demonstrates superior performance in query efficiency, scalability, and semantic accuracy compared to conventional data lakes."
+        },
+        {
+          "id": "W7133361481-p3",
+          "number": 3,
+          "start": 747,
+          "end": 1090,
+          "text": "Experimental evaluations show up to a 40% reduction in query latency and a 19% improvement in semantic precision, achieved through ontology mapping and reasoning-based query optimization. The results validate that semantic enrichment transforms data lakes into intelligent ecosystems capable of delivering explainable, context-aware analytics."
+        },
+        {
+          "id": "W7133361481-p4",
+          "number": 4,
+          "start": 1091,
+          "end": 1278,
+          "text": "The paper concludes by outlining future research directions, including AI-driven ontology learning, federated semantic integration, and hybrid reasoning for real-time knowledge discovery."
+        }
+      ]
+    },
+    {
+      "id": "W4406795992",
+      "work_id": "work:https://openalex.org/W4406795992",
+      "openalex_id": "https://openalex.org/W4406795992",
+      "source_url": "https://doi.org/10.18535/raj.v5i6.294",
+      "title": "Integrating Big Data with Graph Theory to Model Complex Transportation Systems",
+      "year": 2022,
+      "venue": "Research and Analysis Journal",
+      "passages": [
+        {
+          "id": "W4406795992-p1",
+          "number": 1,
+          "start": 0,
+          "end": 333,
+          "text": "The rapid growth of urbanization and globalization has amplified the complexity of modern transportation systems, necessitating innovative approaches to model and optimize these networks. This study explores the integration of Big Data and graph theory as a robust framework for analyzing and managing complex transportation systems."
+        },
+        {
+          "id": "W4406795992-p2",
+          "number": 2,
+          "start": 334,
+          "end": 685,
+          "text": "By leveraging vast datasets sourced from IoT devices, GPS trackers, and social media, the research harnesses the power of graph-based models to represent transportation networks with high fidelity. Key methodologies include the application of dynamic graph algorithms to capture real-time traffic patterns, congestion hotspots, and route optimization."
+        },
+        {
+          "id": "W4406795992-p3",
+          "number": 3,
+          "start": 686,
+          "end": 915,
+          "text": "Additionally, machine learning techniques are integrated to enhance predictive capabilities and scalability. The study highlights practical applications in urban transit planning, logistics management, and smart city development."
+        },
+        {
+          "id": "W4406795992-p4",
+          "number": 4,
+          "start": 916,
+          "end": 1290,
+          "text": "Challenges such as data heterogeneity, computational scalability, and privacy concerns are also addressed, with proposed solutions for future advancements. The findings underscore the transformative potential of combining Big Data with graph theory, paving the way for more efficient, adaptive, and sustainable transportation systems in an increasingly interconnected world."
+        }
+      ]
+    },
+    {
+      "id": "W2806772946",
+      "work_id": "work:https://openalex.org/W2806772946",
+      "openalex_id": "https://openalex.org/W2806772946",
+      "source_url": "https://doi.org/10.1109/isbi.2018.8363530",
+      "title": "Integration of network topological features and graph Fourier transform for fMRI data analysis",
+      "year": 2018,
+      "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+      "passages": [
+        {
+          "id": "W2806772946-p1",
+          "number": 1,
+          "start": 0,
+          "end": 363,
+          "text": "Motivated by the recent progress in both graph signal processing and brain imaging, we integrate both techniques for complex brain network analysis. In particular, we address the challenge of evaluating the difference of functional connectivity networks between different age groups from resting state functional magnetic resonance imaging (RS-fMRI) observations."
+        },
+        {
+          "id": "W2806772946-p2",
+          "number": 2,
+          "start": 364,
+          "end": 739,
+          "text": "We proposed an approach to combine commonly used topological features from complex network analysis with the Graph Fourier Transform (GFT). Since GFT contributes to find the significant subspace of the original signal while topological features reveal the morphological structure of the brain network, they provide complementary information for characterizing brain networks."
+        },
+        {
+          "id": "W2806772946-p3",
+          "number": 3,
+          "start": 740,
+          "end": 1044,
+          "text": "The method was validated on resting-state fMRI imaging data from Philadelphia Neurodevelopmental Cohort (PNC) dataset, comprised of normally developing adolescents from 8 to 22. The result shows that the model works well in distinguishing different age groups with an accuracy of 86.64% for 389 subjects."
+        }
+      ]
+    },
+    {
+      "id": "W3033908039",
+      "work_id": "work:https://openalex.org/W3033908039",
+      "openalex_id": "https://openalex.org/W3033908039",
+      "source_url": "https://doi.org/10.1109/cbms49503.2020.00049",
+      "title": "iASiS Open Data Graph: Automated Semantic Integration of Disease-Specific Knowledge",
+      "year": 2020,
+      "venue": "Proceedings - IEEE Symposium on Computer-Based Medical Systems",
+      "passages": [
+        {
+          "id": "W3033908039-p1",
+          "number": 1,
+          "start": 0,
+          "end": 338,
+          "text": "In biomedical research, unified access to up-to-date domain-specific knowledge is crucial, as such knowledge is continuously accumulated in scientific literature and structured resources. Identifying and extracting specific information is a challenging task and computational analysis of knowledge bases can be valuable in this direction."
+        },
+        {
+          "id": "W3033908039-p2",
+          "number": 2,
+          "start": 339,
+          "end": 699,
+          "text": "However, for disease-specific analyses researchers often need to compile their own datasets, integrating knowledge from different resources, or reuse existing datasets, that can be out-of-date. In this study, we propose a framework to automatically retrieve and integrate disease-specific knowledge into an up-to-date semantic graph, the iASiS Open Data Graph."
+        },
+        {
+          "id": "W3033908039-p3",
+          "number": 3,
+          "start": 700,
+          "end": 1027,
+          "text": "This disease-specific semantic graph provides access to knowledge relevant to specific concepts and their individual aspects, in the form of concept relations and attributes. The proposed approach is implemented as an open-source framework and applied to three diseases (Lung Cancer, Dementia, and Duchenne Muscular Dystrophy)."
+        },
+        {
+          "id": "W3033908039-p4",
+          "number": 4,
+          "start": 1028,
+          "end": 1204,
+          "text": "Exemplary queries are presented, investigating the potential of this automatically generated semantic graph as a basis for retrieval and analysis of disease-specific knowledge."
+        }
+      ]
+    },
+    {
+      "id": "W4283171049",
+      "work_id": "work:https://openalex.org/W4283171049",
+      "openalex_id": "https://openalex.org/W4283171049",
+      "source_url": "https://doi.org/10.3390/su14127439",
+      "title": "Graph-Community-Enabled Personalized Course-Job Recommendations with Cross-Domain Data Integration",
+      "year": 2022,
+      "venue": "Sustainability",
+      "passages": [
+        {
+          "id": "W4283171049-p1",
+          "number": 1,
+          "start": 0,
+          "end": 318,
+          "text": "With millions of students/employees browsing course information and job postings every day, the need for accurate, effective, meaningful, and transparent course and job recommender systems is more evident than ever. The current recommendation research has attracted wide attention in the academic and industrial areas."
+        },
+        {
+          "id": "W4283171049-p2",
+          "number": 2,
+          "start": 319,
+          "end": 683,
+          "text": "However, existing studies primarily focus on content analysis and user feature extraction of courses or jobs and fail to investigate the problem of cross-domain data integration between career and education. At the same time, it also fails to fully utilize the relations between courses, skills, and jobs, which helps to improve the accuracy of the recommendation."
+        },
+        {
+          "id": "W4283171049-p3",
+          "number": 3,
+          "start": 684,
+          "end": 1022,
+          "text": "Therefore, this study aims to propose a novel cross-domain recommendation model that can help students/employees search for suitable courses and jobs. Employing a heterogeneous graph and community detection algorithm, this study presents the Graph-Community-Enabled (GCE) model that merges course profiles and recruiting information data."
+        },
+        {
+          "id": "W4283171049-p4",
+          "number": 4,
+          "start": 1023,
+          "end": 1350,
+          "text": "Specifically, to address the skill difference between occupation and curriculum, the skill community calculated by the community detection algorithm is used to connect curriculum and job information. Then, the innovative heterogeneous graph approach and the random walk algorithm enable cross-domain information recommendation."
+        },
+        {
+          "id": "W4283171049-p5",
+          "number": 5,
+          "start": 1351,
+          "end": 1568,
+          "text": "The proposed model is evaluated on real job datasets from recruitment websites and the course datasets from MOOCs and higher education. Experiments show that the model is obviously superior to the classical baselines."
+        },
+        {
+          "id": "W4283171049-p6",
+          "number": 6,
+          "start": 1569,
+          "end": 1654,
+          "text": "The approach described can be replicated in a variety of education/career situations."
+        }
+      ]
+    },
+    {
+      "id": "W3210649451",
+      "work_id": "work:https://openalex.org/W3210649451",
+      "openalex_id": "https://openalex.org/W3210649451",
+      "source_url": "https://doi.org/10.5281/zenodo.3822218",
+      "title": "Middle-Out FAIR Data Integration with Knowledge Graphs",
+      "year": 2020,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "passages": [
+        {
+          "id": "W3210649451-p1",
+          "number": 1,
+          "start": 0,
+          "end": 456,
+          "text": "An extremely powerful and efficient use for Knowledge Graphs is to unite well-understood domains of knowledge alongside novel and specific business/scientific questions. Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up."
+        },
+        {
+          "id": "W3210649451-p2",
+          "number": 2,
+          "start": 457,
+          "end": 711,
+          "text": "If building blocks follow FAIR (Findable, Accessible, Interoperable, Reusable) data principles, reusing these processes becomes more and more efficient over time as the middle layer grows. Examples in the translational medicine space will be highlighted."
+        }
+      ]
+    },
+    {
+      "id": "W7151298938",
+      "work_id": "work:https://openalex.org/W7151298938",
+      "openalex_id": "https://openalex.org/W7151298938",
+      "source_url": "https://doi.org/10.70675/9985dee9z55c4z4558z899az7d3b7d8b1cd7",
+      "title": "Multilayer Graph Embeddings for Omics Data Integration in Bioinformatics",
+      "year": 2023,
+      "venue": null,
+      "passages": [
+        {
+          "id": "W7151298938-p1",
+          "number": 1,
+          "start": 0,
+          "end": 302,
+          "text": "Plongement de graphes multicouches pour l'intégration de données omiques en bioinformatique Les systèmes biologiques sont composés de biomolécules en interaction à différents niveaux moléculaires. D’un côté, les avancées technologiques ont facilité l’obtention des données omiques à ces divers niveaux."
+        },
+        {
+          "id": "W7151298938-p2",
+          "number": 2,
+          "start": 303,
+          "end": 662,
+          "text": "De l’autre, de nombreuses questions se posent, pour donner du sens et élucider les interactions importantes dans le flux d’informations complexes porté par cette énorme variété et quantité des données multi-omiques. Les réponses les plus satisfaisantes seront celles qui permettront de dévoiler les mécanismes sous-jacents à la condition biologique d’intérêt."
+        },
+        {
+          "id": "W7151298938-p3",
+          "number": 3,
+          "start": 663,
+          "end": 1047,
+          "text": "On s’attend souvent à ce que l’intégration de différents types de données omiques permette de mettre en lumière les changements causaux potentiels qui conduisent à un phénotype spécifique ou à des traitements ciblés. Avec les avancées récentes de la science des réseaux, nous avons choisi de traiter ce problème d’intégration en représentant les données omiques à travers les graphes."
+        },
+        {
+          "id": "W7151298938-p4",
+          "number": 4,
+          "start": 1048,
+          "end": 1520,
+          "text": "Dans cette thèse, nous avons développé trois modèles à savoir BraneExp, BraneNet et BraneMF pour l’apprentissage d’intégrations de noeuds à partir de réseaux biologiques multicouches générés à partir de données omiques. Notre objectif est de résoudre divers problèmes complexes liés à l’intégration de données multiomiques, en développant des méthodes expressives et évolutives capables de tirer parti de la riche sémantique structurelle latente des réseaux du monde réel."
+        }
+      ]
+    },
+    {
+      "id": "W3097823912",
+      "work_id": "work:https://openalex.org/W3097823912",
+      "openalex_id": "https://openalex.org/W3097823912",
+      "source_url": "https://doi.org/10.1007/978-3-030-59833-4_8",
+      "title": "Integrating Historical Person Registers as Linked Open Data in the WarSampo Knowledge Graph",
+      "year": 2020,
+      "venue": "Lecture notes in computer science",
+      "passages": [
+        {
+          "id": "W3097823912-p1",
+          "number": 1,
+          "start": 0,
+          "end": 366,
+          "text": "Abstract Semantic data integration from heterogeneous, distributed data silos enables Digital Humanities research and application development employing a larger, mutually enriched and interlinked knowledge graph. However, data integration is challenging, involving aligning the data models and reconciling the concepts and named entities, such as persons and places."
+        },
+        {
+          "id": "W3097823912-p2",
+          "number": 2,
+          "start": 367,
+          "end": 593,
+          "text": "This paper presents a record linkage process to reconcile person references in different military historical person registers with structured metadata. The information about persons is aggregated into a single knowledge graph."
+        },
+        {
+          "id": "W3097823912-p3",
+          "number": 3,
+          "start": 594,
+          "end": 858,
+          "text": "The process was applied to reconcile three person registers of the popular semantic portal “WarSampo – Finnish World War 2 on the Semantic Web”. The registers contain detailed information about some 100 000 people and are individually maintained by domain experts."
+        },
+        {
+          "id": "W3097823912-p4",
+          "number": 4,
+          "start": 859,
+          "end": 1093,
+          "text": "Thus, the integration process needs to be automatic and adaptable to changes in the registers. An evaluation of the record linkage results is promising and provides some insight into military person register reconciliation in general."
+        }
+      ]
+    },
+    {
+      "id": "W4405515957",
+      "work_id": "work:https://openalex.org/W4405515957",
+      "openalex_id": "https://openalex.org/W4405515957",
+      "source_url": "https://doi.org/10.1038/s41597-024-04070-w",
+      "title": "Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data",
+      "year": 2024,
+      "venue": "Scientific Data",
+      "passages": [
+        {
+          "id": "W4405515957-p1",
+          "number": 1,
+          "start": 0,
+          "end": 375,
+          "text": "Over the past decade, there has been substantial growth in both the quantity and complexity of available biomedical data. In order to more efficiently harness this extensive data and alleviate challenges associated with integration of multi-omics data, we developed Petagraph, a biomedical knowledge graph that encompasses over 32 million nodes and 118 million relationships."
+        },
+        {
+          "id": "W4405515957-p2",
+          "number": 2,
+          "start": 376,
+          "end": 753,
+          "text": "Petagraph leverages more than 180 ontologies and standards in the Unified Biomedical Knowledge Graph (UBKG) to embed millions of quantitative genomics data points. Petagraph provides a cohesive data environment that enables users to efficiently analyze, annotate, and discern relationships within and across complex multi-omics datasets supported by UBKG's annotation scaffold."
+        },
+        {
+          "id": "W4405515957-p3",
+          "number": 3,
+          "start": 754,
+          "end": 873,
+          "text": "We demonstrate how queries on Petagraph can generate meaningful results across various research contexts and use cases."
+        }
+      ]
+    },
+    {
+      "id": "W2898735301",
+      "work_id": "work:https://openalex.org/W2898735301",
+      "openalex_id": "https://openalex.org/W2898735301",
+      "source_url": "https://doi.org/10.48550/arxiv.1811.01660",
+      "title": "Data Integration for Supporting Biomedical Knowledge Graph Creation at Large-Scale",
+      "year": 2018,
+      "venue": "arXiv (Cornell University)",
+      "passages": [
+        {
+          "id": "W2898735301-p1",
+          "number": 1,
+          "start": 0,
+          "end": 251,
+          "text": "In recent years, following FAIR and open data principles, the number of available big data including biomedical data has been increased exponentially. In order to extract knowledge, these data should be curated, integrated, and semantically described."
+        },
+        {
+          "id": "W2898735301-p2",
+          "number": 2,
+          "start": 252,
+          "end": 557,
+          "text": "Accordingly, several semantic integration techniques have been developed; albeit effective, they may suffer from scalability in terms of different properties of big data. Even scaled-up approaches may be highly costly because tasks of semantification, curation and integration are performed independently."
+        },
+        {
+          "id": "W2898735301-p3",
+          "number": 3,
+          "start": 558,
+          "end": 986,
+          "text": "In order to overcome these issues, we devise ConMap, a semantic integration approach which exploits knowledge encoded in ontology in order to describe mapping rules to perform these tasks at the same time. Experimental results performed on different data sets suggest that ConMap can significantly reduce the time required for knowledge graph creation by up to 70\\% of the time that is consumed following a traditional approach."
+        }
+      ]
+    },
+    {
+      "id": "W3048370693",
+      "work_id": "work:https://openalex.org/W3048370693",
+      "openalex_id": "https://openalex.org/W3048370693",
+      "source_url": "https://doi.org/10.1089/cmb.2020.0231",
+      "title": "A Multiomics Graph Database System for Biological Data Integration and Cancer Informatics",
+      "year": 2020,
+      "venue": "Journal of Computational Biology",
+      "passages": [
+        {
+          "id": "W3048370693-p1",
+          "number": 1,
+          "start": 0,
+          "end": 416,
+          "text": "The multiomics data are heterogeneous and come from different biological levels such as epigenetics, genomics, transcriptomics and proteomics. The development of high-throughput technologies has enabled researchers not only to study all the entities together but also to utilize information from different levels spanning DNA methylation, copy number variation (CNV), mutation, gene expression, and miRNA expression."
+        },
+        {
+          "id": "W3048370693-p2",
+          "number": 2,
+          "start": 417,
+          "end": 634,
+          "text": "With the recent advancement in image informatics, the field of radiomics is rapidly emerging. It can be expected that the information from microscopic images of the tissue will soon be part of many multiomics studies."
+        },
+        {
+          "id": "W3048370693-p3",
+          "number": 3,
+          "start": 635,
+          "end": 936,
+          "text": "Meanwhile, integration of different kinds of multiomics data to extract relevant biological information is currently a big challenge. This study is our ongoing effort to develop a model that properly integrates multiomics data and allows easy retrieval of information relevant to biological processes."
+        },
+        {
+          "id": "W3048370693-p4",
+          "number": 4,
+          "start": 937,
+          "end": 1249,
+          "text": "In this article, we have enriched our previous graph database model to store gene expression, miRNA expression, DNA methylation, mutation, CNV, clinical data, including information of the image of tissue slides. To show that the model is working, we used data from the Cancer Genome Atlas for three cancer types."
+        }
+      ]
+    },
+    {
+      "id": "W4410986418",
+      "work_id": "work:https://openalex.org/W4410986418",
+      "openalex_id": "https://openalex.org/W4410986418",
+      "source_url": "https://doi.org/10.1109/icocseti63724.2025.11020334",
+      "title": "Integrating Graph Databases into the Data Layer of Three-Tier Architecture Applications",
+      "year": 2025,
+      "venue": "International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI)",
+      "passages": [
+        {
+          "id": "W4410986418-p1",
+          "number": 1,
+          "start": 0,
+          "end": 413,
+          "text": "Current research on database integration in enterprise systems primarily focuses on single database implementations, with limited exploration of graph database integration into existing architectures. While traditional Relational Database Management Systems (RDBMS) excel in structured data management, they often struggle with complex relationship traversals in modern Enterprise Resource Planning (ERP) systems."
+        },
+        {
+          "id": "W4410986418-p2",
+          "number": 2,
+          "start": 414,
+          "end": 874,
+          "text": "This research presents a systematic approach for enhanced database implementation in three-tier architecture applications, specifically addressing the challenges of managing interconnected data structures in ERP systems. The study implements parallel database configurations using MySQL for RDBMS and Neo4j for graph database, evaluating their performance through comprehensive metrics including query execution time, resource utilization, and API performance."
+        },
+        {
+          "id": "W4410986418-p3",
+          "number": 3,
+          "start": 875,
+          "end": 1542,
+          "text": "Through extensive testing with datasets ranging from one thousand to ten million records, the experimental results demonstrate that RDBMS excels in complex analytical queries with linear scaling up to one million records, while Neo4j shows superior performance in hierarchical data traversal, maintaining consistent performance (1.7350 seconds) even at ten million records. The proposed dual database approach achieves improved system reliability, with Neo4j maintaining 100 percent success rates across all batch sizes compared to RDBMS 90 percent for larger batches, while demonstrating better resource efficiency (1.70 to 2.89 percent versus 2.70 to 3.39 percent)."
+        },
+        {
+          "id": "W4410986418-p4",
+          "number": 4,
+          "start": 1543,
+          "end": 1830,
+          "text": "This research contributes to the field by introducing a Schema Complexity Index for quantifying database complexity, providing empirical evidence for optimal database selection in specific use cases, and establishing a framework for dual database integration in three-tier architectures."
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "openalex_id": "https://openalex.org/W4230091816",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W2919969267",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4394750739",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W3180107114",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4399714854",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W3096901898",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4404967254",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W3156270925",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4285343859",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W2902129992",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W3037969661",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4285258976",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W2903328488",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W2971879724",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4388880977",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4392887604",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4300902089",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4416276233",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4293657808",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4409254011",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W2986202613",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4387717946",
+      "reason": "empty abstract"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4411341057",
+      "reason": "empty abstract"
+    }
+  ],
+  "holdout": [
+    "W2898162043-p1",
+    "W2806772946-p2",
+    "W2996825971-p3",
+    "W3009561616-p1",
+    "W3044124638-p2",
+    "W3210649451-p1",
+    "W3170986249-p2",
+    "W7161483153-p3",
+    "W4288421632-p4",
+    "W7171384761-p3",
+    "W4389297535-p2",
+    "W4380088341-p2",
+    "W4392903133-p1",
+    "W4405385397-p1",
+    "W4413348275-p1",
+    "W4415884556-p3"
+  ]
+}
