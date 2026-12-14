@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\", \"passages\": [{\"p\": 1, \"text\": \"This paper proposes new techniques in a visualization-enabled graph data quality assessment and alignment system leveraging feedback-driven provenance with goal of improving scalability, reducing execution time, and increasing relevance. The proposed system consists of following two components.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"graph data quality assessment and alignment system\"}, {\"type\": \"DataProblem\", \"surface\": \"improving scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"reducing execution time\"}, {\"type\": \"DataProblem\", \"surface\": \"increasing relevance\"}]}, {\"p\": 2, \"text\": \"First, graph data quality assessment with spatial-oriented visualization and feedback-driven provenance; in this section, we propose a new paradigm of feedback-driven provenance in order to streamline the collection of run-time provenance information based on user feedback with the goal of reducing execution time and improving relevance. We apply this idea in the context of graph data quality assessment and alignment, in which we propose a system that leverages user feedback on various components on the schema of a graph database during selection of samples of graphs to maintain provenance of representative nodes of samples.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"graph data quality assessment and alignment\"}, {\"type\": \"DataProblem\", \"surface\": \"streamline the collection of run-time provenance information\"}, {\"type\": \"DataProblem\", \"surface\": \"reducing execution time\"}, {\"type\": \"DataProblem\", \"surface\": \"improving relevance\"}, {\"type\": \"DataProblem\", \"surface\": \"graph database\"}, {\"type\": \"DataProblem\", \"surface\": \"selection of samples of graphs\"}, {\"type\": \"DataProblem\", \"surface\": \"maintain provenance of representative nodes of samples\"}]}, {\"p\": 3, \"text\": \"We utilize this provenance of representative nodes of samples to improve the effectiveness of future graph samples during quality assessment task. For the visualization component, we propose a solution based on the spatial-oriented approach with the goal of improving scalability, along with statistics and a visualization system based on the notion of heatmaps that involves utilizing quality information of dataset in order to assign to the spatial locations of various graph vertices on the screen varying degree of color intensity pixels.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"improve the effectiveness of future graph samples\"}, {\"type\": \"DataProblem\", \"surface\": \"improving scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"statistics and a visualization system\"}, {\"type\": \"DataProblem\", \"surface\": \"heatmaps\"}, {\"type\": \"DataProblem\", \"surface\": \"quality information of dataset\"}, {\"type\": \"DataProblem\", \"surface\": \"assign to the spatial locations of various graph vertices on the screen\"}, {\"type\": \"DataProblem\", \"surface\": \"varying degree of color intensity pixels\"}]}, {\"p\": 4, \"text\": \"Second, graph data alignment leveraging spatial-oriented visualization and feedback-driven provenance: in this section, we propose a solution based feedback-driven provenance paradigm discussed earlier in context of graph databases by utilizing graph query logs as a feedback to select relevant data of neighborhoods of nodes that were matched during the process of graph alignment at run-time so as to improve its relevance and reduce execution time as well as a spatial-oriented solution to utilize the graph similarity measures in order to allocate spatial pixel positions to graph vertices as a part of a visual analytics tool with a focus on scalability allowing users to compare graphs visually.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"graph data alignment\"}, {\"type\": \"DataProblem\", \"surface\": \"feedback-driven provenance paradigm\"}, {\"type\": \"DataProblem\", \"surface\": \"graph query logs\"}, {\"type\": \"DataProblem\", \"surface\": \"select relevant data of neighborhoods of nodes\"}, {\"type\": \"DataProblem\", \"surface\": \"matched during the process of graph alignment\"}, {\"type\": \"DataProblem\", \"surface\": \"reduce execution time\"}, {\"type\": \"DataProblem\", \"surface\": \"spatial-oriented solution\"}, {\"type\": \"DataProblem\", \"surface\": \"graph similarity measures\"}, {\"type\": \"DataProblem\", \"surface\": \"allocate spatial pixel positions to graph vertices\"}, {\"type\": \"DataProblem\", \"surface\": \"visual analytics tool\"}, {\"type\": \"DataProblem\", \"surface\": \"scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"compare graphs visually\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:20:44.6035912Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"improving scalability\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"reducing execution time\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"increasing relevance\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"reducing execution time\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"improving relevance\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"Interactive Graph Data Integration System With Spatial-Oriented Visualization and Feedback-Driven Provenance\",\n      \"t\": \"improving scalability\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8708567100,
+    "load_duration": 2320957500,
+    "prompt_eval_count": 1384,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 252815000,
+    "eval_count": 323,
+    "eval_duration": 4135765999
+  },
+  "received_at_utc": "2026-12-01T10:20:44.604095+00:00"
+}

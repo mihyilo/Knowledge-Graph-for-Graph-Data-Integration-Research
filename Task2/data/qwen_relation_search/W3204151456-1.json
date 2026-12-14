@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Evaluation of Data Integration Plans based on Graph Data\", \"passages\": [{\"p\": 1, \"text\": \"In data management, new data storage models and technologies are gradually adopted, including graph-based data models that have been enabled by technologies such as RDF, GraphQL and LPG. These are particularly fit when dealing with the coexistence of multitude and heterogeneous data sources that require an integration architecture in a data-centric organization due to intrinsic data connectedness.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"RDF\"}, {\"type\": \"Technology\", \"surface\": \"GraphQL\"}, {\"type\": \"Technology\", \"surface\": \"LPG\"}, {\"type\": \"DataProblem\", \"surface\": \"coexistence of multitude and heterogeneous data sources\"}, {\"type\": \"DataProblem\", \"surface\": \"integration architecture in a data-centric organization\"}, {\"type\": \"DataProblem\", \"surface\": \"intrinsic data connectedness\"}, {\"type\": \"Method\", \"surface\": \"RDF\"}, {\"type\": \"Technology\", \"surface\": \"graph-based data models\"}, {\"type\": \"Method\", \"surface\": \"GraphQL\"}, {\"type\": \"Method\", \"surface\": \"LPG\"}]}, {\"p\": 2, \"text\": \"Two prominent approaches are distinguished in our study: (1) embracing a unifying graph format, where, following a series of transformations, all data sources are lifted to a common format in a consolidated graph repository, (2) creating a mediator tier where legacy data sources hold their data but are accessed through a virtual graph integration layer. Each approach comes with a specific way to query data and a plethora of query languages were created for this purpose.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"unifying graph format\"}, {\"type\": \"Method\", \"surface\": \"virtual graph integration layer\"}]}, {\"p\": 3, \"text\": \"In the context of a data integration project we investigated two approaches to data retrieval and data modeling that have gained momentum during recent years: RDF graphs holding data lifted from non-graph data sources and GraphQL acting as a proxy for retrieving virtually connected data from heterogeneous sources. The paper reports on comparative experiments with technological instantiations of the two approaches, which can inform further IT strategies in an institutional project advocating a migration from app-centricity towards data connectedness.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"RDF graphs\"}, {\"type\": \"Technology\", \"surface\": \"GraphQL\"}, {\"type\": \"DataProblem\", \"surface\": \"comparative experiments\"}, {\"type\": \"DataProblem\", \"surface\": \"migration from app-centricity towards data connectedness\"}, {\"type\": \"Method\", \"surface\": \"RDF graphs\"}, {\"type\": \"Technology\", \"surface\": \"non-graph data sources\"}, {\"type\": \"Method\", \"surface\": \"GraphQL\"}, {\"type\": \"Technology\", \"surface\": \"heterogeneous sources\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:20:56.4719575Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"graph-based data models\",\n      \"t\": \"coexistence of multitude and heterogeneous data sources\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"graph-based data models\",\n      \"t\": \"integration architecture in a data-centric organization\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"graph-based data models\",\n      \"t\": \"intrinsic data connectedness\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"unifying graph format\",\n      \"t\": \"data retrieval\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"unifying graph format\",\n      \"t\": \"data modeling\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"virtual graph integration layer\",\n      \"t\": \"data retrieval\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"virtual graph integration layer\",\n      \"t\": \"data modeling\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"RDF graphs\",\n      \"t\": \"data lifted from non-graph data sources\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"GraphQL\",\n      \"t\": \"virtually connected data from heterogeneous sources\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6851245900,
+    "load_duration": 5370600,
+    "prompt_eval_count": 1030,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 169524000,
+    "eval_count": 354,
+    "eval_duration": 4566118000
+  },
+  "received_at_utc": "2026-12-01T10:20:56.472463+00:00"
+}

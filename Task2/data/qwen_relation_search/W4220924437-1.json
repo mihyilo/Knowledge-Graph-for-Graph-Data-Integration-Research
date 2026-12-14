@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"An ABGE-aided manufacturing knowledge graph construction approach for heterogeneous IIoT data integration\", \"passages\": [{\"p\": 1, \"text\": \"The Industrial Internet of Things (IIoT) provides a foundation for the development of emerging digital servitization paradigm in smart manufacturing. The deep integration of massive heterogeneous IIOT data plays a critical role in realising manufacturing digital servitization.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"deep integration of massive heterogeneous IIOT data\"}, {\"type\": \"DataProblem\", \"surface\": \"realising manufacturing digital servitization\"}]}, {\"p\": 2, \"text\": \"However, there is a knowledge gap between different manufacturing fields, which brings a challenge for efficient integration and leverage of industrial big data. For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"Framework of Manufacturing Knowledge Graph (FMKG)\"}, {\"type\": \"DataProblem\", \"surface\": \"efficient integration and leverage of industrial big data\"}]}, {\"p\": 3, \"text\": \"Also, an attention-based graph embedding model (ABGE) is proposed to discover and complement the implicit missing relationships in the knowledge graph to obtain a complete industrial knowledge graph. The effectiveness of the ABGE model has been verified on several knowledge graph data sets.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"attention-based graph embedding model (ABGE)\"}, {\"type\": \"DataProblem\", \"surface\": \"discover and complement the implicit missing relationships in the knowledge graph\"}, {\"type\": \"DataProblem\", \"surface\": \"obtain a complete industrial knowledge graph\"}]}, {\"p\": 4, \"text\": \"And an aerospace enterprise production process was taken as an example to establish a product quality knowledge graph, which proved the feasibility of the proposed method.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"establish a product quality knowledge graph\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:21:58.1640025Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"deep integration of massive heterogeneous IIOT data\",\n      \"t\": \"realising manufacturing digital servitization\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"efficient integration and leverage of industrial big data\",\n      \"t\": \"Framework of Manufacturing Knowledge Graph (FMKG)\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"U\",\n      \"m\": \"Framework of Manufacturing Knowledge Graph (FMKG)\",\n      \"t\": \"extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"discover and complement the implicit missing relationships in the knowledge graph\",\n      \"t\": \"obtain a complete industrial knowledge graph\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"U\",\n      \"m\": \"attention-based graph embedding model (ABGE)\",\n      \"t\": \"discover and complement the implicit missing relationships in the knowledge graph\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"establish a product quality knowledge graph\",\n      \"t\": \"aerospace enterprise production process\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9525364800,
+    "load_duration": 7573700,
+    "prompt_eval_count": 862,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 127698000,
+    "eval_count": 292,
+    "eval_duration": 3702099000
+  },
+  "received_at_utc": "2026-12-01T10:21:58.164507+00:00"
+}

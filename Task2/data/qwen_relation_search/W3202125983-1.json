@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"The Typed Graph Model -- a Supermodel for Model Management and Data Integration\", \"passages\": [{\"p\": 1, \"text\": \"In recent years, the Graph Model has become increasingly popular, especially in the application domain of social networks. The model has been semantically augmented with properties and labels attached to the graph elements.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"Graph Model\"}, {\"type\": \"Technology\", \"surface\": \"social networks\"}, {\"type\": \"DataProblem\", \"surface\": \"semantically augmented with properties and labels\"}]}, {\"p\": 2, \"text\": \"It is difficult to ensure data quality for the properties and the data structure because the model does not need a schema. In this paper, we propose a schema bound Typed Graph Model with properties and labels.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"data quality\"}, {\"type\": \"DataProblem\", \"surface\": \"data structure\"}, {\"type\": \"Method\", \"surface\": \"schema bound Typed Graph Model\"}]}, {\"p\": 3, \"text\": \"These enhancements improve not only data quality but also the quality of graph analysis. The power of this model is provided by using hyper-nodes and hyper-edges, which allows to present data structures on different abstraction levels.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"graph analysis\"}, {\"type\": \"Method\", \"surface\": \"hyper-nodes\"}, {\"type\": \"Method\", \"surface\": \"hyper-edges\"}, {\"type\": \"DataProblem\", \"surface\": \"different abstraction levels\"}]}, {\"p\": 4, \"text\": \"We prove that the model is at least equivalent in expressive power to most popular data models. Therefore, it can be used as a supermodel for model management and data integration.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"supermodel\"}, {\"type\": \"DataProblem\", \"surface\": \"model management\"}, {\"type\": \"DataProblem\", \"surface\": \"data integration\"}]}, {\"p\": 5, \"text\": \"We illustrate by example the superiority of this model over the property graph data model of Hidders and other prevalent data models, namely the relational, object-oriented, XML model, and RDF Schema.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"property graph data model\"}, {\"type\": \"Method\", \"surface\": \"relational\"}, {\"type\": \"Method\", \"surface\": \"object-oriented\"}, {\"type\": \"Method\", \"surface\": \"XML model\"}, {\"type\": \"Method\", \"surface\": \"RDF Schema\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:23:08.1327872Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Graph Model\",\n      \"t\": \"semantically augmented with properties and labels\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"schema bound Typed Graph Model\",\n      \"t\": \"data quality\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"schema bound Typed Graph Model\",\n      \"t\": \"data structure\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"hyper-nodes\",\n      \"t\": \"graph analysis\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"hyper-edges\",\n      \"t\": \"graph analysis\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"hyper-nodes\",\n      \"t\": \"different abstraction levels\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"hyper-edges\",\n      \"t\": \"different abstraction levels\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"Typed Graph Model\",\n      \"t\": \"model management\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"Typed Graph Model\",\n      \"t\": \"data integration\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7148025300,
+    "load_duration": 7094600,
+    "prompt_eval_count": 973,
+    "prompt_eval_cached_count": 428,
+    "prompt_eval_duration": 152786000,
+    "eval_count": 335,
+    "eval_duration": 4214874000
+  },
+  "received_at_utc": "2026-12-01T10:23:08.133292+00:00"
+}

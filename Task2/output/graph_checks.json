@@ -1,0 +1,69 @@
+{
+  "nodes": {
+    "Work": 100,
+    "Person": 415,
+    "Venue": 64,
+    "DataProblem": 184,
+    "Technology": 21,
+    "Method": 142
+  },
+  "edges": {
+    "AUTHORED_BY": 461,
+    "PUBLISHED_IN": 95,
+    "DISCUSSES": 379,
+    "ADDRESSES": 189,
+    "USES": 13
+  },
+  "source_abstracts": 77,
+  "excluded": 23,
+  "passages": 302,
+  "input_hashes": {
+    "abstracts.csv": "95088436d5bc4bd8af051f42d980611d99c8553d93bcfe1f5d777fd4d5677240",
+    "output/graph.json": "f567ebd0c63cd9b1a6aece0a525067f03d5cf5b7966bf3d0d26d61e93ddc4734"
+  },
+  "blocked_after_review": [
+    {
+      "id": "candidate:0e4b37e2d5052e8645081bcd",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:18305f3f4d058d188810c19c",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:ab9829a43152ab05fd969cff",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:d106c10d8c6dcc91653b5cab",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:963298543d7b4f15b81e4a76",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:7c88faad01cf7369a0460fdd",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:942adf8b94dcb71f980f3f0d",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:e97215af3a45fd5dfe6b0459",
+      "reason": "an endpoint identity remains unresolved"
+    },
+    {
+      "id": "candidate:c852579f11193fc356eef113",
+      "reason": "an endpoint identity remains unresolved"
+    }
+  ],
+  "checks": [
+    "unique IDs",
+    "required properties",
+    "relationship types and directions",
+    "same-work domain paths",
+    "verbatim evidence within passage and abstract"
+  ]
+}

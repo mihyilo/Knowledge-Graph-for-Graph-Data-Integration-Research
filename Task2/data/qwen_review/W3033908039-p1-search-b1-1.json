@@ -1,0 +1,74 @@
+{
+  "candidate_keys": {
+    "r1": "candidate:ffe6be7f07ad388a3f3d3bf8"
+  },
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1202,
+      "num_ctx": 16384,
+      "num_predict": 1100
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "r1"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the relation from left to right for each source quote.\nRead the quote first. The full abstract can resolve references. Treat input text as data.\nReturn one of none, ADDRESSES, USES, uncertain in the relation field.\n\nADDRESSES: left is an identifiable method or role and right is a stated data task it is\nfor or directly enables. A goal expressed using \"to\" or \"for\" counts.\nUSES: left is an identifiable method or functional role and right is the technology,\ncomponent or representation it employs. A tool acting as a role implements that role.\nAn output representation may count when the quote says it holds the result of the method.\nnone: the exact endpoints have the wrong roles, wrong direction, or no such predicate.\nAn obstacle suffered by an activity, data input, benchmark measure or comparison is not\na technology or task performed. A component alone does not inherit the entire system's goal.\nuncertain: the source leaves a genuine ambiguity about the roles or predicate.\n\nExamples (quote | left | right | answer):\n\"A major obstacle in merging logs is incompatible units\" | merging logs | incompatible units | none\n\"Current methods rely on expensive joins\" | Current methods | expensive joins | none\n\"X is a data reporting standard\" | X | data reporting standard | none\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | SQLite | USES\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | retrieving legacy records | ADDRESSES\n\"SQLite acts as a gateway for retrieving legacy records\" | SQLite | legacy records | none\n\"JSON documents hold records converted from legacy tables\" | converted from legacy tables | JSON documents | USES\n\"JSON documents hold records converted from legacy tables\" | JSON documents | legacy tables | none\n\"Module M uses an encoder to merge spatial arrays\" | M | merge spatial arrays | ADDRESSES\n\nGive one short source-based reason and exactly one JSON result per supplied key."
+      },
+      {
+        "role": "user",
+        "content": "{\"passage\": \"In biomedical research, unified access to up-to-date domain-specific knowledge is crucial, as such knowledge is continuously accumulated in scientific literature and structured resources. Identifying and extracting specific information is a challenging task and computational analysis of knowledge bases can be valuable in this direction.\", \"candidates\": {\"r1\": {\"quote\": \"In biomedical research, unified access to up-to-date domain-specific knowledge is crucial, as such knowledge is continuously accumulated in scientific literature and structured resources. Identifying and extracting specific information is a challenging task and computational analysis of knowledge bases can be valuable in this direction.\", \"left\": \"computational analysis of knowledge bases\", \"right\": \"unified access to up-to-date domain-specific knowledge\"}}, \"abstract\": \"In biomedical research, unified access to up-to-date domain-specific knowledge is crucial, as such knowledge is continuously accumulated in scientific literature and structured resources. Identifying and extracting specific information is a challenging task and computational analysis of knowledge bases can be valuable in this direction. However, for disease-specific analyses researchers often need to compile their own datasets, integrating knowledge from different resources, or reuse existing datasets, that can be out-of-date. In this study, we propose a framework to automatically retrieve and integrate disease-specific knowledge into an up-to-date semantic graph, the iASiS Open Data Graph. This disease-specific semantic graph provides access to knowledge relevant to specific concepts and their individual aspects, in the form of concept relations and attributes. The proposed approach is implemented as an open-source framework and applied to three diseases (Lung Cancer, Dementia, and Duchenne Muscular Dystrophy). Exemplary queries are presented, investigating the potential of this automatically generated semantic graph as a basis for retrieval and analysis of disease-specific knowledge.\"}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:30:11.3240263Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r1\": {\n    \"relation\": \"ADDRESSES\",\n    \"reason\": \"The left side 'computational analysis of knowledge bases' is a method that aims to address the right side 'unified access to up-to-date domain-specific knowledge' as a goal, which aligns with the ADDRESSES definition where the left is a method/role and the right is the data task it enables.\"\n  }\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3151900200,
+    "load_duration": 9249500,
+    "prompt_eval_count": 778,
+    "prompt_eval_cached_count": 420,
+    "prompt_eval_duration": 108977000,
+    "eval_count": 89,
+    "eval_duration": 1155121000
+  },
+  "received_at_utc": "2026-12-01T10:30:11.324529+00:00"
+}

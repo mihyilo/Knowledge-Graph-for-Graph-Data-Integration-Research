@@ -1,0 +1,348 @@
+id,type,name,scope,work_id
+DataProblem:computational-scalability,DataProblem,Computational scalability,canonical,
+Technology:knowledge-graph,Technology,Knowledge Graph,canonical,
+DataProblem:semantic-heterogeneity,DataProblem,Semantic heterogeneity,canonical,
+Technology:rdf,Technology,RDF,canonical,
+Technology:owl,Technology,OWL,canonical,
+DataProblem:data-interoperability,DataProblem,Data interoperability,canonical,
+Technology:json,Technology,JSON,canonical,
+Technology:xml,Technology,XML,canonical,
+DataProblem:heterogeneous-source-integration,DataProblem,Heterogeneous-source integration,canonical,
+DataProblem:changing-corpus-membership,DataProblem,Changing corpus membership,canonical,
+Technology:sparql,Technology,SPARQL,canonical,
+Method:graph-neural-network,Method,Graph Neural Network,canonical,
+Technology:graph-database,Technology,Graph Database,canonical,
+DataProblem:cross-domain-biomedical-data-integration-and-querying,DataProblem,Cross-domain biomedical data integration and querying,canonical,
+Technology:blockchain,Technology,Blockchain,canonical,
+Method:schema-matching,Method,Schema Matching,canonical,
+Method:schema-integration,Method,Schema Integration,canonical,
+DataProblem:multimodal-single-cell-data-integration,DataProblem,Multimodal single-cell data integration,canonical,
+Method:pyramid-heterogeneous-data-integration,Method,Pyramid heterogeneous data integration,canonical,
+DataProblem:schema-transformation,DataProblem,Schema transformation,canonical,
+DataProblem:feature-encoding,DataProblem,Feature encoding,canonical,
+DataProblem:entity-matching-task,DataProblem,Entity matching task,canonical,
+DataProblem:duplicate-removal-task,DataProblem,Duplicate removal task,canonical,
+DataProblem:mapping-retrieval,DataProblem,Mapping retrieval,canonical,
+DataProblem:knowledge-extraction-from-multi-omics-data,DataProblem,Knowledge extraction from multi-omics data,canonical,
+Technology:semantic-web,Technology,Semantic Web,canonical,
+Technology:ontology,Technology,Ontology,canonical,
+Method:local:798bb9bafb880a8183eeda03,Method,integrating omics data from multiple modalities,local,work:https://openalex.org/W4225278475
+DataProblem:local:7afe49dc75d5bb85366b7e51,DataProblem,different omics layers typically have distinct feature spaces,local,work:https://openalex.org/W4225278475
+Method:local:e6ecb8bb9b5b04a4890c6a3c,Method,GraphQL,local,work:https://openalex.org/W3204151456
+Technology:local:28275e0148b29f1ccb6891b1,Technology,graph-based data models,local,work:https://openalex.org/W3204151456
+Method:local:22c77e42336134ab3881e09d,Method,GraphQL,local,work:https://openalex.org/W3204151456
+Technology:local:51bffe0b97034d206a95c358,Technology,heterogeneous sources,local,work:https://openalex.org/W3204151456
+Method:local:ba39cf7ec3c9829eaa5d743a,Method,gap between the semantics of CityGML and the relational schema adopted in 3DCityDB,local,work:https://openalex.org/W4395072907
+DataProblem:local:2d276ab627132c9c8fec2e87,DataProblem,formulate SQL queries over 3DCityDB directly for their ad-hoc analytical tasks,local,work:https://openalex.org/W4395072907
+Method:local:8d205ff6ee3e3fe086ac9ed5,Method,a general approach,local,work:https://openalex.org/W3001452598
+DataProblem:local:1c68491bcb812cb7db8e2a95,DataProblem,modeling and integrating entities,local,work:https://openalex.org/W3001452598
+Method:local:a7f9727538145a7b3560f4ea,Method,combining siamese and graph neural networks,local,work:https://openalex.org/W3001452598
+DataProblem:local:f39bc90aa393f575d6f2a403,DataProblem,propagate information between connected entities and support high scalability,local,work:https://openalex.org/W3001452598
+Method:local:e7dfc52662edc7e25ab04255,Method,Graph Convolutional Network (GCN),local,work:https://openalex.org/W4382787257
+DataProblem:local:9429941e2bd7bb9129173f97,DataProblem,cancer subtype prediction,local,work:https://openalex.org/W4382787257
+Method:local:f7b948e138bd0dbec41b79ad,Method,SUPREME,local,work:https://openalex.org/W4382787257
+DataProblem:local:3857e5e60f8a0d12ea1c6fed,DataProblem,multiomics data and associations,local,work:https://openalex.org/W4382787257
+Method:local:7f18dda857154dd29e70c8ee,Method,SUPREME,local,work:https://openalex.org/W4382787257
+DataProblem:local:aa3bdd4baa928b3a0615e259,DataProblem,complementary signals,local,work:https://openalex.org/W4382787257
+Method:local:3d77211333be928729a5161f,Method,SUPREME,local,work:https://openalex.org/W4382787257
+DataProblem:local:3d99fe579184fbfaedcf19bb,DataProblem,undiscovered characteristics in cancer subtypes,local,work:https://openalex.org/W4382787257
+Method:local:4bf289875a1ec3fe48f2eb63,Method,SQL (Structured Query Language),local,work:https://openalex.org/W3005336948
+DataProblem:local:55c2c0bc0421fc991f3f2bfe,DataProblem,data integration,local,work:https://openalex.org/W3005336948
+Method:local:b2ee46aded6d43cae885ca39,Method,Neo4J graph database,local,work:https://openalex.org/W3005336948
+DataProblem:local:f27f5dd0cf6d0f2263968ba9,DataProblem,integrate a variety of types of data sets in the context of systems vaccinology,local,work:https://openalex.org/W3005336948
+Method:local:004e0232bf2fa712c4fea41a,Method,attention-based graph embedding model (ABGE),local,work:https://openalex.org/W4220924437
+DataProblem:local:92d33d770f6a7c75222a531d,DataProblem,discover and complement the implicit missing relationships in the knowledge graph,local,work:https://openalex.org/W4220924437
+Method:local:74499076dff662918ee78f93,Method,novel learning pipeline,local,work:https://openalex.org/W4310430069
+DataProblem:local:79219aaabd0d35b1cc6a4f67,DataProblem,better integrate these data sets and generate meaningful representations,local,work:https://openalex.org/W4310430069
+Method:local:79bb2079db246eed9ede6565,Method,integration of cancer data modalities as graphs,local,work:https://openalex.org/W4310430069
+Method:local:6850bf3bfff39ed54aacc084,Method,application of Graph Neural Networks in an unsupervised setting,local,work:https://openalex.org/W4310430069
+Method:local:4f24ae83fa9d328125d29b01,Method,feeding the new representations on a cancer sub-type classification model,local,work:https://openalex.org/W4310430069
+Method:local:e4624c4580e44422b5c294d6,Method,existing KG-augmented LLM approaches,local,work:https://openalex.org/W4416935856
+DataProblem:local:e7bf614577491185ed2e42f2,DataProblem,inefficient complex multi-hop queries,local,work:https://openalex.org/W4416935856
+Method:local:d3eed6303b077ba7c5fcb13a,Method,automating schema integration,local,work:https://openalex.org/W4380088341
+DataProblem:local:5871ed9b6a20d20032a72323,DataProblem,extracts a homogenised representation of the data source schemata,local,work:https://openalex.org/W4380088341
+DataProblem:local:4ae61fabeb9a6f6fb3bf9c21,DataProblem,integrates them into a global schema,local,work:https://openalex.org/W4380088341
+DataProblem:local:12dfeca6eec675d86cb05e40,DataProblem,enable virtual data integration,local,work:https://openalex.org/W4380088341
+Method:local:ab8282b4328879f496a13f0f,Method,SUPREME,local,work:https://openalex.org/W4389297535
+DataProblem:local:64b3e8b53e545c99d238037f,DataProblem,node classification,local,work:https://openalex.org/W4389297535
+Method:local:cb243bf18f2e79f215f19f79,Method,GCN-SC,local,work:https://openalex.org/W4327675690
+DataProblem:local:282541d27d154e7ebfc32194,DataProblem,reference,local,work:https://openalex.org/W4327675690
+DataProblem:local:e14ee977452936805c84ce96,DataProblem,query dataset,local,work:https://openalex.org/W4327675690
+Method:local:1fdb491bcc03898b422827c4,Method,GCN-SC,local,work:https://openalex.org/W4327675690
+DataProblem:local:0512f6c9221e4187eb280f57,DataProblem,species,local,work:https://openalex.org/W4327675690
+Method:local:5546ec3606814dc8a37a80d8,Method,supermodel,local,work:https://openalex.org/W3202125983
+DataProblem:local:934ed2c42bbc0cc0fc296691,DataProblem,model management,local,work:https://openalex.org/W3202125983
+DataProblem:local:2977eed2a5e3da12adbd701a,DataProblem,data integration,local,work:https://openalex.org/W3202125983
+Method:local:dcd403345a855eb1d2aade4c,Method,MIKGI algorithm,local,work:https://openalex.org/W4286512643
+DataProblem:local:7575a5254e389bb723599f83,DataProblem,detecting known similar or related entity pairs,local,work:https://openalex.org/W4286512643
+Method:local:863e6638c138bc7137d51ec6,Method,MIKGI algorithm,local,work:https://openalex.org/W4286512643
+DataProblem:local:d7272a3659cb9d3bd42cfb9c,DataProblem,cross-institutional translation of EHR codes,local,work:https://openalex.org/W4286512643
+Method:local:54b14f65d367905b186e6ace,Method,Graph Neural Networks (GNN),local,work:https://openalex.org/W4414079607
+DataProblem:local:c281b1052aa3c07660eff39f,DataProblem,integrating and analyzing biodiversity data,local,work:https://openalex.org/W4414079607
+Method:local:cb511aeecbe8ebaffe67ee53,Method,KGpipe,local,work:https://openalex.org/W7106677846
+DataProblem:local:e1515d4d76c8af3e0b4802e3,DataProblem,defining and executing integration pipelines,local,work:https://openalex.org/W7106677846
+Method:local:c899aa338dd20d9b97df834f,Method,attention module,local,work:https://openalex.org/W4410661600
+Technology:local:98a412ab4806141cc7c18a12,Technology,omics data interaction,local,work:https://openalex.org/W4410661600
+Method:local:9de0d91535297034b7a8d7cf,Method,StereoMM,local,work:https://openalex.org/W4410661600
+DataProblem:local:8fed6800131a4655a86266d9,DataProblem,omics data interaction,local,work:https://openalex.org/W4410661600
+Method:local:1b7ab13567d44a98f4299e25,Method,PostgreSQL,local,work:https://openalex.org/W7166908256
+DataProblem:local:e07fadea0b1efc5af8f03f36,DataProblem,insertions and retrievals,local,work:https://openalex.org/W7166908256
+Method:local:e04b865b920330b8a6d34eb5,Method,multi-omics graph convolutional network (M-GCN),local,work:https://openalex.org/W4280605145
+DataProblem:local:91ddb687f4b235f393171bc8,DataProblem,molecular subtyping,local,work:https://openalex.org/W4280605145
+Method:local:2509d06b52b841946a4d9d3e,Method,HSIC Lasso,local,work:https://openalex.org/W4280605145
+DataProblem:local:798374dcf5383875549fb6e0,DataProblem,transcriptomic features,local,work:https://openalex.org/W4280605145
+Method:local:3cbebca169341d9d57416d52,Method,GRASS_Integration,local,work:https://openalex.org/W4415002610
+DataProblem:local:aaf4be03dfece7b0de228c53,DataProblem,multislice integration,local,work:https://openalex.org/W4415002610
+DataProblem:local:be1eb42cc5d7fde850592d23,DataProblem,clustering,local,work:https://openalex.org/W4415002610
+DataProblem:local:9c1257b41b6d91346001c187,DataProblem,various downstream analyses,local,work:https://openalex.org/W4415002610
+Method:local:f0711b63897591b19aa71cd9,Method,GRASS_Alignment,local,work:https://openalex.org/W4415002610
+DataProblem:local:f16d843ef03b1b0526e26a56,DataProblem,spot-level alignment,local,work:https://openalex.org/W4415002610
+Method:local:e5f9ef06e5ed42805a0e053d,Method,rule-based reasoning,local,work:https://openalex.org/W4409460165
+DataProblem:local:8ff8cc506d68415a441bbacf,DataProblem,knowledge inference,local,work:https://openalex.org/W4409460165
+DataProblem:local:f66cc330b6098e99502e2060,DataProblem,data validation,local,work:https://openalex.org/W4409460165
+Method:local:fe99908a2507d9af787418fa,Method,advanced querying,local,work:https://openalex.org/W4409460165
+DataProblem:local:89c67a9736c354bff2862db6,DataProblem,unified view of patient histories,local,work:https://openalex.org/W4409460165
+Method:local:65f881e291b56cc0f45c3957,Method,patient stratification,local,work:https://openalex.org/W4409460165
+Method:local:af4b97b3d3831aa03e1bd959,Method,disease progression modeling,local,work:https://openalex.org/W4409460165
+Method:local:c85629d28519fa12ef19fd09,Method,evaluating the difference of functional connectivity networks between different age groups,local,work:https://openalex.org/W2806772946
+DataProblem:local:f773678d8f51a7be1097398b,DataProblem,from resting state functional magnetic resonance imaging (RS-fMRI) observations,local,work:https://openalex.org/W2806772946
+Method:local:baafbfa4f428e6925cc18a55,Method,record linkage process,local,work:https://openalex.org/W3097823912
+DataProblem:local:09655d0a5ac8625e7a56e2f8,DataProblem,reconcile person references in different military historical person registers with structured metadata,local,work:https://openalex.org/W3097823912
+Method:local:82b585a171a4082c167f849a,Method,ConMap,local,work:https://openalex.org/W2898735301
+DataProblem:local:612e1b0e6c7a14ac801a7613,DataProblem,knowledge graph creation,local,work:https://openalex.org/W2898735301
+Method:local:649f2f2b2049a491e173cba8,Method,graph,local,work:https://openalex.org/W4387359690
+DataProblem:local:0213781bc968d8791b3c3a21,DataProblem,"includes BIM models, metadata from an external IoT platform, and process-related information",local,work:https://openalex.org/W4387359690
+Method:local:d9e0e9b4207cf0c0f3c0b038,Method,RDF graphs,local,work:https://openalex.org/W3204151456
+DataProblem:local:025bb1e2c1de3ffeca3c3cd4,DataProblem,data lifted from non-graph data sources,local,work:https://openalex.org/W3204151456
+Method:local:e8821a088648158669259382,Method,Multi-Omics Graph cOnvolutional NETworks (MOGONET),local,work:https://openalex.org/W3170986249
+DataProblem:local:99164661b9c3db404a3124c8,DataProblem,biomedical classification,local,work:https://openalex.org/W3170986249
+Method:local:dbf741b2914cde9c4db74ac8,Method,CityGML,local,work:https://openalex.org/W4395072907
+DataProblem:local:ee9d2aec4ceec354a3c79a2e,DataProblem,representing and exchanging 3D city models,local,work:https://openalex.org/W4395072907
+Method:local:6d76794cd253fad1a320e5e5,Method,GML encoding,local,work:https://openalex.org/W4395072907
+DataProblem:local:7851a3e5475ecd415dd7d433,DataProblem,data storage and exchange,local,work:https://openalex.org/W4395072907
+Method:local:fc59997739d4eee920693113,Method,Knowledge Graphs,local,work:https://openalex.org/W4395072907
+DataProblem:local:39cd71d05b9f82542678d071,DataProblem,integrate with other spatial data sources,local,work:https://openalex.org/W4395072907
+DataProblem:local:d2765c59430a0960598c7c0e,DataProblem,perform queries combining information from multiple data sources,local,work:https://openalex.org/W4395072907
+Method:local:01b78525d22d3e7991ba676f,Method,CityGML-KG framework,local,work:https://openalex.org/W4395072907
+DataProblem:local:a65c7c4087d41a201238fd3f,DataProblem,expose the CityGML data in 3DCityDB as a KG,local,work:https://openalex.org/W4395072907
+DataProblem:local:500da8cb9e1c647d77eaf726,DataProblem,structured data,local,work:https://openalex.org/W3001452598
+DataProblem:local:8934b3d2af8acd0be342b516,DataProblem,unstructured sources,local,work:https://openalex.org/W3001452598
+DataProblem:local:71c8052b9c355eb2d68d7adf,DataProblem,free text from news articles,local,work:https://openalex.org/W3001452598
+DataProblem:local:0788b56a898e9673364ef0de,DataProblem,pathway data from Reactome,local,work:https://openalex.org/W3005336948
+DataProblem:local:82ca1e035aa708268e9531c3,DataProblem,influenza virus strains from WHO,local,work:https://openalex.org/W3005336948
+DataProblem:local:00c9c4da38834af4545d66e5,DataProblem,taxonomic data from NCBI Taxon,local,work:https://openalex.org/W3005336948
+Method:local:e8f6e614d8932501d57e725e,Method,intelligent data integration processes,local,work:https://openalex.org/W7171169643
+DataProblem:local:72e98b6344695ea5d247f260,DataProblem,dynamic changes,local,work:https://openalex.org/W7171169643
+DataProblem:local:1550161237813d7f827a36c2,DataProblem,large-scale distributed environments,local,work:https://openalex.org/W7171169643
+Method:local:436db34295c8afaa63fe1059,Method,knowledge graphs,local,work:https://openalex.org/W7171169643
+DataProblem:local:46eb0c5f8479575ee257b837,DataProblem,contextual reasoning,local,work:https://openalex.org/W7171169643
+DataProblem:local:0a714b235cace18f9e2baade,DataProblem,unified data views,local,work:https://openalex.org/W7171169643
+Method:local:31ddda5764f5aaa67e0d8e8c,Method,knowledge graph-based intelligent data integration systems,local,work:https://openalex.org/W7171169643
+DataProblem:local:9ee2e9d5de9386c9eb2b0209,DataProblem,schema alignment,local,work:https://openalex.org/W7171169643
+DataProblem:local:aec62dc23365097c8de3c94d,DataProblem,entity resolution,local,work:https://openalex.org/W7171169643
+DataProblem:local:b8e9ff6ac11e8e039b4c89b5,DataProblem,semantic enrichment,local,work:https://openalex.org/W7171169643
+DataProblem:local:17c215fd9d58cd8bc3e930df,DataProblem,traditional ETL approaches,local,work:https://openalex.org/W7171169643
+Method:local:b8c0ec8eb6445ff7d6175230,Method,A conceptual case study,local,work:https://openalex.org/W7171169643
+DataProblem:local:75b5b453f8e1d6a621eb42f5,DataProblem,integration accuracy,local,work:https://openalex.org/W7171169643
+DataProblem:local:1da1d5f67340e3d865f17310,DataProblem,query performance,local,work:https://openalex.org/W7171169643
+DataProblem:local:2c33336094de99dbc89cee33,DataProblem,integration latency,local,work:https://openalex.org/W7171169643
+Method:local:a56d6c20658bd66f2b975d0d,Method,knowledge graphs,local,work:https://openalex.org/W7171169643
+DataProblem:local:4dfb27473c9b5928934f156c,DataProblem,next-generation intelligent data integration,local,work:https://openalex.org/W7171169643
+DataProblem:local:2d23c1831edf41f36723ed5d,DataProblem,complex relationships,local,work:https://openalex.org/W7171169643
+DataProblem:local:4f0537739e8a18e5a4fc1fa2,DataProblem,data-driven decision-making,local,work:https://openalex.org/W7171169643
+Method:local:b6a282be2985ded6dd187864,Method,NoSQL database technologies,local,work:https://openalex.org/W3195258857
+DataProblem:local:a8c0dff0de5f875074d9ee29,DataProblem,integration of multiple data types (across different data sources),local,work:https://openalex.org/W3195258857
+Method:local:9d12409b86570bbe72af4bda,Method,pipeline,local,work:https://openalex.org/W3000009382
+DataProblem:local:b4a6bbd9da96728a0ed26656,DataProblem,integrate semi-structured or unstructured content,local,work:https://openalex.org/W3000009382
+Method:local:af1e7ffdd9b759f292096983,Method,Bioteque,local,work:https://openalex.org/W4295198017
+DataProblem:local:1ecac42863dd572c63e055bf,DataProblem,"integrates, harmonizes, and formats data",local,work:https://openalex.org/W4295198017
+Method:local:9fa9e48f033a5a4bcdd2b6b2,Method,Bioteque,local,work:https://openalex.org/W4295198017
+DataProblem:local:ed8dbdd1d5e986194c1f8fb7,DataProblem,new repurposing opportunities,local,work:https://openalex.org/W4295198017
+Method:local:3a9dab0a3df66a3a18400249,Method,knowledge graph architecture for enterprise data integration,local,work:https://openalex.org/W7161483153
+DataProblem:local:7d2bfc5ac933bf00a96bfcaa,DataProblem,generative model applications,local,work:https://openalex.org/W7161483153
+Method:local:cd85a9eeca3276cdfc6e3427,Method,deep integration of massive heterogeneous IIOT data,local,work:https://openalex.org/W4220924437
+DataProblem:local:799492c637b559ce5e1fd262,DataProblem,realising manufacturing digital servitization,local,work:https://openalex.org/W4220924437
+Method:local:ec083dd390b7821df5df84d5,Method,Framework of Manufacturing Knowledge Graph (FMKG),local,work:https://openalex.org/W4220924437
+Technology:local:5ea870b5cd8c6478692a7984,Technology,extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge,local,work:https://openalex.org/W4220924437
+Method:local:0beb213af2b64f62736dff59,Method,discover and complement the implicit missing relationships in the knowledge graph,local,work:https://openalex.org/W4220924437
+DataProblem:local:a81673016fe2776209ed6e77,DataProblem,obtain a complete industrial knowledge graph,local,work:https://openalex.org/W4220924437
+Technology:local:b30c3c28b93bd037bc1f696e,Technology,discover and complement the implicit missing relationships in the knowledge graph,local,work:https://openalex.org/W4220924437
+Method:local:777377615cc6dfb61ea9be00,Method,establish a product quality knowledge graph,local,work:https://openalex.org/W4220924437
+DataProblem:local:1a6bb6c1b28db1b6ba3e6337,DataProblem,aerospace enterprise production process,local,work:https://openalex.org/W4220924437
+Method:local:b493482fd4865b359c343e72,Method,knowledge graph-based data integration framework,local,work:https://openalex.org/W3128900826
+DataProblem:local:c95361776c7b57d85dd85cad,DataProblem,simplifying access and analysis of data accumulated through the operations of vehicles and related transportation systems,local,work:https://openalex.org/W3128900826
+DataProblem:local:73e5730dd26c4ca0199de332,DataProblem,effortless analysis and navigation of integrated knowledge,local,work:https://openalex.org/W3128900826
+DataProblem:local:ac52c54789ec42e86fade12c,DataProblem,creation of additional data sets from this knowledge to use during the application of data analysis and machine learning,local,work:https://openalex.org/W3128900826
+Method:local:abf817814d003d85a18ce578,Method,merging multimodal data,local,work:https://openalex.org/W4399040385
+DataProblem:local:9f8b244caf7c645a052cd219,DataProblem,specific modal information,local,work:https://openalex.org/W4399040385
+DataProblem:local:4379496226d058631e9d60fe,DataProblem,intermodal interactions,local,work:https://openalex.org/W4399040385
+Method:local:414f7a583c082b6282bddc81,Method,integration of graph databases into dynamic data analytics pipelines,local,work:https://openalex.org/W7171384761
+DataProblem:local:413e74828dcc3befc9245e5d,DataProblem,"efficiently processing and analyzing complex, interconnected data",local,work:https://openalex.org/W7171384761
+DataProblem:local:d33d2434c0a4cdf10718529a,DataProblem,dynamic data processing,local,work:https://openalex.org/W7171384761
+Method:local:9c5719f0dfa3f65651375f71,Method,"dynamically updated, analyzed, and visualized in real-time",local,work:https://openalex.org/W7171384761
+DataProblem:local:245a1bed9e08b5ac55511501,DataProblem,advanced analytics capabilities,local,work:https://openalex.org/W7171384761
+Method:local:e324010abe9f823521642005,Method,Data Distillery Knowledge Graph (DDKG),local,work:https://openalex.org/W4413348275
+DataProblem:local:e00f8e8b1ccedd7f71790331,DataProblem,data integration,local,work:https://openalex.org/W4416935856
+DataProblem:local:326682ddffec96dbe4da573e,DataProblem,standard models,local,work:https://openalex.org/W4416935856
+DataProblem:local:dbd87cc018725eae7fa03c04,DataProblem,OMOP CDM,local,work:https://openalex.org/W4416935856
+Method:local:1d94cf627d79192ac5c73e40,Method,decentralized consensus technique,local,work:https://openalex.org/W2996825971
+DataProblem:local:1e1556ba63e57aeb8370f024,DataProblem,blockchain technology,local,work:https://openalex.org/W2996825971
+Method:local:3f8153bcfb26f7d69f89b34e,Method,persisting historically attested and tamper resistant datasets,local,work:https://openalex.org/W2996825971
+DataProblem:local:c9dc089418fc385049036931,DataProblem,managing these stored datasets efficiently,local,work:https://openalex.org/W2996825971
+Method:local:60b7de1aff6283037fdfff02,Method,"access, query, interlink, and retrieve those datasets",local,work:https://openalex.org/W2996825971
+DataProblem:local:549f43085fe7e4f3ca175250,DataProblem,blockchain technology,local,work:https://openalex.org/W2996825971
+Method:local:ca93ca5d5d84a1018775c5f8,Method,data-graph service-layer,local,work:https://openalex.org/W2996825971
+Technology:local:ed7586386e06444e51f75064,Technology,RDF-encoded data,local,work:https://openalex.org/W2996825971
+Technology:local:ad66cb3df56f3750e7c4f4d8,Technology,reasoning,local,work:https://openalex.org/W2996825971
+Technology:local:2cb282b320f4e109defd5a02,Technology,inference rules,local,work:https://openalex.org/W2996825971
+Method:local:dd9155af4b793491cd66f96e,Method,"integrating procurement data, including public spending and corporate data, from multiple sources across the EU into a semantic knowledge graph",local,work:https://openalex.org/W2907725319
+DataProblem:local:b96690886363ab4ea83e403b,DataProblem,improve procurement processes,local,work:https://openalex.org/W2907725319
+Method:local:3b40b268f2ab1cde19959dea,Method,knowledge graphs,local,work:https://openalex.org/W4394842347
+DataProblem:local:8b904e509a2c8bb198944a64,DataProblem,Interlinking and introducing them into a knowledge graph,local,work:https://openalex.org/W4394842347
+Method:local:0493e7bee45228e1a3d12067,Method,multiple types of data from the same set of nodes,local,work:https://openalex.org/W4389297535
+DataProblem:local:c841930f96342a545a8a84c6,DataProblem,multiple datatypes,local,work:https://openalex.org/W4389297535
+Method:local:be78f79a272f4d2355f88fe5,Method,gene regulatory circuitry,local,work:https://openalex.org/W4389297535
+DataProblem:local:c1c95900b88cb4e6944eb838,DataProblem,ceRNA interactions and groups,local,work:https://openalex.org/W4389297535
+Method:local:affac4e41bce20821a73b8fa,Method,node classification,local,work:https://openalex.org/W4389297535
+DataProblem:local:a2d95df2e023b2926fe365a8,DataProblem,SUPREME,local,work:https://openalex.org/W4389297535
+Method:local:5b5efc5881b239e7255a3845,Method,GCN-SC,local,work:https://openalex.org/W4327675690
+DataProblem:local:c17d05059397168529574bae,DataProblem,effective integration of them,local,work:https://openalex.org/W4327675690
+DataProblem:local:a5f78dd5c9c7ae86f9b4ede0,DataProblem,single-cell multi-omics data,local,work:https://openalex.org/W4327675690
+Method:local:219bf0e163e054dd4e4cd042,Method,hyper-nodes,local,work:https://openalex.org/W3202125983
+DataProblem:local:d392b1fd93993ea92316496b,DataProblem,different abstraction levels,local,work:https://openalex.org/W3202125983
+Method:local:d5289b51b8a3424a4e925d23,Method,Integrating multi-omic single-cell data,local,work:https://openalex.org/W4405385397
+DataProblem:local:e47701c7267a823cf33c59a8,DataProblem,identifying specialized subpopulations,local,work:https://openalex.org/W4405385397
+Method:local:dacd2f9c5b931ed9112f4ada,Method,regulatory need,local,work:https://openalex.org/W3025963652
+DataProblem:local:3b5d45eae58c80ab82995fe9,DataProblem,instant tracibility and explanability of data and analytic models,local,work:https://openalex.org/W3025963652
+Method:local:cbef304486b79cafbe46ee92,Method,proposed model,local,work:https://openalex.org/W4288421632
+Method:local:0040ba9d526956f16a89a06c,Method,GPDs,local,work:https://openalex.org/W3117182994
+DataProblem:local:8272766448f8909611c678bc,DataProblem,data integration process,local,work:https://openalex.org/W3117182994
+DataProblem:local:a6dd996776ee98c543621e78,DataProblem,highly complex and heterogeneous biodiversity data,local,work:https://openalex.org/W4414079607
+Method:local:c3c8b94fe34cf18494230d89,Method,"combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion",local,work:https://openalex.org/W7106677846
+DataProblem:local:b1d7df6654d92b16b5d8f9f9,DataProblem,reproducible and effective end-to-end pipelines,local,work:https://openalex.org/W7106677846
+DataProblem:local:c576f543263b8a990c450c1c,DataProblem,"integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG",local,work:https://openalex.org/W7106677846
+Method:local:968d7935744513f4d275fcc8,Method,LLM (Large Language Model) functionality,local,work:https://openalex.org/W7106677846
+Technology:local:66bd091d603fef5f921469a1,Technology,KGpipe,local,work:https://openalex.org/W7106677846
+Method:local:6900da84e22e8328626767f4,Method,Data integration,local,work:https://openalex.org/W3169296926
+DataProblem:local:ccd0aa0808e1f3d2997836be,DataProblem,heterogeneous data sources,local,work:https://openalex.org/W3169296926
+Method:local:0b1bb151f0933657d8eb41d5,Method,data integration,local,work:https://openalex.org/W3169296926
+DataProblem:local:c6cb2e40b211861eb1473759,DataProblem,extensive and uniform data,local,work:https://openalex.org/W3169296926
+Method:local:5edb03d0b2d38f95bacedba9,Method,StereoMM,local,work:https://openalex.org/W4410661600
+DataProblem:local:980bbe3002519065cb557f43,DataProblem,comprehensive biological and clinical treatment discoveries,local,work:https://openalex.org/W4410661600
+DataProblem:local:0d284dfe489c526c642d8284,DataProblem,spatial location,local,work:https://openalex.org/W4410661600
+Method:local:6a8066846e1fbf7537f08f71,Method,"Recent advances in communication, mobility, and sensing technologies",local,work:https://openalex.org/W7166908256
+DataProblem:local:9788d5b5bf741c8ef3381369,DataProblem,detailed travel data,local,work:https://openalex.org/W7166908256
+Method:local:f14e71012cb4c90ec3d22928,Method,"real-time, multimodal feedback framework",local,work:https://openalex.org/W7166908256
+DataProblem:local:b553346e1e2c19db91de9aff,DataProblem,"link trip records with video, audio, images, text, and documents",local,work:https://openalex.org/W7166908256
+Method:local:50c57b4d123f879f9eadf04b,Method,Neo4j,local,work:https://openalex.org/W7166908256
+DataProblem:local:39a959f901e2abc940392bc3,DataProblem,query latency,local,work:https://openalex.org/W7166908256
+DataProblem:local:e4f7489f4c383c1934fd72ec,DataProblem,peak utilization,local,work:https://openalex.org/W7166908256
+Method:local:5502b88fb7f1fd088cfd8e9a,Method,Neo4j,local,work:https://openalex.org/W7166908256
+DataProblem:local:737f5a9b44a85f862bae4472,DataProblem,complex graph traversals,local,work:https://openalex.org/W7166908256
+Method:local:6c412337e2a24caa9e36cd14,Method,molecular subtyping of cancer,local,work:https://openalex.org/W4280605145
+DataProblem:local:370719630c403ab083ad51f2,DataProblem,advancement of data-driven methods,local,work:https://openalex.org/W4280605145
+Method:local:43c3dc8271033aa3fe67f052,Method,MoRE-GNN (Multi-omics Relational Edge Graph Neural Network),local,work:https://openalex.org/W4415317545
+DataProblem:local:e1260212de222e5e8e69d2c2,DataProblem,integration of multi-omics single-cell data,local,work:https://openalex.org/W4415317545
+Method:local:fe9c70c265ee28e9b4932f32,Method,PDBe aggregated API,local,work:https://openalex.org/W3165513106
+DataProblem:local:f9c1ca771ad1cd625d0fa911,DataProblem,programmatic access to a wealth of macromolecular structural data and their functional and biophysical annotations,local,work:https://openalex.org/W3165513106
+DataProblem:local:5f0c4cf52fd522dccd15e9e5,DataProblem,downstream analyses,local,work:https://openalex.org/W4415002610
+Method:local:d5cfbceef9970caf2ed50b59,Method,Knowledge Graphs,local,work:https://openalex.org/W2978098940
+DataProblem:local:f5923be4fd1a0e5694b5d5de,DataProblem,biomedical knowledge discovery and modeling,local,work:https://openalex.org/W2978098940
+DataProblem:local:e2e02898e53b1725c2444cbe,DataProblem,cause-and-effect networks,local,work:https://openalex.org/W2978098940
+Method:local:24df01d3bcae227fb46d80b0,Method,GGraphSAGE,local,work:https://openalex.org/W4322503300
+DataProblem:local:105905edb63c2d3d5144e952,DataProblem,integrating multiomics data and extracting effective information from them,local,work:https://openalex.org/W4322503300
+Method:local:5e6ead4329a421117a63e177,Method,Knowledge graphs,local,work:https://openalex.org/W4414834079
+DataProblem:local:7d10c31cad53cc34402a9a20,DataProblem,representing and connecting information across various concepts,local,work:https://openalex.org/W4414834079
+DataProblem:local:f30e095eecf9467dfe4cf7ac,DataProblem,knowledge base completion tasks,local,work:https://openalex.org/W4414834079
+DataProblem:local:61034fa72ea7baa069411b72,DataProblem,combine diverse information sources into a single database,local,work:https://openalex.org/W4414834079
+Method:local:816170168fff7bd6ae45bb29,Method,Knowledge graphs,local,work:https://openalex.org/W4414834079
+DataProblem:local:72c21112abaa95cad8781cf0,DataProblem,enhances navigation,local,work:https://openalex.org/W4414834079
+DataProblem:local:da75f334654175ac778ea808,DataProblem,comprehension,local,work:https://openalex.org/W4414834079
+DataProblem:local:6a436fc1e52a993cb2a3c252,DataProblem,utilization of data,local,work:https://openalex.org/W4414834079
+DataProblem:local:2e0d82cb2d265562c7f8b900,DataProblem,multiple purposes,local,work:https://openalex.org/W4414834079
+Method:local:6f20a12d8bf45cde3dfcb137,Method,knowledge graphs,local,work:https://openalex.org/W4414834079
+DataProblem:local:42813c9e8a1007400552e0c4,DataProblem,capture complex relationships inherent in unstructured data sources,local,work:https://openalex.org/W4414834079
+Method:local:87f02640fd3d9931f8d80046,Method,Biological systems,local,work:https://openalex.org/W4392275335
+DataProblem:local:2faf03c4de9d8f86b7ba6c01,DataProblem,omics data,local,work:https://openalex.org/W4392275335
+Method:local:24a08a96dbee34574620b82d,Method,Integration of different omics data types,local,work:https://openalex.org/W4392275335
+DataProblem:local:b4a386184a3dc7fa37ba6e3c,DataProblem,elucidate potential causative changes,local,work:https://openalex.org/W4392275335
+DataProblem:local:413cca114ae4b957377a9482,DataProblem,targeted treatments,local,work:https://openalex.org/W4392275335
+Method:local:7404c7fb876dffd6d2f32026,Method,GraOmicDRP,local,work:https://openalex.org/W3179467342
+DataProblem:local:6528290aafaba98dac460f26,DataProblem,learn drug's features from their graph representation,local,work:https://openalex.org/W3179467342
+Method:local:5f75a3ccf7fbd2bb36793cea,Method,Knowledge graphs (KGs),local,work:https://openalex.org/W4391093129
+DataProblem:local:1346b1227b307c9191c24333,DataProblem,heterogeneous data,local,work:https://openalex.org/W4391093129
+Method:local:106aec2ded3223f2cb4db98f,Method,BUILD-KG,local,work:https://openalex.org/W4391093129
+DataProblem:local:7a9b961820b4d0ed53f3cee3,DataProblem,integrating heterogeneous scientific and experimental data from multiple sources into a single unified KG,local,work:https://openalex.org/W4391093129
+Technology:local:21366f88d1a63a04c5b7dff0,Technology,integrating heterogeneous scientific and experimental data from multiple sources into a single unified KG,local,work:https://openalex.org/W4391093129
+Method:local:0683539f01613d62b410056a,Method,eXtensible Business Reporting Language (XBRL),local,work:https://openalex.org/W4415884556
+DataProblem:local:00a157b2d7c06f92eaaa9c72,DataProblem,global standard for data reporting,local,work:https://openalex.org/W4415884556
+Method:local:c5e65b4e7e6152f94fe49034,Method,most of them heavily depend on features and structures involving the bioentities in one specific bipartite network,local,work:https://openalex.org/W3198879735
+DataProblem:local:630138f2f3e070d357f1dce5,DataProblem,limits the generalization capacity of applying the models to other bipartite networks,local,work:https://openalex.org/W3198879735
+Method:local:474828c3a31550bfafbd68cf,Method,unify and semantically enrich health data from multiple sources,local,work:https://openalex.org/W4409460165
+DataProblem:local:79af4875c1e9972f406abb9e,DataProblem,Knowledge Graph,local,work:https://openalex.org/W4409460165
+Method:local:30711d69fbc8e69d8f827c0f,Method,semantic web technologies,local,work:https://openalex.org/W4409460165
+DataProblem:local:668451049424fc410dae4b86,DataProblem,Knowledge Graph,local,work:https://openalex.org/W4409460165
+Method:local:866ec39edb16e09d5f5d9c70,Method,clinical decision-making,local,work:https://openalex.org/W4409460165
+DataProblem:local:00b5f6cfd390c851ce70dd36,DataProblem,Knowledge Graph,local,work:https://openalex.org/W4409460165
+Method:local:50d9a6ee2599aca8fd25c17c,Method,population health management,local,work:https://openalex.org/W4409460165
+Method:local:a5090a2791e34255ca61b978,Method,biomedical discovery,local,work:https://openalex.org/W4409460165
+Method:local:ece1235adfbb6704c84e5bfd,Method,policy formulation,local,work:https://openalex.org/W4409460165
+Method:local:6dbf22d70858cfaca24c739a,Method,Smart Data Service,local,work:https://openalex.org/W3009561616
+DataProblem:local:6dcc3ef9912182c63ad99f62,DataProblem,sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph,local,work:https://openalex.org/W3009561616
+Method:local:fbcdc22c4d1c35e24da32bcc,Method,Semantic Data Lake (SDL),local,work:https://openalex.org/W7133361481
+DataProblem:local:099bdb9b44c9bb9097208083,DataProblem,integrates Big Data technologies,local,work:https://openalex.org/W7133361481
+Method:local:8bc2ed6c6d6d223900f92065,Method,integration of Big Data and graph theory,local,work:https://openalex.org/W4406795992
+DataProblem:local:a76afa3cb19950e82a50218e,DataProblem,model and optimize,local,work:https://openalex.org/W4406795992
+Method:local:337f5b94e0fac8580db5773c,Method,dynamic graph algorithms,local,work:https://openalex.org/W4406795992
+DataProblem:local:d448bd7cd1c7949b4da15ebb,DataProblem,capture real-time traffic patterns,local,work:https://openalex.org/W4406795992
+DataProblem:local:22177fe8ff85968265a6a292,DataProblem,congestion hotspots,local,work:https://openalex.org/W4406795992
+DataProblem:local:064ca56a8bf70dfab52d52dd,DataProblem,route optimization,local,work:https://openalex.org/W4406795992
+Method:local:b580e9784f7a9e16858dc114,Method,machine learning techniques,local,work:https://openalex.org/W4406795992
+DataProblem:local:ddb46f0b1b86036e8af683db,DataProblem,predictive capabilities,local,work:https://openalex.org/W4406795992
+DataProblem:local:83a4011ce33106c15f9a0573,DataProblem,logistics management,local,work:https://openalex.org/W4406795992
+DataProblem:local:6d6c5cbfd56410639240716e,DataProblem,smart city development,local,work:https://openalex.org/W4406795992
+Method:local:a3cd34e21d75e36f74df8fab,Method,integrate both techniques,local,work:https://openalex.org/W2806772946
+DataProblem:local:6dadd4c365600210c8a9f36d,DataProblem,evaluating the difference of functional connectivity networks between different age groups,local,work:https://openalex.org/W2806772946
+Method:local:d8b7b7f541bd296f02a0a1c5,Method,computational analysis of knowledge bases,local,work:https://openalex.org/W3033908039
+DataProblem:local:f8bf291b4803561ec9eea1c1,DataProblem,unified access to up-to-date domain-specific knowledge,local,work:https://openalex.org/W3033908039
+Method:local:028ea3f6dadd18e511fe3553,Method,automatically retrieve and integrate disease-specific knowledge,local,work:https://openalex.org/W3033908039
+DataProblem:local:ccffa07b2bd7241d29b489da,DataProblem,up-to-date semantic graph,local,work:https://openalex.org/W3033908039
+Method:local:d78dd7dd472e6db95e2f024c,Method,Graph-Community-Enabled (GCE) model,local,work:https://openalex.org/W4283171049
+DataProblem:local:1b3e37acef88406729037d51,DataProblem,merges course profiles and recruiting information data,local,work:https://openalex.org/W4283171049
+Method:local:a4abfdf87c1b062b22c8b16d,Method,small ontologies that embed large reference taxonomies,local,work:https://openalex.org/W3210649451
+DataProblem:local:357d1cff741d961eb48ef5a8,DataProblem,unite well-understood domains of knowledge alongside novel and specific business/scientific questions,local,work:https://openalex.org/W3210649451
+DataProblem:local:5b60ef37b0e78e3a29109010,DataProblem,enterprise master data strategies,local,work:https://openalex.org/W3210649451
+Method:local:2053c13ba5273b3ec3a972d1,Method,Plongement de graphes multicouches,local,work:https://openalex.org/W7151298938
+DataProblem:local:7ddab78a4a1132d6cd5dca7d,DataProblem,intégration de données omiques,local,work:https://openalex.org/W7151298938
+Method:local:52d04aa6178f9a1a252cf63a,Method,donner du sens et élucider les interactions importantes,local,work:https://openalex.org/W7151298938
+DataProblem:local:9a3fd45215db8274e48c740b,DataProblem,mécanismes sous-jacents à la condition biologique d’intérêt,local,work:https://openalex.org/W7151298938
+Method:local:fee70f8ad72489b2583583af,Method,intégration en représentant les données omiques à travers les graphes,local,work:https://openalex.org/W7151298938
+DataProblem:local:50915aa17b39d75d91d365ae,DataProblem,intégration de différents types de données omiques,local,work:https://openalex.org/W7151298938
+Method:local:21374000c5e2b7d7a1bb870d,Method,résoudre divers problèmes complexes liés à l’intégration de données multiomiques,local,work:https://openalex.org/W7151298938
+DataProblem:local:99dbc8061e11d69e826d2567,DataProblem,méthodes expressives et évolutives,local,work:https://openalex.org/W7151298938
+Method:local:590791091c2ec209ffc8d30b,Method,"Semantic data integration from heterogeneous, distributed data silos",local,work:https://openalex.org/W3097823912
+DataProblem:local:d29c42410b54329426b73df4,DataProblem,aligning the data models,local,work:https://openalex.org/W3097823912
+Method:local:9a60d74a666fca8a5c00b361,Method,Petagraph,local,work:https://openalex.org/W4405515957
+DataProblem:local:59875141f658f97eeac969cf,DataProblem,integration of multi-omics data,local,work:https://openalex.org/W4405515957
+Method:local:84d75bf93fcec3522de173ca,Method,high-throughput technologies,local,work:https://openalex.org/W3048370693
+DataProblem:local:89c2ac1cf256e8118cc5cfb1,DataProblem,study all the entities together,local,work:https://openalex.org/W3048370693
+Method:local:614a11df614bccbbee266218,Method,radiomics,local,work:https://openalex.org/W3048370693
+DataProblem:local:257366d0d7b7370b33dee12d,DataProblem,microscopic images of the tissue,local,work:https://openalex.org/W3048370693
+Method:local:3e624a433137c8d7a5f633ef,Method,graph database model,local,work:https://openalex.org/W3048370693
+DataProblem:local:1280b444ae517afc0afb6690,DataProblem,store gene expression,local,work:https://openalex.org/W3048370693
+DataProblem:local:5a06e8a062a8d41aa91aba7f,DataProblem,miRNA expression,local,work:https://openalex.org/W3048370693
+DataProblem:local:f32e5f5197f37b569115edd3,DataProblem,DNA methylation,local,work:https://openalex.org/W3048370693
+DataProblem:local:c00985eadc7e752cc2ada3d5,DataProblem,information of the image of tissue slides,local,work:https://openalex.org/W3048370693
+Method:local:7f0de2de41b27fe490b44501,Method,single database implementations,local,work:https://openalex.org/W4410986418
+DataProblem:local:9c7a2bd537a8d3170bc617f5,DataProblem,complex relationship traversals in modern Enterprise Resource Planning (ERP) systems,local,work:https://openalex.org/W4410986418
+Method:local:a1b053f2ba85d57736a21958,Method,Neo4j,local,work:https://openalex.org/W4410986418
+DataProblem:local:e192bbe36c228420dcc18bbb,DataProblem,hierarchical data traversal,local,work:https://openalex.org/W4410986418
+Method:local:4952f65cb8fb039f306236b5,Method,dual database approach,local,work:https://openalex.org/W4410986418
+DataProblem:local:4ba8fdc94dd0fe746bbb0c4f,DataProblem,better resource efficiency,local,work:https://openalex.org/W4410986418
+Method:local:c75f4a34ebf18b41198bde56,Method,Schema Complexity Index,local,work:https://openalex.org/W4410986418
+DataProblem:local:209c2dd7322dc284a922a89e,DataProblem,quantifying database complexity,local,work:https://openalex.org/W4410986418
+Method:local:aa06c5e3e384f9df979390d8,Method,proxy,local,work:https://openalex.org/W3204151456
+Method:local:334e0c44bb5336aaea3d6ddf,Method,lifted from non-graph data sources,local,work:https://openalex.org/W3204151456
+Method:local:91fe1193694012146859fb6d,Method,RML fields,local,work:https://openalex.org/W3201218557
+DataProblem:local:cd5bdb527ff100ca19f8affd,DataProblem,integrate nested data,local,work:https://openalex.org/W3201218557
+Technology:local:fe542d29a54b0b785ae368ea,Technology,heterogeneous graph architecture,local,work:https://openalex.org/W4415002610

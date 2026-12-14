@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Pyramid: A Heterogeneous Data Integration Algorithm Based on Hierarchical Graph\", \"passages\": [{\"p\": 1, \"text\": \"The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"integrating heterogeneous datasets into a unified, semantically consistent format\"}, {\"type\": \"Method\", \"surface\": \"Pyramid\"}, {\"type\": \"DataProblem\", \"surface\": \"schema transformation\"}, {\"type\": \"DataProblem\", \"surface\": \"feature encoding\"}, {\"type\": \"DataProblem\", \"surface\": \"entity matching\"}, {\"type\": \"DataProblem\", \"surface\": \"deduplication\"}, {\"type\": \"DataProblem\", \"surface\": \"mapping retrieval\"}]}, {\"p\": 2, \"text\": \"At its core, a hierarchical graph captures relationships across databases, bridging diverse data sources. We employ a bottom-up encoding strategy, factoring in data context, and a top-down matching mechanism, curbing attribute misalignment across entity types.\", \"mentions\": []}, {\"p\": 3, \"text\": \"Enhanced by the transformer model and contrastive learning, our approach realizes unsupervised feature synthesis, bolstering integration. Extensive experiments and evaluations validate the broad applicability and superior performance of our method across a variety of heterogeneous datasets.\", \"mentions\": []}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:23:14.3926954Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"integrating heterogeneous datasets into a unified, semantically consistent format\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"schema transformation\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"feature encoding\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"entity matching\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"deduplication\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Pyramid\",\n      \"t\": \"mapping retrieval\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4319438300,
+    "load_duration": 6346200,
+    "prompt_eval_count": 755,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 98916000,
+    "eval_count": 225,
+    "eval_duration": 2869824000
+  },
+  "received_at_utc": "2026-12-01T10:23:14.393727+00:00"
+}

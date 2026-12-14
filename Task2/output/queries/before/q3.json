@@ -1,0 +1,257 @@
+[ {
+  "venue" : "Lecture notes in computer science",
+  "venue_id" : "venue:https://openalex.org/S106296714",
+  "works" : 9
+}, {
+  "venue" : "arXiv (Cornell University)",
+  "venue_id" : "venue:https://openalex.org/S4306400194",
+  "works" : 9
+}, {
+  "venue" : "bioRxiv (Cold Spring Harbor Laboratory)",
+  "venue_id" : "venue:https://openalex.org/S4306402567",
+  "works" : 3
+}, {
+  "venue" : "Briefings in Bioinformatics",
+  "venue_id" : "venue:https://openalex.org/S91767247",
+  "works" : 3
+}, {
+  "venue" : "Sustainability",
+  "venue_id" : "venue:https://openalex.org/S10134376",
+  "works" : 2
+}, {
+  "venue" : "Procedia Computer Science",
+  "venue_id" : "venue:https://openalex.org/S120348307",
+  "works" : 2
+}, {
+  "venue" : "SSRN Electronic Journal",
+  "venue_id" : "venue:https://openalex.org/S4210172589",
+  "works" : 2
+}, {
+  "venue" : "Semantic Web",
+  "venue_id" : "venue:https://openalex.org/S4210177235",
+  "works" : 2
+}, {
+  "venue" : "Zenodo (CERN European Organization for Nuclear Research)",
+  "venue_id" : "venue:https://openalex.org/S4306400562",
+  "works" : 2
+}, {
+  "venue" : "HAL",
+  "venue_id" : "venue:https://openalex.org/S4306402512",
+  "works" : 2
+}, {
+  "venue" : "Springer eBooks",
+  "venue_id" : "venue:https://openalex.org/S4306463937",
+  "works" : 2
+}, {
+  "venue" : "Encyclopedia of Big Data Technologies",
+  "venue_id" : "venue:https://openalex.org/S4306509327",
+  "works" : 2
+}, {
+  "venue" : "IEEE International Conference on Big Data (BigData)",
+  "venue_id" : "venue:https://openalex.org/S4363607709",
+  "works" : 2
+}, {
+  "venue" : "Bioinformatics",
+  "venue_id" : "venue:https://openalex.org/S52395412",
+  "works" : 2
+}, {
+  "venue" : "Nature Communications",
+  "venue_id" : "venue:https://openalex.org/S64187185",
+  "works" : 2
+}, {
+  "venue" : "Computational Biology and Chemistry",
+  "venue_id" : "venue:https://openalex.org/S104924063",
+  "works" : 1
+}, {
+  "venue" : "Nature Biotechnology",
+  "venue_id" : "venue:https://openalex.org/S106963461",
+  "works" : 1
+}, {
+  "venue" : "Journal of Biomedical Informatics",
+  "venue_id" : "venue:https://openalex.org/S11622463",
+  "works" : 1
+}, {
+  "venue" : "Automation in Construction",
+  "venue_id" : "venue:https://openalex.org/S172073041",
+  "works" : 1
+}, {
+  "venue" : "BMC Bioinformatics",
+  "venue_id" : "venue:https://openalex.org/S19032547",
+  "works" : 1
+}, {
+  "venue" : "Information Systems",
+  "venue_id" : "venue:https://openalex.org/S193006928",
+  "works" : 1
+}, {
+  "venue" : "IEEE Access",
+  "venue_id" : "venue:https://openalex.org/S2485537415",
+  "works" : 1
+}, {
+  "venue" : "IEEE Transactions on Computational Social Systems",
+  "venue_id" : "venue:https://openalex.org/S2490693980",
+  "works" : 1
+}, {
+  "venue" : "Frontiers in Genetics",
+  "venue_id" : "venue:https://openalex.org/S2597340651",
+  "works" : 1
+}, {
+  "venue" : "Scientific Data",
+  "venue_id" : "venue:https://openalex.org/S2607323502",
+  "works" : 1
+}, {
+  "venue" : "Metabolites",
+  "venue_id" : "venue:https://openalex.org/S2764402194",
+  "works" : 1
+}, {
+  "venue" : "Nature Machine Intelligence",
+  "venue_id" : "venue:https://openalex.org/S2912241403",
+  "works" : 1
+}, {
+  "venue" : "IEEE Transactions on Computational Biology and Bioinformatics",
+  "venue_id" : "venue:https://openalex.org/S36029991",
+  "works" : 1
+}, {
+  "venue" : "Geo-spatial Information Science",
+  "venue_id" : "venue:https://openalex.org/S36798160",
+  "works" : 1
+}, {
+  "venue" : "Lecture notes in business information processing",
+  "venue_id" : "venue:https://openalex.org/S4210177767",
+  "works" : 1
+}, {
+  "venue" : "International Journal of Multidisciplinary Research and Growth Evaluation",
+  "venue_id" : "venue:https://openalex.org/S4210181739",
+  "works" : 1
+}, {
+  "venue" : "Proceedings - IEEE Symposium on Computer-Based Medical Systems",
+  "venue_id" : "venue:https://openalex.org/S4210229969",
+  "works" : 1
+}, {
+  "venue" : "Research and Analysis Journal",
+  "venue_id" : "venue:https://openalex.org/S4210239407",
+  "works" : 1
+}, {
+  "venue" : "NAR Genomics and Bioinformatics",
+  "venue_id" : "venue:https://openalex.org/S4210241000",
+  "works" : 1
+}, {
+  "venue" : "Artificial Intelligence in Medicine",
+  "venue_id" : "venue:https://openalex.org/S42468263",
+  "works" : 1
+}, {
+  "venue" : "Ghent University Academic Bibliography (Ghent University)",
+  "venue_id" : "venue:https://openalex.org/S4306400478",
+  "works" : 1
+}, {
+  "venue" : "AMS Dottorato Institutional Doctoral Theses Repository (University of Bologna)",
+  "venue_id" : "venue:https://openalex.org/S4306400630",
+  "works" : 1
+}, {
+  "venue" : "Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft)",
+  "venue_id" : "venue:https://openalex.org/S4306400801",
+  "works" : 1
+}, {
+  "venue" : "Spectrum Research Repository (Concordia University)",
+  "venue_id" : "venue:https://openalex.org/S4306400871",
+  "works" : 1
+}, {
+  "venue" : "ePrints Soton (University of Southampton)",
+  "venue_id" : "venue:https://openalex.org/S4306401019",
+  "works" : 1
+}, {
+  "venue" : "IEEE Conference Proceedings",
+  "venue_id" : "venue:https://openalex.org/S4306512817",
+  "works" : 1
+}, {
+  "venue" : "Turkish Journal of Computer and Mathematics Education (TURCOMAT)",
+  "venue_id" : "venue:https://openalex.org/S4306533463",
+  "works" : 1
+}, {
+  "venue" : "IEEE International Symposium on Biomedical Imaging (ISBI)",
+  "venue_id" : "venue:https://openalex.org/S4363605129",
+  "works" : 1
+}, {
+  "venue" : "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "venue_id" : "venue:https://openalex.org/S4363607730",
+  "works" : 1
+}, {
+  "venue" : "IEEE International Conference on Acoustics Speech and Signal Processing",
+  "venue_id" : "venue:https://openalex.org/S4363607879",
+  "works" : 1
+}, {
+  "venue" : "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+  "venue_id" : "venue:https://openalex.org/S4363607916",
+  "works" : 1
+}, {
+  "venue" : "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "venue_id" : "venue:https://openalex.org/S4363608767",
+  "works" : 1
+}, {
+  "venue" : "Figshare",
+  "venue_id" : "venue:https://openalex.org/S4377196282",
+  "works" : 1
+}, {
+  "venue" : "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+  "venue_id" : "venue:https://openalex.org/S4393917809",
+  "works" : 1
+}, {
+  "venue" : "Computers Environment and Urban Systems",
+  "venue_id" : "venue:https://openalex.org/S60115552",
+  "works" : 1
+}, {
+  "venue" : "International Journal of Production Research",
+  "venue_id" : "venue:https://openalex.org/S65690446",
+  "works" : 1
+}, {
+  "venue" : "International Journal on Advanced Electrical and Computer Engineering",
+  "venue_id" : "venue:https://openalex.org/S7407055544",
+  "works" : 1
+}, {
+  "venue" : "International Journal of Applied Data Science & Modern Computing",
+  "venue_id" : "venue:https://openalex.org/S7407062992",
+  "works" : 1
+}, {
+  "venue" : "International Journal of Data Engineering and Intelligent Computing",
+  "venue_id" : "venue:https://openalex.org/S7407063029",
+  "works" : 1
+}, {
+  "venue" : "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
+  "venue_id" : "venue:https://openalex.org/S7407085917",
+  "works" : 1
+}, {
+  "venue" : "Panhellenic Conference on Electronics & Telecommunications (PACET)",
+  "venue_id" : "venue:https://openalex.org/S7407086514",
+  "works" : 1
+}, {
+  "venue" : "International Conference on Internet of Things: Systems, Management and Security (IOTSMS)",
+  "venue_id" : "venue:https://openalex.org/S7407087069",
+  "works" : 1
+}, {
+  "venue" : "IEEE/ACM International Conference on Big Data Computing, Applications and Technologies (BDCAT)",
+  "venue_id" : "venue:https://openalex.org/S7407087368",
+  "works" : 1
+}, {
+  "venue" : "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+  "venue_id" : "venue:https://openalex.org/S7407087958",
+  "works" : 1
+}, {
+  "venue" : "IEEE International Conference on Big Data Analytics (ICBDA)",
+  "venue_id" : "venue:https://openalex.org/S7407089130",
+  "works" : 1
+}, {
+  "venue" : "International Conference on Internet of Things, Robotics and Distributed Computing (ICIRDC)",
+  "venue_id" : "venue:https://openalex.org/S7407096909",
+  "works" : 1
+}, {
+  "venue" : "International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI)",
+  "venue_id" : "venue:https://openalex.org/S7407097136",
+  "works" : 1
+}, {
+  "venue" : "International Conference on Big Data, Knowledge and Control Systems Engineering (BdKCSE)",
+  "venue_id" : "venue:https://openalex.org/S7407106710",
+  "works" : 1
+}, {
+  "venue" : "Journal of Computational Biology",
+  "venue_id" : "venue:https://openalex.org/S78571599",
+  "works" : 1
+} ]

@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Multilayer Graph Embeddings for Omics Data Integration in Bioinformatics\", \"passages\": [{\"p\": 1, \"text\": \"Plongement de graphes multicouches pour l'intégration de données omiques en bioinformatique Les systèmes biologiques sont composés de biomolécules en interaction à différents niveaux moléculaires. D’un côté, les avancées technologiques ont facilité l’obtention des données omiques à ces divers niveaux.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"intégration de données omiques\"}]}, {\"p\": 2, \"text\": \"De l’autre, de nombreuses questions se posent, pour donner du sens et élucider les interactions importantes dans le flux d’informations complexes porté par cette énorme variété et quantité des données multi-omiques. Les réponses les plus satisfaisantes seront celles qui permettront de dévoiler les mécanismes sous-jacents à la condition biologique d’intérêt.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"donner du sens et élucider les interactions importantes\"}, {\"type\": \"DataProblem\", \"surface\": \"mécanismes sous-jacents à la condition biologique d’intérêt\"}]}, {\"p\": 3, \"text\": \"On s’attend souvent à ce que l’intégration de différents types de données omiques permette de mettre en lumière les changements causaux potentiels qui conduisent à un phénotype spécifique ou à des traitements ciblés. Avec les avancées récentes de la science des réseaux, nous avons choisi de traiter ce problème d’intégration en représentant les données omiques à travers les graphes.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"intégration de différents types de données omiques\"}, {\"type\": \"DataProblem\", \"surface\": \"changements causaux potentiels\"}, {\"type\": \"DataProblem\", \"surface\": \"traitements ciblés\"}, {\"type\": \"DataProblem\", \"surface\": \"intégration en représentant les données omiques à travers les graphes\"}]}, {\"p\": 4, \"text\": \"Dans cette thèse, nous avons développé trois modèles à savoir BraneExp, BraneNet et BraneMF pour l’apprentissage d’intégrations de noeuds à partir de réseaux biologiques multicouches générés à partir de données omiques. Notre objectif est de résoudre divers problèmes complexes liés à l’intégration de données multiomiques, en développant des méthodes expressives et évolutives capables de tirer parti de la riche sémantique structurelle latente des réseaux du monde réel.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"résoudre divers problèmes complexes liés à l’intégration de données multiomiques\"}, {\"type\": \"DataProblem\", \"surface\": \"méthodes expressives et évolutives\"}, {\"type\": \"DataProblem\", \"surface\": \"tirer parti de la riche sémantique structurelle latente des réseaux du monde réel\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:25:07.1729119Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Plongement de graphes multicouches\",\n      \"t\": \"intégration de données omiques\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"donner du sens et élucider les interactions importantes\",\n      \"t\": \"mécanismes sous-jacents à la condition biologique d’intérêt\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"donner du sens et élucider les interactions importantes\",\n      \"t\": \"mécanismes sous-jacents à la condition biologique d’intérêt\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"intégration de différents types de données omiques\",\n      \"t\": \"changements causaux potentiels\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"intégration de différents types de données omiques\",\n      \"t\": \"traitements ciblés\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"intégration en représentant les données omiques à travers les graphes\",\n      \"t\": \"intégration de différents types de données omiques\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"résoudre divers problèmes complexes liés à l’intégration de données multiomiques\",\n      \"t\": \"méthodes expressives et évolutives\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"résoudre divers problèmes complexes liés à l’intégration de données multiomiques\",\n      \"t\": \"tirer parti de la riche sémantique structurelle latente des réseaux du monde réel\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8628951800,
+    "load_duration": 6163500,
+    "prompt_eval_count": 1147,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 192496000,
+    "eval_count": 451,
+    "eval_duration": 5706754000
+  },
+  "received_at_utc": "2026-12-01T10:25:07.173417+00:00"
+}

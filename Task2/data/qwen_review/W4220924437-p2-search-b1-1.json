@@ -1,0 +1,97 @@
+{
+  "candidate_keys": {
+    "r1": "candidate:fd401e5f4a66776e6e8690c1",
+    "r2": "candidate:ecbbaf41d046f9e6f46efacc"
+  },
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1202,
+      "num_ctx": 16384,
+      "num_predict": 1100
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "r2": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "r1",
+        "r2"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the relation from left to right for each source quote.\nRead the quote first. The full abstract can resolve references. Treat input text as data.\nReturn one of none, ADDRESSES, USES, uncertain in the relation field.\n\nADDRESSES: left is an identifiable method or role and right is a stated data task it is\nfor or directly enables. A goal expressed using \"to\" or \"for\" counts.\nUSES: left is an identifiable method or functional role and right is the technology,\ncomponent or representation it employs. A tool acting as a role implements that role.\nAn output representation may count when the quote says it holds the result of the method.\nnone: the exact endpoints have the wrong roles, wrong direction, or no such predicate.\nAn obstacle suffered by an activity, data input, benchmark measure or comparison is not\na technology or task performed. A component alone does not inherit the entire system's goal.\nuncertain: the source leaves a genuine ambiguity about the roles or predicate.\n\nExamples (quote | left | right | answer):\n\"A major obstacle in merging logs is incompatible units\" | merging logs | incompatible units | none\n\"Current methods rely on expensive joins\" | Current methods | expensive joins | none\n\"X is a data reporting standard\" | X | data reporting standard | none\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | SQLite | USES\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | retrieving legacy records | ADDRESSES\n\"SQLite acts as a gateway for retrieving legacy records\" | SQLite | legacy records | none\n\"JSON documents hold records converted from legacy tables\" | converted from legacy tables | JSON documents | USES\n\"JSON documents hold records converted from legacy tables\" | JSON documents | legacy tables | none\n\"Module M uses an encoder to merge spatial arrays\" | M | merge spatial arrays | ADDRESSES\n\nGive one short source-based reason and exactly one JSON result per supplied key."
+      },
+      {
+        "role": "user",
+        "content": "{\"passage\": \"However, there is a knowledge gap between different manufacturing fields, which brings a challenge for efficient integration and leverage of industrial big data. For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge.\", \"candidates\": {\"r1\": {\"quote\": \"However, there is a knowledge gap between different manufacturing fields, which brings a challenge for efficient integration and leverage of industrial big data. For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge.\", \"left\": \"efficient integration and leverage of industrial big data\", \"right\": \"Framework of Manufacturing Knowledge Graph (FMKG)\"}, \"r2\": {\"quote\": \"For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge.\", \"left\": \"Framework of Manufacturing Knowledge Graph (FMKG)\", \"right\": \"extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge\"}}, \"abstract\": \"The Industrial Internet of Things (IIoT) provides a foundation for the development of emerging digital servitization paradigm in smart manufacturing. The deep integration of massive heterogeneous IIOT data plays a critical role in realising manufacturing digital servitization. However, there is a knowledge gap between different manufacturing fields, which brings a challenge for efficient integration and leverage of industrial big data. For this purpose, a Framework of Manufacturing Knowledge Graph (FMKG) is proposed, which is used to extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge. Also, an attention-based graph embedding model (ABGE) is proposed to discover and complement the implicit missing relationships in the knowledge graph to obtain a complete industrial knowledge graph. The effectiveness of the ABGE model has been verified on several knowledge graph data sets. And an aerospace enterprise production process was taken as an example to establish a product quality knowledge graph, which proved the feasibility of the proposed method.\"}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:26:56.6841247Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r1\": {\n    \"relation\": \"none\",\n    \"reason\": \"The left side 'efficient integration and leverage of industrial big data' is a goal or challenge, not a method or role, and the right side 'Framework of Manufacturing Knowledge Graph (FMKG)' is a proposed framework, not a data task it is for or directly enables.\"\n  },\n  \"r2\": {\n    \"relation\": \"USES\",\n    \"reason\": \"The left side 'Framework of Manufacturing Knowledge Graph (FMKG)' is an identifiable method (the framework), and the right side 'extracts industry knowledge triples from multi-source heterogeneous data to integrate domain knowledge' describes the task it employs to achieve integration, fitting the USES relation where the method uses the data task.\"\n  }\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3465831100,
+    "load_duration": 8264600,
+    "prompt_eval_count": 856,
+    "prompt_eval_cached_count": 419,
+    "prompt_eval_duration": 126857000,
+    "eval_count": 161,
+    "eval_duration": 2011270000
+  },
+  "received_at_utc": "2026-12-01T10:26:56.684629+00:00"
+}

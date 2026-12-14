@@ -1,0 +1,1942 @@
+{
+  "relation_search": {
+    "new_relations": {
+      "ADDRESSES": 294,
+      "USES": 41
+    },
+    "duplicates": 20,
+    "rejections": 153
+  },
+  "candidate_counts": {
+    "initial": 84,
+    "combined": 419,
+    "accepted_by_source_review": 207,
+    "graph_linked": 198
+  },
+  "stages": {
+    "initial_extraction": {
+      "detection": {
+        "entities": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 44,
+          "precision": 0.3181818181818182,
+          "recall": 0.2413793103448276,
+          "F1": 0.27450980392156865
+        },
+        "USES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ADDRESSES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 10,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "domain_relationships": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 11,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "DISCUSSES": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 44,
+          "precision": 0.3181818181818182,
+          "recall": 0.2413793103448276,
+          "F1": 0.27450980392156865
+        },
+        "all_relationships": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 55,
+          "precision": 0.3181818181818182,
+          "recall": 0.2028985507246377,
+          "F1": 0.24778761061946902
+        }
+      },
+      "matched_reference_relations": [],
+      "missed_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3170986249-p2",
+            "type": "Method",
+            "start": 0,
+            "end": 7,
+            "surface": "MOGONET",
+            "identity": "MOGONET"
+          },
+          "target": {
+            "passage_id": "W3170986249-p2",
+            "type": "DataProblem",
+            "start": 100,
+            "end": 131,
+            "surface": "multi-omics data classification",
+            "identity": "Multi-omics data classification"
+          },
+          "quote": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification",
+          "quote_start": 0,
+          "quote_end": 131
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 366,
+            "end": 392,
+            "surface": "model scientific questions",
+            "identity": "Modeling scientific questions"
+          },
+          "quote": "(middle-out) approach to model scientific questions",
+          "quote_start": 341,
+          "quote_end": 392
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4380088341-p2",
+            "type": "Method",
+            "start": 172,
+            "end": 196,
+            "surface": "virtual data integration",
+            "identity": "Virtual data integration"
+          },
+          "target": {
+            "passage_id": "W4380088341-p2",
+            "type": "DataProblem",
+            "start": 212,
+            "end": 247,
+            "surface": "fast and on-demand data exploration",
+            "identity": "On-demand data exploration"
+          },
+          "quote": "virtual data integration systems enable fast and on-demand data exploration",
+          "quote_start": 172,
+          "quote_end": 247
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 196,
+            "end": 226,
+            "surface": "heterogeneous data integration",
+            "identity": "Heterogeneous-source integration"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration",
+          "quote_start": 157,
+          "quote_end": 226
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 239,
+            "end": 260,
+            "surface": "schema transformation",
+            "identity": "Schema transformation"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation",
+          "quote_start": 157,
+          "quote_end": 260
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 262,
+            "end": 278,
+            "surface": "feature encoding",
+            "identity": "Feature encoding"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding",
+          "quote_start": 157,
+          "quote_end": 278
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 280,
+            "end": 295,
+            "surface": "entity matching",
+            "identity": "Entity matching task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching",
+          "quote_start": 157,
+          "quote_end": 295
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 297,
+            "end": 310,
+            "surface": "deduplication",
+            "identity": "Duplicate removal task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication",
+          "quote_start": 157,
+          "quote_end": 310
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 316,
+            "end": 333,
+            "surface": "mapping retrieval",
+            "identity": "Mapping retrieval"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval",
+          "quote_start": 157,
+          "quote_end": 333
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 0,
+            "end": 35,
+            "surface": "The Data Distillery Knowledge Graph",
+            "identity": "Data Distillery Knowledge Graph framework"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains",
+            "identity": "Cross-domain biomedical data integration and querying"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains",
+          "quote_start": 0,
+          "quote_end": 129
+        },
+        {
+          "type": "USES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "Technology",
+            "start": 176,
+            "end": 192,
+            "surface": "small ontologies",
+            "identity": "Ontology"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach",
+          "quote_start": 170,
+          "quote_end": 362
+        }
+      ],
+      "incorrect_domain_relationships": []
+    },
+    "after_relation_search": {
+      "detection": {
+        "entities": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "USES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ADDRESSES": {
+          "TP": 5,
+          "FP": 15,
+          "FN": 5,
+          "precision": 0.25,
+          "recall": 0.5,
+          "F1": 0.3333333333333333
+        },
+        "domain_relationships": {
+          "TP": 5,
+          "FP": 15,
+          "FN": 6,
+          "precision": 0.25,
+          "recall": 0.45454545454545453,
+          "F1": 0.3225806451612903
+        },
+        "DISCUSSES": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "all_relationships": {
+          "TP": 19,
+          "FP": 56,
+          "FN": 50,
+          "precision": 0.25333333333333335,
+          "recall": 0.2753623188405797,
+          "F1": 0.2638888888888889
+        }
+      },
+      "matched_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 239,
+            "end": 260,
+            "surface": "schema transformation",
+            "identity": "Schema transformation"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation",
+          "quote_start": 157,
+          "quote_end": 260
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 262,
+            "end": 278,
+            "surface": "feature encoding",
+            "identity": "Feature encoding"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding",
+          "quote_start": 157,
+          "quote_end": 278
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 280,
+            "end": 295,
+            "surface": "entity matching",
+            "identity": "Entity matching task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching",
+          "quote_start": 157,
+          "quote_end": 295
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 297,
+            "end": 310,
+            "surface": "deduplication",
+            "identity": "Duplicate removal task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication",
+          "quote_start": 157,
+          "quote_end": 310
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 316,
+            "end": 333,
+            "surface": "mapping retrieval",
+            "identity": "Mapping retrieval"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval",
+          "quote_start": 157,
+          "quote_end": 333
+        }
+      ],
+      "missed_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3170986249-p2",
+            "type": "Method",
+            "start": 0,
+            "end": 7,
+            "surface": "MOGONET",
+            "identity": "MOGONET"
+          },
+          "target": {
+            "passage_id": "W3170986249-p2",
+            "type": "DataProblem",
+            "start": 100,
+            "end": 131,
+            "surface": "multi-omics data classification",
+            "identity": "Multi-omics data classification"
+          },
+          "quote": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification",
+          "quote_start": 0,
+          "quote_end": 131
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 366,
+            "end": 392,
+            "surface": "model scientific questions",
+            "identity": "Modeling scientific questions"
+          },
+          "quote": "(middle-out) approach to model scientific questions",
+          "quote_start": 341,
+          "quote_end": 392
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4380088341-p2",
+            "type": "Method",
+            "start": 172,
+            "end": 196,
+            "surface": "virtual data integration",
+            "identity": "Virtual data integration"
+          },
+          "target": {
+            "passage_id": "W4380088341-p2",
+            "type": "DataProblem",
+            "start": 212,
+            "end": 247,
+            "surface": "fast and on-demand data exploration",
+            "identity": "On-demand data exploration"
+          },
+          "quote": "virtual data integration systems enable fast and on-demand data exploration",
+          "quote_start": 172,
+          "quote_end": 247
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 196,
+            "end": 226,
+            "surface": "heterogeneous data integration",
+            "identity": "Heterogeneous-source integration"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration",
+          "quote_start": 157,
+          "quote_end": 226
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 0,
+            "end": 35,
+            "surface": "The Data Distillery Knowledge Graph",
+            "identity": "Data Distillery Knowledge Graph framework"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains",
+            "identity": "Cross-domain biomedical data integration and querying"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains",
+          "quote_start": 0,
+          "quote_end": 129
+        },
+        {
+          "type": "USES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "Technology",
+            "start": 176,
+            "end": 192,
+            "surface": "small ontologies",
+            "identity": "Ontology"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach",
+          "quote_start": 170,
+          "quote_end": 362
+        }
+      ],
+      "incorrect_domain_relationships": [
+        {
+          "id": "candidate:17ef9e4ee413cf41a10d4856",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W2996825971-p3",
+            "type": "Method",
+            "start": 53,
+            "end": 106,
+            "surface": "access, query, interlink, and retrieve those datasets"
+          },
+          "target": {
+            "passage_id": "W2996825971-p3",
+            "type": "DataProblem",
+            "start": 200,
+            "end": 221,
+            "surface": "blockchain technology"
+          },
+          "quote": "This includes providing efficient and direct ways to access, query, interlink, and retrieve those datasets. The absence of such solutions imposes many hindrances to make use of the full extent of the blockchain technology.",
+          "quote_start": 0,
+          "quote_end": 222,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:879d64878a51a7197093ac9a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3009561616-p1",
+            "type": "Method",
+            "start": 17,
+            "end": 35,
+            "surface": "Smart Data Service"
+          },
+          "target": {
+            "passage_id": "W3009561616-p1",
+            "type": "DataProblem",
+            "start": 242,
+            "end": 369,
+            "surface": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph"
+          },
+          "quote": "In this paper, a Smart Data Service, based on Semantic Web technology is introduced, which supports the control engineer during the data-driven model development process by enabling enhanced data analysis. As a perquisite for such a service, sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph.",
+          "quote_start": 0,
+          "quote_end": 370,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:0743af1ff06014e86c53f823",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 67,
+            "end": 168,
+            "surface": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions"
+          },
+          "quote": "An extremely powerful and efficient use for Knowledge Graphs is to unite well-understood domains of knowledge alongside novel and specific business/scientific questions. Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 0,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:842dc6f26c919b4bf619fad3",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 255,
+            "end": 296,
+            "surface": "tactical scientific questions (bottom-up)"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 170,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:04262dcc24b7f2087d442ec8",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 300,
+            "end": 353,
+            "surface": "common taxonomies and reference datasets (middle-out)"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 170,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:296edc5247f65e7cba724ec4",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 408,
+            "end": 441,
+            "surface": "enterprise master data strategies"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 170,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:8e61ef04b4e583dbe790d987",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4288421632-p4",
+            "type": "Method",
+            "start": 30,
+            "end": 44,
+            "surface": "proposed model"
+          },
+          "target": {
+            "passage_id": "W4288421632-p4",
+            "type": "DataProblem",
+            "start": 112,
+            "end": 158,
+            "surface": "extract useful knowledge from multi-omics data"
+          },
+          "quote": "Our findings suggest that the proposed model is highly queryable and provides a critical analytical platform to extract useful knowledge from multi-omics data.",
+          "quote_start": 0,
+          "quote_end": 159,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:4397e169e248d1c86299d480",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4389297535-p2",
+            "type": "Method",
+            "start": 92,
+            "end": 121,
+            "surface": "associations between entities"
+          },
+          "target": {
+            "passage_id": "W4389297535-p2",
+            "type": "DataProblem",
+            "start": 250,
+            "end": 271,
+            "surface": "graph-structured data"
+          },
+          "quote": "In addition to multiple datatypes, networks are important to store information representing associations between entities such as genes of a protein-protein interaction network and authors of a citation network. Recently, some advanced approaches to graph-structured data leverage node associations and features simultaneously, called Graph Neural Network (GNN), but they have limitations for integrative approaches.",
+          "quote_start": 0,
+          "quote_end": 416,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:2698d8643b812b1be93f8807",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 61,
+            "end": 142,
+            "surface": "integrating heterogeneous datasets into a unified, semantically consistent format"
+          },
+          "quote": "The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval.",
+          "quote_start": 0,
+          "quote_end": 334,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:5fa2cf73382c7157e040617a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4405385397-p1",
+            "type": "Method",
+            "start": 9,
+            "end": 48,
+            "surface": "Integrating multi-omic single-cell data"
+          },
+          "target": {
+            "passage_id": "W4405385397-p1",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 144,
+            "surface": "identifying specialized subpopulations"
+          },
+          "quote": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations.",
+          "quote_start": 0,
+          "quote_end": 145,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:4ce76a3452224b531724f726",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4405385397-p1",
+            "type": "Method",
+            "start": 9,
+            "end": 48,
+            "surface": "Integrating multi-omic single-cell data"
+          },
+          "target": {
+            "passage_id": "W4405385397-p1",
+            "type": "DataProblem",
+            "start": 240,
+            "end": 280,
+            "surface": "complex relationships between modalities"
+          },
+          "quote": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations. However, achieving both explainable and expressive integration remains challenging due to the complex relationships between modalities.",
+          "quote_start": 0,
+          "quote_end": 281,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:d403029239293ea067db4558",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 4,
+            "end": 42,
+            "surface": "Data Distillery Knowledge Graph (DDKG)"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains.",
+          "quote_start": 0,
+          "quote_end": 130,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:dfc098ef984854b7c7d81162",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 4,
+            "end": 42,
+            "surface": "Data Distillery Knowledge Graph (DDKG)"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 189,
+            "end": 211,
+            "surface": "translational research"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains. Built for the NIH Common Fund Data Ecosystem, it supports translational research by linking clinical and experimental datasets in a unified graph model.",
+          "quote_start": 0,
+          "quote_end": 283,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:09173eccda8506fd50c7bd74",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W7171384761-p3",
+            "type": "Method",
+            "start": 37,
+            "end": 95,
+            "surface": "dynamically updated, analyzed, and visualized in real-time"
+          },
+          "target": {
+            "passage_id": "W7171384761-p3",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 137,
+            "surface": "advanced analytics capabilities"
+          },
+          "quote": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities.",
+          "quote_start": 0,
+          "quote_end": 138,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:cd7d9abd92def6bca961e236",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W7171384761-p3",
+            "type": "Method",
+            "start": 37,
+            "end": 95,
+            "surface": "dynamically updated, analyzed, and visualized in real-time"
+          },
+          "target": {
+            "passage_id": "W7171384761-p3",
+            "type": "DataProblem",
+            "start": 287,
+            "end": 316,
+            "surface": "dynamic and evolving datasets"
+          },
+          "quote": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities. We also explore use cases from industries such as social networks, fraud detection, and IoT, demonstrating the value of graph databases in handling dynamic and evolving datasets.",
+          "quote_start": 0,
+          "quote_end": 317,
+          "origin": "relation_search"
+        }
+      ]
+    },
+    "after_source_review": {
+      "detection": {
+        "entities": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "USES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ADDRESSES": {
+          "TP": 3,
+          "FP": 9,
+          "FN": 7,
+          "precision": 0.25,
+          "recall": 0.3,
+          "F1": 0.2727272727272727
+        },
+        "domain_relationships": {
+          "TP": 3,
+          "FP": 9,
+          "FN": 8,
+          "precision": 0.25,
+          "recall": 0.2727272727272727,
+          "F1": 0.2608695652173913
+        },
+        "DISCUSSES": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "all_relationships": {
+          "TP": 17,
+          "FP": 50,
+          "FN": 52,
+          "precision": 0.2537313432835821,
+          "recall": 0.2463768115942029,
+          "F1": 0.25
+        }
+      },
+      "matched_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 280,
+            "end": 295,
+            "surface": "entity matching",
+            "identity": "Entity matching task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching",
+          "quote_start": 157,
+          "quote_end": 295
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 297,
+            "end": 310,
+            "surface": "deduplication",
+            "identity": "Duplicate removal task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication",
+          "quote_start": 157,
+          "quote_end": 310
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 316,
+            "end": 333,
+            "surface": "mapping retrieval",
+            "identity": "Mapping retrieval"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval",
+          "quote_start": 157,
+          "quote_end": 333
+        }
+      ],
+      "missed_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3170986249-p2",
+            "type": "Method",
+            "start": 0,
+            "end": 7,
+            "surface": "MOGONET",
+            "identity": "MOGONET"
+          },
+          "target": {
+            "passage_id": "W3170986249-p2",
+            "type": "DataProblem",
+            "start": 100,
+            "end": 131,
+            "surface": "multi-omics data classification",
+            "identity": "Multi-omics data classification"
+          },
+          "quote": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification",
+          "quote_start": 0,
+          "quote_end": 131
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 366,
+            "end": 392,
+            "surface": "model scientific questions",
+            "identity": "Modeling scientific questions"
+          },
+          "quote": "(middle-out) approach to model scientific questions",
+          "quote_start": 341,
+          "quote_end": 392
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4380088341-p2",
+            "type": "Method",
+            "start": 172,
+            "end": 196,
+            "surface": "virtual data integration",
+            "identity": "Virtual data integration"
+          },
+          "target": {
+            "passage_id": "W4380088341-p2",
+            "type": "DataProblem",
+            "start": 212,
+            "end": 247,
+            "surface": "fast and on-demand data exploration",
+            "identity": "On-demand data exploration"
+          },
+          "quote": "virtual data integration systems enable fast and on-demand data exploration",
+          "quote_start": 172,
+          "quote_end": 247
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 196,
+            "end": 226,
+            "surface": "heterogeneous data integration",
+            "identity": "Heterogeneous-source integration"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration",
+          "quote_start": 157,
+          "quote_end": 226
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 239,
+            "end": 260,
+            "surface": "schema transformation",
+            "identity": "Schema transformation"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation",
+          "quote_start": 157,
+          "quote_end": 260
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 262,
+            "end": 278,
+            "surface": "feature encoding",
+            "identity": "Feature encoding"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding",
+          "quote_start": 157,
+          "quote_end": 278
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 0,
+            "end": 35,
+            "surface": "The Data Distillery Knowledge Graph",
+            "identity": "Data Distillery Knowledge Graph framework"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains",
+            "identity": "Cross-domain biomedical data integration and querying"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains",
+          "quote_start": 0,
+          "quote_end": 129
+        },
+        {
+          "type": "USES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "Technology",
+            "start": 176,
+            "end": 192,
+            "surface": "small ontologies",
+            "identity": "Ontology"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach",
+          "quote_start": 170,
+          "quote_end": 362
+        }
+      ],
+      "incorrect_domain_relationships": [
+        {
+          "id": "candidate:17ef9e4ee413cf41a10d4856",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W2996825971-p3",
+            "type": "Method",
+            "start": 53,
+            "end": 106,
+            "surface": "access, query, interlink, and retrieve those datasets"
+          },
+          "target": {
+            "passage_id": "W2996825971-p3",
+            "type": "DataProblem",
+            "start": 200,
+            "end": 221,
+            "surface": "blockchain technology"
+          },
+          "quote": "This includes providing efficient and direct ways to access, query, interlink, and retrieve those datasets. The absence of such solutions imposes many hindrances to make use of the full extent of the blockchain technology.",
+          "quote_start": 0,
+          "quote_end": 222,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:879d64878a51a7197093ac9a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3009561616-p1",
+            "type": "Method",
+            "start": 17,
+            "end": 35,
+            "surface": "Smart Data Service"
+          },
+          "target": {
+            "passage_id": "W3009561616-p1",
+            "type": "DataProblem",
+            "start": 242,
+            "end": 369,
+            "surface": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph"
+          },
+          "quote": "In this paper, a Smart Data Service, based on Semantic Web technology is introduced, which supports the control engineer during the data-driven model development process by enabling enhanced data analysis. As a perquisite for such a service, sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph.",
+          "quote_start": 0,
+          "quote_end": 370,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:0743af1ff06014e86c53f823",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 67,
+            "end": 168,
+            "surface": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions"
+          },
+          "quote": "An extremely powerful and efficient use for Knowledge Graphs is to unite well-understood domains of knowledge alongside novel and specific business/scientific questions. Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 0,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:296edc5247f65e7cba724ec4",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 408,
+            "end": 441,
+            "surface": "enterprise master data strategies"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 170,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:8e61ef04b4e583dbe790d987",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4288421632-p4",
+            "type": "Method",
+            "start": 30,
+            "end": 44,
+            "surface": "proposed model"
+          },
+          "target": {
+            "passage_id": "W4288421632-p4",
+            "type": "DataProblem",
+            "start": 112,
+            "end": 158,
+            "surface": "extract useful knowledge from multi-omics data"
+          },
+          "quote": "Our findings suggest that the proposed model is highly queryable and provides a critical analytical platform to extract useful knowledge from multi-omics data.",
+          "quote_start": 0,
+          "quote_end": 159,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:2698d8643b812b1be93f8807",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 61,
+            "end": 142,
+            "surface": "integrating heterogeneous datasets into a unified, semantically consistent format"
+          },
+          "quote": "The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval.",
+          "quote_start": 0,
+          "quote_end": 334,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:5fa2cf73382c7157e040617a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4405385397-p1",
+            "type": "Method",
+            "start": 9,
+            "end": 48,
+            "surface": "Integrating multi-omic single-cell data"
+          },
+          "target": {
+            "passage_id": "W4405385397-p1",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 144,
+            "surface": "identifying specialized subpopulations"
+          },
+          "quote": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations.",
+          "quote_start": 0,
+          "quote_end": 145,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:d403029239293ea067db4558",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 4,
+            "end": 42,
+            "surface": "Data Distillery Knowledge Graph (DDKG)"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains.",
+          "quote_start": 0,
+          "quote_end": 130,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:09173eccda8506fd50c7bd74",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W7171384761-p3",
+            "type": "Method",
+            "start": 37,
+            "end": 95,
+            "surface": "dynamically updated, analyzed, and visualized in real-time"
+          },
+          "target": {
+            "passage_id": "W7171384761-p3",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 137,
+            "surface": "advanced analytics capabilities"
+          },
+          "quote": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities.",
+          "quote_start": 0,
+          "quote_end": 138,
+          "origin": "relation_search"
+        }
+      ]
+    },
+    "linked_graph": {
+      "detection": {
+        "entities": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "USES": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "ADDRESSES": {
+          "TP": 3,
+          "FP": 9,
+          "FN": 7,
+          "precision": 0.25,
+          "recall": 0.3,
+          "F1": 0.2727272727272727
+        },
+        "domain_relationships": {
+          "TP": 3,
+          "FP": 9,
+          "FN": 8,
+          "precision": 0.25,
+          "recall": 0.2727272727272727,
+          "F1": 0.2608695652173913
+        },
+        "DISCUSSES": {
+          "TP": 14,
+          "FP": 41,
+          "FN": 44,
+          "precision": 0.2545454545454545,
+          "recall": 0.2413793103448276,
+          "F1": 0.24778761061946902
+        },
+        "all_relationships": {
+          "TP": 17,
+          "FP": 50,
+          "FN": 52,
+          "precision": 0.2537313432835821,
+          "recall": 0.2463768115942029,
+          "F1": 0.25
+        }
+      },
+      "matched_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 280,
+            "end": 295,
+            "surface": "entity matching",
+            "identity": "Entity matching task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching",
+          "quote_start": 157,
+          "quote_end": 295
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 297,
+            "end": 310,
+            "surface": "deduplication",
+            "identity": "Duplicate removal task"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication",
+          "quote_start": 157,
+          "quote_end": 310
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 316,
+            "end": 333,
+            "surface": "mapping retrieval",
+            "identity": "Mapping retrieval"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval",
+          "quote_start": 157,
+          "quote_end": 333
+        }
+      ],
+      "missed_reference_relations": [
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3170986249-p2",
+            "type": "Method",
+            "start": 0,
+            "end": 7,
+            "surface": "MOGONET",
+            "identity": "MOGONET"
+          },
+          "target": {
+            "passage_id": "W3170986249-p2",
+            "type": "DataProblem",
+            "start": 100,
+            "end": 131,
+            "surface": "multi-omics data classification",
+            "identity": "Multi-omics data classification"
+          },
+          "quote": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification",
+          "quote_start": 0,
+          "quote_end": 131
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 366,
+            "end": 392,
+            "surface": "model scientific questions",
+            "identity": "Modeling scientific questions"
+          },
+          "quote": "(middle-out) approach to model scientific questions",
+          "quote_start": 341,
+          "quote_end": 392
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4380088341-p2",
+            "type": "Method",
+            "start": 172,
+            "end": 196,
+            "surface": "virtual data integration",
+            "identity": "Virtual data integration"
+          },
+          "target": {
+            "passage_id": "W4380088341-p2",
+            "type": "DataProblem",
+            "start": 212,
+            "end": 247,
+            "surface": "fast and on-demand data exploration",
+            "identity": "On-demand data exploration"
+          },
+          "quote": "virtual data integration systems enable fast and on-demand data exploration",
+          "quote_start": 172,
+          "quote_end": 247
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 196,
+            "end": 226,
+            "surface": "heterogeneous data integration",
+            "identity": "Heterogeneous-source integration"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration",
+          "quote_start": 157,
+          "quote_end": 226
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 239,
+            "end": 260,
+            "surface": "schema transformation",
+            "identity": "Schema transformation"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation",
+          "quote_start": 157,
+          "quote_end": 260
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid",
+            "identity": "Pyramid heterogeneous data integration"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 262,
+            "end": 278,
+            "surface": "feature encoding",
+            "identity": "Feature encoding"
+          },
+          "quote": "Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding",
+          "quote_start": 157,
+          "quote_end": 278
+        },
+        {
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 0,
+            "end": 35,
+            "surface": "The Data Distillery Knowledge Graph",
+            "identity": "Data Distillery Knowledge Graph framework"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains",
+            "identity": "Cross-domain biomedical data integration and querying"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains",
+          "quote_start": 0,
+          "quote_end": 129
+        },
+        {
+          "type": "USES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 341,
+            "end": 362,
+            "surface": "(middle-out) approach",
+            "identity": "Middle-out FAIR data integration"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "Technology",
+            "start": 176,
+            "end": 192,
+            "surface": "small ontologies",
+            "identity": "Ontology"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach",
+          "quote_start": 170,
+          "quote_end": 362
+        }
+      ],
+      "incorrect_domain_relationships": [
+        {
+          "id": "candidate:17ef9e4ee413cf41a10d4856",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W2996825971-p3",
+            "type": "Method",
+            "start": 53,
+            "end": 106,
+            "surface": "access, query, interlink, and retrieve those datasets"
+          },
+          "target": {
+            "passage_id": "W2996825971-p3",
+            "type": "DataProblem",
+            "start": 200,
+            "end": 221,
+            "surface": "blockchain technology"
+          },
+          "quote": "This includes providing efficient and direct ways to access, query, interlink, and retrieve those datasets. The absence of such solutions imposes many hindrances to make use of the full extent of the blockchain technology.",
+          "quote_start": 0,
+          "quote_end": 222,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:879d64878a51a7197093ac9a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3009561616-p1",
+            "type": "Method",
+            "start": 17,
+            "end": 35,
+            "surface": "Smart Data Service"
+          },
+          "target": {
+            "passage_id": "W3009561616-p1",
+            "type": "DataProblem",
+            "start": 242,
+            "end": 369,
+            "surface": "sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph"
+          },
+          "quote": "In this paper, a Smart Data Service, based on Semantic Web technology is introduced, which supports the control engineer during the data-driven model development process by enabling enhanced data analysis. As a perquisite for such a service, sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph.",
+          "quote_start": 0,
+          "quote_end": 370,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:0743af1ff06014e86c53f823",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 67,
+            "end": 168,
+            "surface": "unite well-understood domains of knowledge alongside novel and specific business/scientific questions"
+          },
+          "quote": "An extremely powerful and efficient use for Knowledge Graphs is to unite well-understood domains of knowledge alongside novel and specific business/scientific questions. Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 0,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:296edc5247f65e7cba724ec4",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W3210649451-p1",
+            "type": "Method",
+            "start": 176,
+            "end": 230,
+            "surface": "small ontologies that embed large reference taxonomies"
+          },
+          "target": {
+            "passage_id": "W3210649451-p1",
+            "type": "DataProblem",
+            "start": 408,
+            "end": 441,
+            "surface": "enterprise master data strategies"
+          },
+          "quote": "Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+          "quote_start": 170,
+          "quote_end": 456,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:8e61ef04b4e583dbe790d987",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4288421632-p4",
+            "type": "Method",
+            "start": 30,
+            "end": 44,
+            "surface": "proposed model"
+          },
+          "target": {
+            "passage_id": "W4288421632-p4",
+            "type": "DataProblem",
+            "start": 112,
+            "end": 158,
+            "surface": "extract useful knowledge from multi-omics data"
+          },
+          "quote": "Our findings suggest that the proposed model is highly queryable and provides a critical analytical platform to extract useful knowledge from multi-omics data.",
+          "quote_start": 0,
+          "quote_end": 159,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:2698d8643b812b1be93f8807",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4392903133-p1",
+            "type": "Method",
+            "start": 157,
+            "end": 164,
+            "surface": "Pyramid"
+          },
+          "target": {
+            "passage_id": "W4392903133-p1",
+            "type": "DataProblem",
+            "start": 61,
+            "end": 142,
+            "surface": "integrating heterogeneous datasets into a unified, semantically consistent format"
+          },
+          "quote": "The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval.",
+          "quote_start": 0,
+          "quote_end": 334,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:5fa2cf73382c7157e040617a",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4405385397-p1",
+            "type": "Method",
+            "start": 9,
+            "end": 48,
+            "surface": "Integrating multi-omic single-cell data"
+          },
+          "target": {
+            "passage_id": "W4405385397-p1",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 144,
+            "surface": "identifying specialized subpopulations"
+          },
+          "quote": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations.",
+          "quote_start": 0,
+          "quote_end": 145,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:d403029239293ea067db4558",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W4413348275-p1",
+            "type": "Method",
+            "start": 4,
+            "end": 42,
+            "surface": "Data Distillery Knowledge Graph (DDKG)"
+          },
+          "target": {
+            "passage_id": "W4413348275-p1",
+            "type": "DataProblem",
+            "start": 62,
+            "end": 129,
+            "surface": "semantic integration and querying of biomedical data across domains"
+          },
+          "quote": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains.",
+          "quote_start": 0,
+          "quote_end": 130,
+          "origin": "relation_search"
+        },
+        {
+          "id": "candidate:09173eccda8506fd50c7bd74",
+          "type": "ADDRESSES",
+          "method": {
+            "passage_id": "W7171384761-p3",
+            "type": "Method",
+            "start": 37,
+            "end": 95,
+            "surface": "dynamically updated, analyzed, and visualized in real-time"
+          },
+          "target": {
+            "passage_id": "W7171384761-p3",
+            "type": "DataProblem",
+            "start": 106,
+            "end": 137,
+            "surface": "advanced analytics capabilities"
+          },
+          "quote": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities.",
+          "quote_start": 0,
+          "quote_end": 138,
+          "origin": "relation_search"
+        }
+      ]
+    }
+  }
+}

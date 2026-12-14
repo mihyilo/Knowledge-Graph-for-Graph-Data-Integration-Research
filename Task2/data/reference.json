@@ -1,0 +1,84 @@
+{
+  "reviewer": "AI-assisted source annotation. Independent human sign-off pending.",
+  "passages": {
+    "W2898162043-p1": {
+      "text": "Despite graph data gained increasing interest in several fields, no data model suitable for both querying and integrating differently structured graph and (semi)structured data has been currently conceived. The lack of operators allowing combinations of (multiple) graphs in current graph query languages (graph joins), and on graph data structure allowing neither data integration nor nested multidimensional representations (graph nesting) are a possible motivation.",
+      "e": [["DataProblem","querying and integrating differently structured graph and (semi)structured data","Heterogeneous-source integration"],["DataProblem","lack of operators allowing combinations of (multiple) graphs","Combining multiple graphs in query languages"],["Method","graph joins","Graph join"],["DataProblem","nested multidimensional representations","Representing nested multidimensional data"],["Method","graph nesting","Graph nesting"]],
+      "r": []
+    },
+    "W2806772946-p2": {
+      "text": "We proposed an approach to combine commonly used topological features from complex network analysis with the Graph Fourier Transform (GFT). Since GFT contributes to find the significant subspace of the original signal while topological features reveal the morphological structure of the brain network, they provide complementary information for characterizing brain networks.",
+      "e": [["Method","complex network analysis","Complex network analysis"],["Method","Graph Fourier Transform","Graph Fourier Transform"],["Method","GFT","Graph Fourier Transform",1],["Method","GFT","Graph Fourier Transform",2]],
+      "r": []
+    },
+    "W2996825971-p3": {
+      "text": "This includes providing efficient and direct ways to access, query, interlink, and retrieve those datasets. The absence of such solutions imposes many hindrances to make use of the full extent of the blockchain technology.",
+      "e": [["DataProblem","access, query, interlink, and retrieve those datasets","@local"],["Technology","blockchain technology","Blockchain"]],
+      "r": []
+    },
+    "W3009561616-p1": {
+      "text": "In this paper, a Smart Data Service, based on Semantic Web technology is introduced, which supports the control engineer during the data-driven model development process by enabling enhanced data analysis. As a perquisite for such a service, sensor data consisting of semantic meta data as well as time series data have to be integrated into a so-called knowledge graph.",
+      "e": [["Technology","Smart Data Service","Smart Data Service"],["Technology","Semantic Web technology","Semantic Web"],["Technology","knowledge graph","Knowledge Graph"],["DataProblem","sensor data consisting of semantic meta data as well as time series data have to be integrated","Sensor metadata and time-series integration"]],
+      "r": []
+    },
+    "W3044124638-p2": {
+      "text": "Journalists (and other classes of users lacking advanced IT expertise, such as most non-governmental-organizations, or small public administrations) need to be able to make sense of such heterogeneous corpora, even if they lack the ability to de ne and deploy custom extract-transform-load work ows. These are di cult to set up not only for arbitrary heterogeneous inputs , but also given that users may want to add (or remove) datasets to (from) the corpus.",
+      "e": [["DataProblem","make sense of such heterogeneous corpora","Heterogeneous-source integration"],["Method","extract-transform-load work ows","ETL"],["DataProblem","arbitrary heterogeneous inputs","Heterogeneous input data"],["DataProblem","add (or remove) datasets to (from) the corpus","Changing corpus membership"]],
+      "r": []
+    },
+    "W3210649451-p1": {
+      "text": "An extremely powerful and efficient use for Knowledge Graphs is to unite well-understood domains of knowledge alongside novel and specific business/scientific questions. Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach to model scientific questions, aligning with enterprise master data strategies on the way up.",
+      "e": [["Technology","Knowledge Graphs","Knowledge Graph"],["Technology","small ontologies","Ontology"],["Method","(middle-out) approach","Middle-out FAIR data integration"],["DataProblem","model scientific questions","Modeling scientific questions"]],
+      "r": [["USES",3,2,"Using small ontologies that embed large reference taxonomies, we are able to go from tactical scientific questions (bottom-up) to common taxonomies and reference datasets (middle-out) approach"],["ADDRESSES",3,4,"(middle-out) approach to model scientific questions"]]
+    },
+    "W3170986249-p2": {
+      "text": "MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification. We demonstrate that MOGONET outperforms other state-of-the-art supervised multi-omics integrative analysis approaches from different biomedical classification applications using mRNA expression data, DNA methylation data, and microRNA expression data.",
+      "e": [["Method","MOGONET","MOGONET",1],["Method","omics-specific learning","@local"],["Method","cross-omics correlation learning","@local"],["DataProblem","multi-omics data classification","Multi-omics data classification"],["Method","MOGONET","MOGONET",2]],
+      "r": [["ADDRESSES",1,4,"MOGONET jointly explores omics-specific learning and cross-omics correlation learning for effective multi-omics data classification"]]
+    },
+    "W7161483153-p3": {
+      "text": "By integrating technical analyses with organizational and practical considerations, this work provides a holistic perspective that is relevant to both researchers and practitioners working to advance the state of the art in architecture.",
+      "e": [], "r": []
+    },
+    "W7171384761-p3": {
+      "text": "It discusses how graph models can be dynamically updated, analyzed, and visualized in real-time to unlock advanced analytics capabilities. We also explore use cases from industries such as social networks, fraud detection, and IoT, demonstrating the value of graph databases in handling dynamic and evolving datasets.",
+      "e": [["Technology","graph models","Graph data model"],["Technology","graph databases","Graph Database"],["DataProblem","handling dynamic and evolving datasets","Managing evolving datasets"]],
+      "r": []
+    },
+    "W4288421632-p4": {
+      "text": "Our findings suggest that the proposed model is highly queryable and provides a critical analytical platform to extract useful knowledge from multi-omics data. We show that such knowledge extraction can lead to new discoveries, particularly when utilizing all available datasets.",
+      "e": [["DataProblem","extract useful knowledge from multi-omics data","Knowledge extraction from multi-omics data"],["DataProblem","knowledge extraction","Knowledge extraction from multi-omics data"]],
+      "r": []
+    },
+    "W4380088341-p2": {
+      "text": "Schema integration requires a set of well-known constructs: the data source schemata and wrappers, a global integrated schema and the mappings between them. Based on them, virtual data integration systems enable fast and on-demand data exploration via query rewriting.",
+      "e": [["Method","Schema integration","Schema Integration"],["Technology","wrappers","Data source wrapper"],["Method","virtual data integration","Virtual data integration"],["DataProblem","fast and on-demand data exploration","On-demand data exploration"],["Method","query rewriting","Query Rewriting"]],
+      "r": [["ADDRESSES",3,4,"virtual data integration systems enable fast and on-demand data exploration"]]
+    },
+    "W4389297535-p2": {
+      "text": "In addition to multiple datatypes, networks are important to store information representing associations between entities such as genes of a protein-protein interaction network and authors of a citation network. Recently, some advanced approaches to graph-structured data leverage node associations and features simultaneously, called Graph Neural Network (GNN), but they have limitations for integrative approaches.",
+      "e": [["Method","Graph Neural Network","Graph Neural Network"],["Method","GNN","Graph Neural Network"]],
+      "r": []
+    },
+    "W4405385397-p1": {
+      "text": "Abstract Integrating multi-omic single-cell data is essential for uncovering cellular het- erogeneity and identifying specialized subpopulations. However, achieving both explainable and expressive integration remains challenging due to the complex relationships between modalities.",
+      "e": [["DataProblem","Integrating multi-omic single-cell data","Multimodal single-cell data integration"],["DataProblem","achieving both explainable and expressive integration","Explainable and expressive data integration"]],
+      "r": []
+    },
+    "W4392903133-p1": {
+      "text": "The surging volume of big data underscores the imperative of integrating heterogeneous datasets into a unified, semantically consistent format. We introduce Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval.",
+      "e": [["DataProblem","integrating heterogeneous datasets into a unified, semantically consistent format","Heterogeneous-source integration"],["Method","Pyramid","Pyramid heterogeneous data integration"],["DataProblem","heterogeneous data integration","Heterogeneous-source integration"],["DataProblem","schema transformation","Schema transformation"],["DataProblem","feature encoding","Feature encoding"],["DataProblem","entity matching","Entity matching task"],["DataProblem","deduplication","Duplicate removal task"],["DataProblem","mapping retrieval","Mapping retrieval"]],
+      "r": [["ADDRESSES",2,3,"Pyramid, a comprehensive framework for heterogeneous data integration"],["ADDRESSES",2,4,"Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation"],["ADDRESSES",2,5,"Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding"],["ADDRESSES",2,6,"Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching"],["ADDRESSES",2,7,"Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication"],["ADDRESSES",2,8,"Pyramid, a comprehensive framework for heterogeneous data integration, addressing schema transformation, feature encoding, entity matching, deduplication, and mapping retrieval"]]
+    },
+    "W4413348275-p1": {
+      "text": "The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains. Built for the NIH Common Fund Data Ecosystem, it supports translational research by linking clinical and experimental datasets in a unified graph model.",
+      "e": [["Method","The Data Distillery Knowledge Graph","Data Distillery Knowledge Graph framework"],["Method","DDKG","Data Distillery Knowledge Graph framework"],["DataProblem","semantic integration and querying of biomedical data across domains","Cross-domain biomedical data integration and querying"],["Technology","unified graph model","Graph data model"]],
+      "r": [["ADDRESSES",1,3,"The Data Distillery Knowledge Graph (DDKG) is a framework for semantic integration and querying of biomedical data across domains"]]
+    },
+    "W4415884556-p3": {
+      "text": "The former automates the processes of data collection, cleaning, and consolidation, while the latter enables stakeholders to more easily view and interpret financial information through knowledge graphs. This study focuses on financial data in Taiwan, illustrating how to integrate dispersed data and enhance visualization with knowledge graphs.",
+      "e": [["Method","data collection, cleaning, and consolidation","@local"],["Technology","knowledge graphs","Knowledge Graph",1],["DataProblem","integrate dispersed data","Heterogeneous-source integration"],["Technology","knowledge graphs","Knowledge Graph",2]],
+      "r": []
+    }
+  }
+}

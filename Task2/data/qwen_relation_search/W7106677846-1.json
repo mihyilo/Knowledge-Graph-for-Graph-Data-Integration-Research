@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"KGpipe: Generation and Evaluation of Pipelines for Data Integration into Knowledge Graphs\", \"passages\": [{\"p\": 1, \"text\": \"Building high-quality knowledge graphs (KGs) from diverse sources requires combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion. Numerous methods and tools exist for each of these tasks, but support for combining them into reproducible and effective end-to-end pipelines is still lacking.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"Building high-quality knowledge graphs (KGs) from diverse sources\"}, {\"type\": \"DataProblem\", \"surface\": \"combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion\"}, {\"type\": \"DataProblem\", \"surface\": \"reproducible and effective end-to-end pipelines\"}]}, {\"p\": 2, \"text\": \"We present a new framework, KGpipe for defining and executing integration pipelines that can combine existing tools or LLM (Large Language Model) functionality. To evaluate different pipelines and the resulting KGs, we propose a benchmark to integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"KGpipe\"}, {\"type\": \"DataProblem\", \"surface\": \"defining and executing integration pipelines\"}, {\"type\": \"Technology\", \"surface\": \"LLM (Large Language Model) functionality\"}, {\"type\": \"DataProblem\", \"surface\": \"integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG\"}, {\"type\": \"Method\", \"surface\": \"KGpipe\"}]}, {\"p\": 3, \"text\": \"We demonstrate the flexibility of KGpipe by running and comparatively evaluating several pipelines integrating sources of the same or different formats using selected performance and quality metrics.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"running and comparatively evaluating several pipelines\"}, {\"type\": \"DataProblem\", \"surface\": \"integrating sources of the same or different formats\"}, {\"type\": \"DataProblem\", \"surface\": \"selected performance and quality metrics\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:23:34.3106855Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion\",\n      \"t\": \"reproducible and effective end-to-end pipelines\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"KGpipe\",\n      \"t\": \"defining and executing integration pipelines\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"KGpipe\",\n      \"t\": \"integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"U\",\n      \"m\": \"LLM (Large Language Model) functionality\",\n      \"t\": \"KGpipe\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4035987800,
+    "load_duration": 6342000,
+    "prompt_eval_count": 877,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 139536000,
+    "eval_count": 197,
+    "eval_duration": 2496678000
+  },
+  "received_at_utc": "2026-12-01T10:23:34.311190+00:00"
+}

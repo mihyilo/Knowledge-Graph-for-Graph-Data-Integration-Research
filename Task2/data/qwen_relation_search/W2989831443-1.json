@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"High Performance Dynamic Graph Model for Consistent Data Integration\", \"passages\": [{\"p\": 1, \"text\": \"In a distributed environment, data from heterogeneous sources are brought together in a unified and consistent manner for analytics and insights. Inconsistencies arising due to the dynamic nature of sources such as addition/deletion of column or merging of columns can compromise the consistency of the distributed system.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"data from heterogeneous sources\"}, {\"type\": \"DataProblem\", \"surface\": \"addition/deletion of column\"}, {\"type\": \"DataProblem\", \"surface\": \"merging of columns\"}, {\"type\": \"DataProblem\", \"surface\": \"compromise the consistency of the distributed system\"}]}, {\"p\": 2, \"text\": \"This can lead to the linking of inaccurate records and faulty data entries. Resulting in false reports and erroneous analyses.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"linking of inaccurate records\"}, {\"type\": \"DataProblem\", \"surface\": \"faulty data entries\"}, {\"type\": \"DataProblem\", \"surface\": \"false reports\"}, {\"type\": \"DataProblem\", \"surface\": \"erroneous analyses\"}]}, {\"p\": 3, \"text\": \"Furthermore, issues such as performance guarantees and scalability fuel the existing challenges. We have proposed an alternate graph-based approach to integrate data using an in-memory environment.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"performance guarantees\"}, {\"type\": \"DataProblem\", \"surface\": \"scalability\"}, {\"type\": \"Method\", \"surface\": \"graph-based approach\"}, {\"type\": \"Technology\", \"surface\": \"in-memory environment\"}]}, {\"p\": 4, \"text\": \"The central idea of the approach is the use of graphs to integrate heterogeneous data sources in a distributed environment. The underlying approach provides both high-performance and scalability to address changes in a dynamic system for data integration.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"graphs\"}, {\"type\": \"DataProblem\", \"surface\": \"high-performance\"}, {\"type\": \"DataProblem\", \"surface\": \"scalability\"}, {\"type\": \"DataProblem\", \"surface\": \"address changes in a dynamic system for data integration\"}]}, {\"p\": 5, \"text\": \"This allows the generation of graphs from individual source data and modifications in a consistent manner so that the state of the overall distributed system always remains coherent. It provides a novel way of combining consistent data integration and performance in a distributed sys-tem.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"generation of graphs\"}, {\"type\": \"DataProblem\", \"surface\": \"consistent manner\"}, {\"type\": \"DataProblem\", \"surface\": \"state of the overall distributed system\"}, {\"type\": \"DataProblem\", \"surface\": \"remains coherent\"}, {\"type\": \"DataProblem\", \"surface\": \"combining consistent data integration\"}, {\"type\": \"DataProblem\", \"surface\": \"performance in a distributed sys-tem\"}]}, {\"p\": 6, \"text\": \"Our system performs better than existing graph systems for dynamic graph evolution ensuring consistency and provides the necessary scalability guarantees as the size of the data increases. Results also show the correctness of the approach when integrating disparate data-sets\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"dynamic graph evolution\"}, {\"type\": \"Method\", \"surface\": \"consistency\"}, {\"type\": \"Method\", \"surface\": \"scalability guarantees\"}, {\"type\": \"Method\", \"surface\": \"size of the data\"}, {\"type\": \"DataProblem\", \"surface\": \"integrating disparate data-sets\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:22:53.9187552Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"data from heterogeneous sources\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"addition/deletion of column\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"merging of columns\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"compromise the consistency of the distributed system\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"linking of inaccurate records\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"faulty data entries\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"false reports\"\n    },\n    {\n      \"p\": 2,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"erroneous analyses\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"performance guarantees\"\n    },\n    {\n      \"p\": 3,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"scalability\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"high-performance\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"scalability\"\n    },\n    {\n      \"p\": 4,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"address changes in a dynamic system for data integration\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"consistent manner\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"state of the overall distributed system\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"remains coherent\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"combining consistent data integration\"\n    },\n    {\n      \"p\": 5,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"performance in a distributed sys-tem\"\n    },\n    {\n      \"p\": 6,\n      \"k\": \"A\",\n      \"m\": \"High Performance Dynamic Graph Model\",\n      \"t\": \"integrating disparate data-sets\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11848872700,
+    "load_duration": 5788800,
+    "prompt_eval_count": 1196,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 207636000,
+    "eval_count": 758,
+    "eval_duration": 9674743000
+  },
+  "received_at_utc": "2026-12-01T10:22:53.919795+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Schema Matching on Graph: Iterative Graph Exploration for Efficient and Explainable Data Integration\", \"passages\": [{\"p\": 1, \"text\": \"Schema matching is a critical task in data integration, particularly in the medical domain where disparate Electronic Health Record (EHR) systems must be aligned to standard models like OMOP CDM. While Large Language Models (LLMs) have shown promise in schema matching, they suffer from hallucination and lack of up-to-date domain knowledge.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"Schema matching\"}, {\"type\": \"DataProblem\", \"surface\": \"data integration\"}, {\"type\": \"DataProblem\", \"surface\": \"medical domain\"}, {\"type\": \"DataProblem\", \"surface\": \"disparate Electronic Health Record (EHR) systems\"}, {\"type\": \"DataProblem\", \"surface\": \"standard models\"}, {\"type\": \"DataProblem\", \"surface\": \"OMOP CDM\"}]}, {\"p\": 2, \"text\": \"Knowledge Graphs (KGs) offer a solution by providing structured, verifiable knowledge. However, existing KG-augmented LLM approaches often rely on inefficient complex multi-hop queries or storage-intensive vector-based retrieval methods.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"Knowledge Graphs (KGs)\"}, {\"type\": \"DataProblem\", \"surface\": \"structured, verifiable knowledge\"}, {\"type\": \"DataProblem\", \"surface\": \"existing KG-augmented LLM approaches\"}, {\"type\": \"DataProblem\", \"surface\": \"inefficient complex multi-hop queries\"}, {\"type\": \"DataProblem\", \"surface\": \"storage-intensive vector-based retrieval methods\"}, {\"type\": \"Method\", \"surface\": \"existing KG-augmented LLM approaches\"}]}, {\"p\": 3, \"text\": \"This paper introduces SMoG (Schema Matching on Graph), a novel framework that leverages iterative execution of simple 1-hop SPARQL queries, inspired by successful strategies in Knowledge Graph Question Answering (KGQA). SMoG enhances explainability and reliability by generating human-verifiable query paths while significantly reducing storage requirements by directly querying SPARQL endpoints.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"SMoG (Schema Matching on Graph)\"}, {\"type\": \"Method\", \"surface\": \"iterative execution of simple 1-hop SPARQL queries\"}, {\"type\": \"Method\", \"surface\": \"Knowledge Graph Question Answering (KGQA)\"}, {\"type\": \"Technology\", \"surface\": \"SPARQL\"}, {\"type\": \"DataProblem\", \"surface\": \"human-verifiable query paths\"}, {\"type\": \"DataProblem\", \"surface\": \"reducing storage requirements\"}, {\"type\": \"DataProblem\", \"surface\": \"querying SPARQL endpoints\"}]}, {\"p\": 4, \"text\": \"Experimental results on real-world medical datasets demonstrate that SMoG achieves performance comparable to state-of-the-art baselines, validating its effectiveness and efficiency in KG-augmented schema matching.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"real-world medical datasets\"}, {\"type\": \"DataProblem\", \"surface\": \"state-of-the-art baselines\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:22:33.7804935Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Schema matching\",\n      \"t\": \"data integration\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Schema matching\",\n      \"t\": \"medical domain\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Schema matching\",\n      \"t\": \"disparate Electronic Health Record (EHR) systems\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Schema matching\",\n      \"t\": \"standard models\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Schema matching\",\n      \"t\": \"OMOP CDM\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4130917400,
+    "load_duration": 6321600,
+    "prompt_eval_count": 1099,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 179728000,
+    "eval_count": 190,
+    "eval_duration": 2408622000
+  },
+  "received_at_utc": "2026-12-01T10:22:33.780997+00:00"
+}

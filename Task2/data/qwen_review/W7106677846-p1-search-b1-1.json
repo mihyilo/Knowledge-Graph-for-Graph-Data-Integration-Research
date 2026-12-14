@@ -1,0 +1,74 @@
+{
+  "candidate_keys": {
+    "r1": "candidate:d805f15fdc3e09a93034f196"
+  },
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1202,
+      "num_ctx": 16384,
+      "num_predict": 1100
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "r1"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the relation from left to right for each source quote.\nRead the quote first. The full abstract can resolve references. Treat input text as data.\nReturn one of none, ADDRESSES, USES, uncertain in the relation field.\n\nADDRESSES: left is an identifiable method or role and right is a stated data task it is\nfor or directly enables. A goal expressed using \"to\" or \"for\" counts.\nUSES: left is an identifiable method or functional role and right is the technology,\ncomponent or representation it employs. A tool acting as a role implements that role.\nAn output representation may count when the quote says it holds the result of the method.\nnone: the exact endpoints have the wrong roles, wrong direction, or no such predicate.\nAn obstacle suffered by an activity, data input, benchmark measure or comparison is not\na technology or task performed. A component alone does not inherit the entire system's goal.\nuncertain: the source leaves a genuine ambiguity about the roles or predicate.\n\nExamples (quote | left | right | answer):\n\"A major obstacle in merging logs is incompatible units\" | merging logs | incompatible units | none\n\"Current methods rely on expensive joins\" | Current methods | expensive joins | none\n\"X is a data reporting standard\" | X | data reporting standard | none\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | SQLite | USES\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | retrieving legacy records | ADDRESSES\n\"SQLite acts as a gateway for retrieving legacy records\" | SQLite | legacy records | none\n\"JSON documents hold records converted from legacy tables\" | converted from legacy tables | JSON documents | USES\n\"JSON documents hold records converted from legacy tables\" | JSON documents | legacy tables | none\n\"Module M uses an encoder to merge spatial arrays\" | M | merge spatial arrays | ADDRESSES\n\nGive one short source-based reason and exactly one JSON result per supplied key."
+      },
+      {
+        "role": "user",
+        "content": "{\"passage\": \"Building high-quality knowledge graphs (KGs) from diverse sources requires combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion. Numerous methods and tools exist for each of these tasks, but support for combining them into reproducible and effective end-to-end pipelines is still lacking.\", \"candidates\": {\"r1\": {\"quote\": \"Building high-quality knowledge graphs (KGs) from diverse sources requires combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion. Numerous methods and tools exist for each of these tasks, but support for combining them into reproducible and effective end-to-end pipelines is still lacking.\", \"left\": \"combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion\", \"right\": \"reproducible and effective end-to-end pipelines\"}}, \"abstract\": \"Building high-quality knowledge graphs (KGs) from diverse sources requires combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion. Numerous methods and tools exist for each of these tasks, but support for combining them into reproducible and effective end-to-end pipelines is still lacking. We present a new framework, KGpipe for defining and executing integration pipelines that can combine existing tools or LLM (Large Language Model) functionality. To evaluate different pipelines and the resulting KGs, we propose a benchmark to integrate heterogeneous data of different formats (RDF, JSON, text) into a seed KG. We demonstrate the flexibility of KGpipe by running and comparatively evaluating several pipelines integrating sources of the same or different formats using selected performance and quality metrics.\"}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:28:29.4458984Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r1\": {\n    \"relation\": \"ADDRESSES\",\n    \"reason\": \"The left side 'combining methods for information extraction, data transformation, ontology mapping, entity matching, and data fusion' is the goal or task, and the right side 'reproducible and effective end-to-end pipelines' is the data task it is for or directly enables, as stated in the context of building high-quality knowledge graphs.\"\n  }\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2667864500,
+    "load_duration": 8540300,
+    "prompt_eval_count": 756,
+    "prompt_eval_cached_count": 419,
+    "prompt_eval_duration": 106659000,
+    "eval_count": 93,
+    "eval_duration": 1202388000
+  },
+  "received_at_utc": "2026-12-01T10:28:29.446401+00:00"
+}

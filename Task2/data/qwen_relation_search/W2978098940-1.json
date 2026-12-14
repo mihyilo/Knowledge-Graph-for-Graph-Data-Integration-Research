@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Semantic Knowledge Graph Embeddings for biomedical Research: Data Integration using Linked Open Data.\", \"passages\": [{\"p\": 1, \"text\": \"Knowledge Graphs are becoming a key instrument for biomedical knowledge discovery and modeling. These approaches rely on structured data, e.g. about related proteins or genes, and form cause-and-effect networks or - if enriched with literature data and other linked data sources - knowledge graphs.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"biomedical knowledge discovery and modeling\"}, {\"type\": \"DataProblem\", \"surface\": \"structured data\"}, {\"type\": \"DataProblem\", \"surface\": \"cause-and-effect networks\"}, {\"type\": \"DataProblem\", \"surface\": \"knowledge graphs\"}]}, {\"p\": 2, \"text\": \"A key aspect of analysis on these graphs is the missing context. Here we present a novel semantic approach towards a context enriched Knowledge Graph for biomedical research utilizing data integration with linked data.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"context enriched Knowledge Graph for biomedical research\"}, {\"type\": \"DataProblem\", \"surface\": \"data integration with linked data\"}]}, {\"p\": 3, \"text\": \"The result is a general graph concept that can be used for graph embeddings in different contexts or layers.\", \"mentions\": []}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:24:01.4739248Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Knowledge Graphs\",\n      \"t\": \"biomedical knowledge discovery and modeling\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Knowledge Graphs\",\n      \"t\": \"structured data\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Knowledge Graphs\",\n      \"t\": \"cause-and-effect networks\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Knowledge Graphs\",\n      \"t\": \"knowledge graphs\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5186539700,
+    "load_duration": 5960900,
+    "prompt_eval_count": 705,
+    "prompt_eval_cached_count": 427,
+    "prompt_eval_duration": 90371000,
+    "eval_count": 156,
+    "eval_duration": 1974129000
+  },
+  "received_at_utc": "2026-12-01T10:24:01.474430+00:00"
+}

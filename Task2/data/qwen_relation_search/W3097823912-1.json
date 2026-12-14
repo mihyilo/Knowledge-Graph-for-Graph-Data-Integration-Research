@@ -1,0 +1,81 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1203,
+      "num_ctx": 16384,
+      "num_predict": 3600
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "p": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "k": {
+                "enum": [
+                  "A",
+                  "U"
+                ]
+              },
+              "m": {
+                "type": "string"
+              },
+              "t": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "p",
+              "k",
+              "m",
+              "t"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "r"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Search an entire research abstract for directed data-integration and graph-processing relations.\nRead every numbered passage, including those without mention hints. Hints are noisy and incomplete.\nUse them as candidate phrases, correct mistaken roles, and find an endpoint directly in the text if needed.\nReturn relations only. Each result contains p (passage number), k (A or U), m (method), t (target).\n\nA = ADDRESSES. The method is described as intended for, or enabling, the task named by the target.\nDesign phrases such as 'framework for', 'to', 'enables' and 'addressing' express a purpose.\nFor coordinated lists, return a separate result for each stated task and include the overarching purpose.\nU = USES. The method or functional role employs a technology, standard, software component,\nor concrete representation. A technology can implement a role even when the technology comes first.\nAn obstacle motivating an activity, input data, a benchmark comparison and a bare list of technologies\ndo not establish either relation. Attribute an objective to the method that actually addresses it.\n\nExample: 'We present ArchiveJoin, a framework for integrating inventories, addressing identifier alignment,\nformat conversion and duplicate removal.' Return four A relations from ArchiveJoin, one to each task.\nExample: 'DuckDB acts as a gateway for retrieving legacy records.' Return gateway U DuckDB and\ngateway A retrieving legacy records. Legacy records are input rather than a technology.\nExample: 'A major obstacle in merging logs is incompatible units.' Return no relation for that sentence.\n\nCopy both endpoint phrases literally and separately from the same numbered passage.\nUse the name as written in the sentence. Do not join the name and a parenthetical acronym into one phrase.\nUse the exact task phrase, omitting connecting words such as 'for', 'to', or 'enables'.\nDo not fabricate an endpoint to connect a pronoun or copy a phrase from a different passage.\nUse all the passages as context and return every supported pair, or an empty array when none is supported."
+      },
+      {
+        "role": "user",
+        "content": "{\"title\": \"Integrating Historical Person Registers as Linked Open Data in the WarSampo Knowledge Graph\", \"passages\": [{\"p\": 1, \"text\": \"Abstract Semantic data integration from heterogeneous, distributed data silos enables Digital Humanities research and application development employing a larger, mutually enriched and interlinked knowledge graph. However, data integration is challenging, involving aligning the data models and reconciling the concepts and named entities, such as persons and places.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"Semantic data integration from heterogeneous, distributed data silos\"}, {\"type\": \"DataProblem\", \"surface\": \"Digital Humanities research and application development employing a larger, mutually enriched and interlinked knowledge graph\"}, {\"type\": \"DataProblem\", \"surface\": \"aligning the data models\"}, {\"type\": \"DataProblem\", \"surface\": \"reconciling the concepts and named entities, such as persons and places\"}]}, {\"p\": 2, \"text\": \"This paper presents a record linkage process to reconcile person references in different military historical person registers with structured metadata. The information about persons is aggregated into a single knowledge graph.\", \"mentions\": [{\"type\": \"Method\", \"surface\": \"record linkage process\"}, {\"type\": \"DataProblem\", \"surface\": \"reconcile person references in different military historical person registers with structured metadata\"}, {\"type\": \"Technology\", \"surface\": \"knowledge graph\"}]}, {\"p\": 3, \"text\": \"The process was applied to reconcile three person registers of the popular semantic portal “WarSampo – Finnish World War 2 on the Semantic Web”. The registers contain detailed information about some 100 000 people and are individually maintained by domain experts.\", \"mentions\": [{\"type\": \"Technology\", \"surface\": \"WarSampo – Finnish World War 2 on the Semantic Web\"}, {\"type\": \"DataProblem\", \"surface\": \"detailed information about some 100 000 people\"}, {\"type\": \"DataProblem\", \"surface\": \"individually maintained by domain experts\"}]}, {\"p\": 4, \"text\": \"Thus, the integration process needs to be automatic and adaptable to changes in the registers. An evaluation of the record linkage results is promising and provides some insight into military person register reconciliation in general.\", \"mentions\": [{\"type\": \"DataProblem\", \"surface\": \"automatic and adaptable to changes in the registers\"}, {\"type\": \"DataProblem\", \"surface\": \"evaluation of the record linkage results\"}, {\"type\": \"DataProblem\", \"surface\": \"military person register reconciliation\"}]}]}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:25:09.5349157Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r\": [\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Semantic data integration from heterogeneous, distributed data silos\",\n      \"t\": \"Digital Humanities research and application development employing a larger, mutually enriched and interlinked knowledge graph\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Semantic data integration from heterogeneous, distributed data silos\",\n      \"t\": \"aligning the data models\"\n    },\n    {\n      \"p\": 1,\n      \"k\": \"A\",\n      \"m\": \"Semantic data integration from heterogeneous, distributed data silos\",\n      \"t\": \"reconciling the concepts and named entities, such as persons and places\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8294458100,
+    "load_duration": 7110600,
+    "prompt_eval_count": 966,
+    "prompt_eval_cached_count": 430,
+    "prompt_eval_duration": 154843000,
+    "eval_count": 166,
+    "eval_duration": 2113495000
+  },
+  "received_at_utc": "2026-12-01T10:25:09.535420+00:00"
+}

@@ -1,0 +1,15 @@
+[ {
+  "work_id" : "work:https://openalex.org/W3204151456",
+  "method" : "lifted from non-graph data sources",
+  "technology" : "RDF",
+  "use_passage" : "W3204151456-p3",
+  "problem_passage" : null,
+  "title" : "Evaluation of Data Integration Plans based on Graph Data",
+  "problem_evidence_id" : null,
+  "source_url" : "https://doi.org/10.1016/j.procs.2021.08.107",
+  "use_evidence" : "RDF graphs holding data lifted from non-graph data sources",
+  "problem" : null,
+  "problem_evidence" : null,
+  "method_id" : "Method:local:334e0c44bb5336aaea3d6ddf",
+  "use_id" : "fact:2aa756f53cca98f5fe1fb9fb"
+} ]

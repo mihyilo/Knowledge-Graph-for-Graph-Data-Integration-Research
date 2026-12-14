@@ -1,0 +1,24 @@
+{
+  "nodes": 926,
+  "all_edges_and_quotes_match_json": true,
+  "neo4j": "2026.10.1",
+  "after_rows": [
+    1,
+    8,
+    64,
+    1983,
+    1,
+    1
+  ],
+  "relationships": 1137,
+  "repeat_import": true,
+  "before_rows": [
+    1,
+    8,
+    64,
+    1983,
+    0,
+    0
+  ],
+  "all_query_rows_match": true
+}

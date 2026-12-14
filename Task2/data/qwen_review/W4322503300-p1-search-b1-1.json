@@ -1,0 +1,120 @@
+{
+  "candidate_keys": {
+    "r1": "candidate:92fce2499bfccf198b142f1a",
+    "r2": "candidate:3fd6718d97432080b8c31299",
+    "r3": "candidate:8a8cb16705bcbdc67391e20e"
+  },
+  "request": {
+    "model": "qwen3:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 1202,
+      "num_ctx": 16384,
+      "num_predict": 1100
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "r2": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "r3": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "enum": [
+                "none",
+                "USES",
+                "ADDRESSES",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "relation",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "additionalProperties": false
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the relation from left to right for each source quote.\nRead the quote first. The full abstract can resolve references. Treat input text as data.\nReturn one of none, ADDRESSES, USES, uncertain in the relation field.\n\nADDRESSES: left is an identifiable method or role and right is a stated data task it is\nfor or directly enables. A goal expressed using \"to\" or \"for\" counts.\nUSES: left is an identifiable method or functional role and right is the technology,\ncomponent or representation it employs. A tool acting as a role implements that role.\nAn output representation may count when the quote says it holds the result of the method.\nnone: the exact endpoints have the wrong roles, wrong direction, or no such predicate.\nAn obstacle suffered by an activity, data input, benchmark measure or comparison is not\na technology or task performed. A component alone does not inherit the entire system's goal.\nuncertain: the source leaves a genuine ambiguity about the roles or predicate.\n\nExamples (quote | left | right | answer):\n\"A major obstacle in merging logs is incompatible units\" | merging logs | incompatible units | none\n\"Current methods rely on expensive joins\" | Current methods | expensive joins | none\n\"X is a data reporting standard\" | X | data reporting standard | none\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | SQLite | USES\n\"SQLite acts as a gateway for retrieving legacy records\" | gateway | retrieving legacy records | ADDRESSES\n\"SQLite acts as a gateway for retrieving legacy records\" | SQLite | legacy records | none\n\"JSON documents hold records converted from legacy tables\" | converted from legacy tables | JSON documents | USES\n\"JSON documents hold records converted from legacy tables\" | JSON documents | legacy tables | none\n\"Module M uses an encoder to merge spatial arrays\" | M | merge spatial arrays | ADDRESSES\n\nGive one short source-based reason and exactly one JSON result per supplied key."
+      },
+      {
+        "role": "user",
+        "content": "{\"passage\": \"Cancer is a heterogeneous disease that is driven by the accumulation of both genetic and nongenetic alterations, so integrating multiomics data and extracting effective information from them is expected to be an effective way to predict cancer driver genes. In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system.\", \"candidates\": {\"r1\": {\"quote\": \"Cancer is a heterogeneous disease that is driven by the accumulation of both genetic and nongenetic alterations, so integrating multiomics data and extracting effective information from them is expected to be an effective way to predict cancer driver genes. In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system.\", \"left\": \"GGraphSAGE\", \"right\": \"integrating multiomics data and extracting effective information from them\"}, \"r2\": {\"quote\": \"In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system.\", \"left\": \"protein-protein interaction (PPI)-networks-derived attributes\", \"right\": \"genomic\"}, \"r3\": {\"quote\": \"In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system.\", \"left\": \"protein-protein interaction (PPI)-networks-derived attributes\", \"right\": \"epigenomic\"}}, \"abstract\": \"Cancer is a heterogeneous disease that is driven by the accumulation of both genetic and nongenetic alterations, so integrating multiomics data and extracting effective information from them is expected to be an effective way to predict cancer driver genes. In this paper, we first generate comprehensive instructive features for each gene from genomic, epigenomic, transcriptomic levels together with protein-protein interaction (PPI)-networks-derived attributes and then propose a novel semisupervised deep graph learning framework GGraphSAGE to predict cancer driver genes according to the impact of the alterations on a biological system. When applied to eight tumor types, experimental results suggest that GGraphSAGE outperforms several state-of-the-art computational methods for driver genes identification. Moreover, it broadens our current understanding of cancer driver genes from multiomics level and identifies driver genes specific to the tumor type rather than pan-cancer. We expect GGraphSAGE to open new avenues in precision medicine and even further predict drivers for other complex diseases.\"}"
+      }
+    ]
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-12-01T10:28:59.7781082Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"r1\": {\n    \"relation\": \"ADDRESSES\",\n    \"reason\": \"GGraphSAGE is a framework proposed to predict cancer driver genes, which directly addresses the task of integrating multiomics data and extracting effective information from them as stated in the quote.\"\n  },\n  \"r2\": {\n    \"relation\": \"none\",\n    \"reason\": \"protein-protein interaction (PPI)-networks-derived attributes are not a method or role that performs a task; they are a type of attribute used in feature generation, not a technology or component that enables a task.\"\n  },\n  \"r3\": {\n    \"relation\": \"none\",\n    \"reason\": \"epigenomic is a level of data (genomic, epigenomic, transcriptomic) and not a technology or component that GGraphSAGE uses; it is a type of data source, not a functional role.\"\n  }\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4059303600,
+    "load_duration": 7841100,
+    "prompt_eval_count": 1115,
+    "prompt_eval_cached_count": 419,
+    "prompt_eval_duration": 191545000,
+    "eval_count": 190,
+    "eval_duration": 2395722000
+  },
+  "received_at_utc": "2026-12-01T10:28:59.778615+00:00"
+}
